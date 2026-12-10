@@ -19,6 +19,7 @@ EN = ROOT / f"{STEM}.en.srt"
 SDH = ROOT / f"{STEM}.en.sdh.srt"
 ZH_OUT = ROOT / "You.Can.See.Everything.2026.zh-Hant.srt"
 MIX_OUT = ROOT / "You.Can.See.Everything.2026.mixed.zh-en.srt"
+ASS_OUT = ROOT / "You.Can.See.Everything.2026.mixed.zh-en.ass"
 ZH_FIRST = True
 
 TS = re.compile(r"(\d+):(\d+):(\d+),(\d+)\s*-->\s*(\d+):(\d+):(\d+),(\d+)")
@@ -99,6 +100,7 @@ def pair(start, end):
 
 ZH_MAX = 16  # Netflix Traditional Chinese: characters per line
 EN_MAX = 42  # Netflix English: characters per line
+ASS_EN_MAX = 58  # styled track: English is smaller, so a longer line still fits the 4:3 frame
 
 
 def width(s):
@@ -116,25 +118,62 @@ def compact(lines, limit, measure, sep):
     return [joined] if measure(joined) <= limit else lines
 
 
+# Styled mixed track: large white Chinese, smaller pale-grey English, both with an outline and soft shadow.
+ASS_HEADER = """[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ZH,PingFang TC,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,3,1.5,2,60,60,48,1
+Style: EN,Helvetica Neue,44,&H00D8D8D8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.4,1.2,2,60,60,48,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+
+
+def ass_time(t):
+    h, m, rest = t.strip().split(":")
+    sec, ms = rest.split(",")
+    return f"{int(h)}:{m}:{sec}.{int(ms) // 10:02d}"
+
+
+def ass_text(lines):
+    return r"\N".join(l.replace("{", "(").replace("}", ")").replace("\\", "/") for l in lines)
+
+
+def ass_event(ts, zh_lines, en_lines):
+    start, end = (ass_time(x) for x in ts.split("-->"))
+    zh, en = r"{\rZH}" + ass_text(zh_lines), r"{\rEN}" + ass_text(en_lines)
+    text = rf"{zh}\N{en}" if ZH_FIRST else rf"{en}\N{zh}"
+    return f"Dialogue: 0,{start},{end},ZH,,0,0,0,,{text}"
+
+
 def mux():
     if not check():
         raise SystemExit("not muxing: fix the problems above")
     en, zh = parse(EN), load_zh()
-    zh_blocks, mix_blocks = [], []
+    zh_blocks, mix_blocks, ass_events = [], [], []
     for c in en:
         z = zh[c["index"]]
         zh_blocks.append(f"{c['index']}\n{c['ts']}\n{z}\n")
         # Mixed track: keep it to as few lines as possible (ideally one Chinese + one English).
         zl = compact(z.split("\n"), ZH_MAX, width, " ")
         el = c["text"].split("\n")
-        dash = el[0].startswith("-") and len(el) == 2
-        el = compact(el, EN_MAX, len, " ") if dash or len(el) == 2 else el
+        el_ass = compact(el, ASS_EN_MAX, len, " ")
+        el = compact(el, EN_MAX, len, " ")
         z, e = "\n".join(zl), "\n".join(el)
         both = f"{z}\n{e}" if ZH_FIRST else f"{e}\n{z}"
         mix_blocks.append(f"{c['index']}\n{c['ts']}\n{both}\n")
+        ass_events.append(ass_event(c["ts"], zl, el_ass))
     ZH_OUT.write_text("\n".join(zh_blocks), encoding="utf-8")
     MIX_OUT.write_text("\n".join(mix_blocks), encoding="utf-8")
-    print(f"wrote {ZH_OUT.name} and {MIX_OUT.name}")
+    ASS_OUT.write_text(ASS_HEADER + "\n".join(ass_events) + "\n", encoding="utf-8-sig")
+    print(f"wrote {ZH_OUT.name}, {MIX_OUT.name} and {ASS_OUT.name}")
 
 
 if __name__ == "__main__":
