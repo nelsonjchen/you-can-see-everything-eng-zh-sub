@@ -155,6 +155,7 @@ Applied after the first draft (see `work/style.py`), then a full Taiwan-usage re
 - Profanity at the English strength: Fuck → 幹; Shit → 靠; What the fuck → 這他媽的是怎樣; gotten laid → 打砲.
 - Recap scenes (1981-2043) reuse the exact Chinese of the original cues.
 - 3357 "I caught fast": frame shows Amanda-as-Liz catching a ball → 我接得越來越快了 (Google STT heard "I got faster"). 3351: she hugs both kids → 你們.
+- 2535 "She can.": Chirp 3 and Gemini Transcribe 1 both hear "I can't", spoken by Liz (prison call, limited minutes) after the other end says "you can give me a call later" → 我沒辦法，我不想浪費時間.
 - Frame-checked addressees: 235 Billy hands Nathan the fruit (你); 2681 line 1 is Amanda cutting in on Billy (你),
   line 2 Billy to Amanda (妳); 2990 Billy on the phone with a man (你); 3386 Amanda asks Nathan, who is smiling (你).
   From context: 1569 Nathan to Liz (妳); 2494 Billy to his daughter (妳); 2936-2939 "she" is Liz.

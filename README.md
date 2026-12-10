@@ -31,6 +31,16 @@ Final coverage: all but 20 of 3,236 spoken cues. Mean match 0.85; the remaining 
 speech, recognition errors or normal subtitle trimming. Only cue 3357 changed ("I got faster").
 Audio and transcripts stay local in `work/audio/` (ignored).
 
+A second pass used Gemini Transcribe 1 (`work/gemini_compare.py`, result in `work/gemini_diff.tsv`,
+which marks whether Chirp agrees). It ran as twelve 15-minute clips with 10 s overlap (diarization
+only works under 15 minutes), plus a 2-minute window re-run around each of the 11 cuts so no word is
+judged without context, plus one re-run where it silently skipped 117.8-119.5 min. Cost was well
+under $1 at pay-as-you-go (batch is not offered for this model). Gemini drops short interjections
+("Yeah", "Mm") and its word times sometimes lag a cue, so on its own it matched the subtitles slightly
+less well than Chirp (0.83 vs 0.85); the two agree with each other at 0.90. Where both disagreed with
+the subtitle, only cue 2535 changed: both heard "I can't" (Liz on the prison call, a different speaker
+from the line before), not "She can".
+
 Experimental: `experimental/` holds a mixed track where the Chinese has its own timing (see its README).
 
 ## Source
