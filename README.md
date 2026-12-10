@@ -22,6 +22,17 @@ so 92% of cues are one Chinese line. The mixed track also joins a cue's English 
 in 42 characters (and dash dialogue onto one line per language when it fits), so most cues are one Chinese line
 over one English line: 2723 cues use 2 lines, 645 use 3, 19 two-speaker cues use 4.
 
+## Audio check (Google Speech-to-Text)
+
+The English subtitles were checked against the film's audio with Google Chirp 3 (`work/stt_compare.py`,
+result in `work/stt_diff.tsv`). Chirp 3 batch accepts at most 20 minutes per file and 5 files per request,
+and silently skipped long stretches inside 18-minute pieces; those were redone as clips of 3 minutes or less.
+Final coverage: all but 20 of 3,236 spoken cues. Mean match 0.85; the remaining differences are overlapping
+speech, recognition errors or normal subtitle trimming. Only cue 3357 changed ("I got faster").
+Audio and transcripts stay local in `work/audio/` (ignored).
+
+Experimental: `experimental/` holds a mixed track where the Chinese has its own timing (see its README).
+
 ## Source
 
 Subtitle tracks extracted from
