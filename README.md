@@ -38,8 +38,19 @@ judged without context, plus one re-run where it silently skipped 117.8-119.5 mi
 under $1 at pay-as-you-go (batch is not offered for this model). Gemini drops short interjections
 ("Yeah", "Mm") and its word times sometimes lag a cue, so on its own it matched the subtitles slightly
 less well than Chirp (0.83 vs 0.85); the two agree with each other at 0.90. Where both disagreed with
-the subtitle, only cue 2535 changed: both heard "I can't" (Liz on the prison call, a different speaker
-from the line before), not "She can".
+the subtitle, cue 2535 looked wrong (both heard "I can't"), but the video check below showed the
+subtitle was right, so no line changed from the Gemini audio pass.
+
+## Video check (Gemini 4 Carbon)
+
+Chinese has to pick 你/妳/你們 and 他/她/牠 where English doesn't. `work/video_check.py` sends a scene
+(480x360, audio included) with its English and Chinese lines to Gemini 4 Carbon and asks who speaks to whom
+for every line. Only the busy scenes went through: stretches where Gemini Transcribe heard 3+ voices and the
+lines carry a gendered pronoun or two speakers (24 scenes, 42 chunks, 2,100 lines, about 86 of 174 minutes).
+Cost about $9.40, almost twice the $5 estimate because of thinking tokens. Gemini 4 Hydrogen was tried on a test
+scene and made a confident wrong call, so it wasn't used.
+`work/video_collect.py` gathers the 23 flagged lines into `work/video_flags.tsv`; all were checked against
+frames. 19 were applied (see the bible), including one of my own earlier frame checks (2990) that was wrong.
 
 Experimental: `experimental/` holds a mixed track where the Chinese has its own timing (see its README).
 

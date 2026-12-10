@@ -96,6 +96,7 @@ Nathan's explanation (1015-1021): "The guy's name is Who" → 那個人的名字
 - Profanity: keep it, Taiwan register (他媽的, 靠, 幹, 爛). "fucked" (in trouble) → 完蛋了 / 被整慘了.
 - You (plural) "you guys" → 你們. Billy and Liz to Nathan's crew → 你們.
 - Second person singular: 妳 for a woman addressee (Liz, Amanda, Noel), 你 for a man or unknown.
+  Filler "you know" (no real addressee) stays 你知道. Animals take 牠 (the pony at 3063-3065).
   Cues 891-924 are Liz on the phone asking someone about prison rules (checked frames): neutral wording.
 - Quotes from letters/articles → 「」. Song lyrics in ♪ → translate, keep ♪.
 - One line of Chinese per cue where possible; a cue that is the tail of a split sentence gets
@@ -155,7 +156,17 @@ Applied after the first draft (see `work/style.py`), then a full Taiwan-usage re
 - Profanity at the English strength: Fuck → 幹; Shit → 靠; What the fuck → 這他媽的是怎樣; gotten laid → 打砲.
 - Recap scenes (1981-2043) reuse the exact Chinese of the original cues.
 - 3357 "I caught fast": frame shows Amanda-as-Liz catching a ball → 我接得越來越快了 (Google STT heard "I got faster"). 3351: she hugs both kids → 你們.
-- 2535 "She can.": Chirp 3 and Gemini Transcribe 1 both hear "I can't", spoken by Liz (prison call, limited minutes) after the other end says "you can give me a call later" → 我沒辦法，我不想浪費時間.
+- 2535 "She can.": both audio models heard "I can't", but the frame and a video check show Amanda (in the room, not Liz on the phone) saying "She can, I don't wanna waste it": Liz can call back later, don't spend the prison minutes on Amanda → 她可以晚點打，我不想浪費時間. Two agreeing transcripts are not proof.
 - Frame-checked addressees: 235 Billy hands Nathan the fruit (你); 2681 line 1 is Amanda cutting in on Billy (你),
-  line 2 Billy to Amanda (妳); 2990 Billy on the phone with a man (你); 3386 Amanda asks Nathan, who is smiling (你).
+  line 2 Billy to Amanda (妳); 2990 Nathan to Amanda at the mic (妳; an earlier note said Billy on the phone, which was wrong); 3386 Amanda asks Nathan, who is smiling (你).
   From context: 1569 Nathan to Liz (妳); 2494 Billy to his daughter (妳); 2936-2939 "she" is Liz.
+
+## Video check (Gemini 4 Carbon)
+
+`work/video_check.py` sent the 24 busiest scenes (3+ voices, 2,100 lines, about 86 min) to Gemini 4 Carbon with
+the English and Chinese and asked who speaks to whom. 23 lines flagged; every one was checked against frames.
+Applied 19: 48-49 Liz to the male caller (你); 628-629 Nathan to Billy after Liz leaves (你, 你們的案子);
+1173/1178/1181 Nathan to Christian alone (你); 1213 Nathan to Liz (妳); 1442 Nathan to Billy (你);
+1626 thanks to a man (你); 1635 Liz to Nathan (你); 2040 Amanda asks Nathan back (你); 2382, 2452, 2586,
+2990 Nathan to Amanda (妳); 2535 restored to "She can"; 3063/3065 the pony (牠).
+Kept: 40/42/44 filler "you know" (你知道); 502 "look" as a discourse marker.
