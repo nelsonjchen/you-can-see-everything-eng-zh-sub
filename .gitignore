@@ -1,0 +1,7 @@
+work/cues.txt
+.DS_Store
+__pycache__/
+.venv/
+work/pre-style/
+work/pre-review/
+work/overlimit.txt
