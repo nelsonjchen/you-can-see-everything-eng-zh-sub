@@ -182,4 +182,7 @@ Decisions recorded from it:
   (753-754, 758-759, 767-768, 777, 1027-1028), so 可以 matches the later "can" argument.
 - "keep her hands clean" → 不用弄髒手 / 不想弄髒自己的手 (2405, 3227), not literal hygiene.
 - Rejected: the multi-cue 「 quote convention (correct as is), Who's on First reading speed
-  (kept the bible forms), 白色俄羅斯 (normal Taiwan bar name), 3009 pronoun (unverified).
+  (kept the bible forms), 白色俄羅斯 (normal Taiwan bar name).
+- 3009 checked on video by Codex from frame sheets (then by eye): Nathan, on the phone, says
+  "Pardon me?" to Liz → 妳說什麼？. 3010 is Liz's reply to Nathan (Amanda repeats it as Liz's
+  line at 3014) → 你 stays.
