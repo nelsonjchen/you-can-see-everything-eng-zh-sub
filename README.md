@@ -91,3 +91,10 @@ Preview the styled track on a frame (Homebrew `ffmpeg` lacks libass; `ffmpeg-ful
 ```bash
 /opt/homebrew/opt/ffmpeg-full/bin/ffmpeg -ss 134 -copyts -i <file>.mkv -vf subtitles=You.Can.See.Everything.2026.mixed.zh-en.ass -frames:v 1 preview.jpg
 ```
+
+## Codex review (GPT-6.3-Astra)
+
+A second-opinion review of every Chinese cue by OpenAI Codex (`gpt-6.3-astra`, high reasoning, read-only
+sandbox), 13 chunks of about 250 cues, about a minute each. `work/codex/run.sh FIRST LAST` runs one chunk.
+It raised 152 flags; 131 were applied after checking against the English, mostly fixing English word
+order carried across cue pairs. See the bible's "Codex review" section.

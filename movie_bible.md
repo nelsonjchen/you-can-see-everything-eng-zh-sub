@@ -170,3 +170,16 @@ Applied 19: 48-49 Liz to the male caller (你); 628-629 Nathan to Billy after Li
 1626 thanks to a man (你); 1635 Liz to Nathan (你); 2040 Amanda asks Nathan back (你); 2382, 2452, 2586,
 2990 Nathan to Amanda (妳); 2535 restored to "She can"; 3063/3065 the pony (牠).
 Kept: 40/42/44 filler "you know" (你知道); 502 "look" as a discourse marker.
+
+## Codex review (GPT-6.3-Astra)
+
+A read-only review of every cue by OpenAI Codex `gpt-6.3-astra` (brief: `work/codex/brief.md`,
+flags `work/codex/out_*.tsv`, applied `work/codex/accepted.tsv`). 152 flags, 131 applied after
+checking each against the English. Mostly English word order carried across cue pairs
+(e.g. 2152-2154, 2806-2807, 3355-3356), 之所以 placement (16, 1988), and missed filler 你知道.
+Decisions recorded from it:
+- "a single device that can run any test" → 「單靠一台裝置 / 就可以…任何檢測」 every time
+  (753-754, 758-759, 767-768, 777, 1027-1028), so 可以 matches the later "can" argument.
+- "keep her hands clean" → 不用弄髒手 / 不想弄髒自己的手 (2405, 3227), not literal hygiene.
+- Rejected: the multi-cue 「 quote convention (correct as is), Who's on First reading speed
+  (kept the bible forms), 白色俄羅斯 (normal Taiwan bar name), 3009 pronoun (unverified).

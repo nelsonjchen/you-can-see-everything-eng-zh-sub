@@ -6,3 +6,5 @@ work/pre-style/
 work/pre-review/
 work/overlimit.txt
 work/audio/
+work/codex/log_*
+work/codex/p_*

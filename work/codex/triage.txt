@@ -1,0 +1,1216 @@
+5 [low/fluency] Attributive 的 dangles before the comparison in cue 6
+  EN-1: at the little rental / that we have down here,
+  EN:   which has been a really nice,
+  EN+1: like, port in the storm.
+  ZH-1: 在這邊租的小房子
+  ZH:   這裡真的是很棒的
+  ZH+1: 就像是風暴中的避風港
+  NEW:  這裡真的很棒
+16 [low/grammar] 之所以 belongs after the subject in this construction
+  EN-1: Well, I mean / at its simplest level,
+  EN:   I feel like the reason why
+  EN+1: Liz has been turned / into this monster is
+  ZH-1: 嗯，我是說，說得最簡單一點
+  ZH:   我覺得之所以
+  ZH+1: 莉茲被塑造成這種怪物
+  NEW:  我覺得莉茲之所以
+17 [low/grammar] Move the subject to cue 16 to repair the sentence
+  EN-1: I feel like the reason why
+  EN:   Liz has been turned / into this monster is
+  EN+1: because nobody knows / who she is. Right?
+  ZH-1: 我覺得之所以
+  ZH:   莉茲被塑造成這種怪物
+  ZH+1: 是因為沒有人知道她是誰，對吧？
+  NEW:  會被塑造成這種怪物
+20 [med/meaning] Loses the act of portraying someone as alien and frightening
+  EN-1: And, like, in absence / of knowing somebody,
+  EN:   it's really easy to make them / feel other and scary.
+  EN+1: Like, it's easy / to build up this myth
+  ZH-1: 而且，在不了解一個人的情況下
+  ZH:   很容易就會覺得對方很異類、很可怕
+  ZH+1: 就是，很容易就會建構出一套神話
+  NEW:  很容易就能把對方說得又怪又可怕
+82 [low/terminology] Bible specifies ABC for ABC Audio
+  EN-1: "and I train my mind, too."
+  EN:   From ABC Audio, this is
+  EN+1: Elizabeth Holmes on Trial.
+  ZH-1: 「也鍛鍊我的心智」
+  ZH:   ABC Audio 為您帶來
+  ZH+1: 《伊莉莎白霍姆斯受審》
+  NEW:  ABC為您帶來
+115 [low/punctuation] Redundant opening quote in a continuing quotation
+  EN-1: "Ms. Holmes has not spoken
+  EN:   "to the media since 2016."
+  EN+1: "Her trajectory launched / a cottage industry"
+  ZH-1: 「霍姆斯女士自2016年起
+  ZH:   「就沒有接受過媒體採訪」
+  ZH+1: 「她的人生軌跡催生了一整個產業」
+  NEW:  就沒有接受過媒體採訪」
+118 [low/punctuation] Redundant opening quote in a continuing quotation
+  EN-1: "of podcasts, TV shows, / Halloween costumes"
+  EN:   "and the actress / Amanda Seyfried's,"
+  EN+1: "Emmy Award-winning turn"
+  ZH-1: 「包括Podcast、節目、萬聖節裝扮
+  ZH:   「以及女演員亞曼達塞佛瑞
+  ZH+1: 「榮獲艾美獎的演出
+  NEW:  以及女演員亞曼達塞佛瑞
+119 [low/punctuation] Redundant opening quote in a continuing quotation
+  EN-1: "and the actress / Amanda Seyfried's,"
+  EN:   "Emmy Award-winning turn"
+  EN+1: "as Ms. Holmes / in the Hulu's The Dropout."
+  ZH-1: 「以及女演員亞曼達塞佛瑞
+  ZH:   「榮獲艾美獎的演出
+  ZH+1: 「在Hulu《新創大騙局》中飾演她」
+  NEW:  榮獲艾美獎的演出
+120 [low/punctuation] Redundant opening quote in a continuing quotation
+  EN-1: "Emmy Award-winning turn"
+  EN:   "as Ms. Holmes / in the Hulu's The Dropout."
+  EN+1: "The black turtlenecks, / the Kabuki red lipstick,"
+  ZH-1: 「榮獲艾美獎的演出
+  ZH:   「在Hulu《新創大騙局》中飾演她」
+  ZH+1: 「黑色高領毛衣、歌舞伎般的紅唇」
+  NEW:  在Hulu《新創大騙局》中飾演她」
+124 [low/punctuation] Redundant opening quote in a continuing quotation
+  EN-1: "somewhere along the way, / Ms. Holmes says,
+  EN:   "the person, whoever that is, / got lost."
+  EN+1: "At one point, / I tell her that I heard
+  ZH-1: 「霍姆斯女士說，不知從何時起
+  ZH:   「那個人，不管她是誰，迷失了」
+  ZH+1: 「我一度跟她說我聽說
+  NEW:  那個人，不管她是誰，迷失了」
+126 [med/fluency] 退出了飾演她的那部電影 is an awkward description of withdrawing from a role
+  EN-1: "At one point, / I tell her that I heard
+  EN:   "Jennifer Lawrence / had pulled out of
+  EN+1: "portraying her in a movie.
+  ZH-1: 「我一度跟她說我聽說
+  ZH:   「珍妮佛勞倫斯已經退出了
+  ZH+1: 「飾演她的那部電影
+  NEW:  珍妮佛勞倫斯已經辭演
+127 [med/fluency] Complete the reference to the role Lawrence withdrew from
+  EN-1: "Jennifer Lawrence / had pulled out of
+  EN:   "portraying her in a movie.
+  EN+1: "She replied, / almost reflectively,"
+  ZH-1: 「珍妮佛勞倫斯已經退出了
+  ZH:   「飾演她的那部電影
+  ZH+1: 「她幾乎是若有所思地回答：」
+  NEW:  電影中霍姆斯這個角色」
+128 [low/fluency] 幾乎是若有所思地 is an unnatural literal rendering
+  EN-1: "portraying her in a movie.
+  EN:   "She replied, / almost reflectively,"
+  EN+1: "'They're not playing me.
+  ZH-1: 「飾演她的那部電影
+  ZH:   「她幾乎是若有所思地回答：」
+  ZH+1: 「『她們演的不是我
+  NEW:  「她似乎若有所思地回答」
+130 [low/punctuation] Extra outer opening quote interrupts the nested quotation
+  EN-1: "'They're not playing me.
+  EN:   "They're playing a character / I created.'"
+  EN+1: - That seems like another... / - I did not say that.
+  ZH-1: 「『她們演的不是我
+  ZH:   「她們演的是我創造的角色』」
+  ZH+1: -這聽起來又是一件…\n-我沒說過那句話
+  NEW:  她們演的是我創造的角色』」
+131 [low/grammar] 件 is the wrong classifier for 話 in cue 132
+  EN-1: "They're playing a character / I created.'"
+  EN:   - That seems like another... / - I did not say that.
+  EN+1: ...thing that you would never / say in a million years.
+  ZH-1: 「她們演的是我創造的角色』」
+  ZH:   -這聽起來又是一件…\n-我沒說過那句話
+  ZH+1: …妳這輩子絕對不會說的話
+  NEW:  -這聽起來又是一句…\n-我沒說過那句話
+172 [low/pronoun] Discourse filler you know takes 你知道 per bible
+  EN-1: to be on the board / of your company.
+  EN:   - Hm. / - And, you know,
+  EN+1: he's a military guy,
+  ZH-1: 加入妳公司的董事會
+  ZH:   -嗯\n-然後，妳知道
+  ZH+1: 他是軍人出身
+  NEW:  -嗯\n-然後，你知道
+203 [low/pronoun] Discourse filler you know takes 你知道 per bible
+  EN-1: you defrauded investors
+  EN:   and also deceived, / you know, regulators
+  EN+1: and the public and patients
+  ZH-1: 妳詐騙了投資人
+  ZH:   也欺騙了，妳知道，監管機關
+  ZH+1: 還有大眾和病人
+  NEW:  也欺騙了，你知道，監管機關
+236 [low/Taiwan usage] 什麼來著 is northern Mandarin phrasing
+  EN-1: Pick your piece wisely.
+  EN:   - What is this, again? / - It's a pink pineapple.
+  EN+1: In talking to Liz, / it sounded like
+  ZH-1: 好好挑你要的那塊
+  ZH:   -這是什麼來著？\n-這是粉紅鳳梨
+  ZH+1: 跟莉茲聊過之後，聽起來
+  NEW:  -剛剛說這是什麼？\n-這是粉紅鳳梨
+239 [med/meaning] A passing thought is different from saying something without meaning it
+  EN-1: the vision she had / with Theranos hasn't died.
+  EN:   Is this just kind of like / a random thought,
+  EN+1: or are there plans for this?
+  ZH-1: 她對Theranos的願景並沒有消失
+  ZH:   這只是隨口說說
+  ZH+1: 還是真的有計畫？
+  NEW:  這只是一時的念頭嗎？
+292 [low/naturalness] 被什麼分心 is an unnatural passive construction
+  EN-1: Sorry, I got distracted. Um...
+  EN:   By what?
+  EN+1: - Just a thought. Um... / - What's the thought?
+  ZH-1: 抱歉，我分心了，嗯…
+  ZH:   被什麼分心？
+  ZH+1: -就一個念頭，嗯…\n-什麼念頭？
+  NEW:  什麼讓你分心了？
+302 [med/meaning] The time reference should modify when Billy knew her identity
+  EN-1: But did you know / who she was in general?
+  EN:   Like, did you know / who Elizabeth Holmes
+  EN+1: was at that time?
+  ZH-1: 但你本來就知道她這個人嗎？
+  ZH:   就是，你知道伊莉莎白霍姆斯
+  ZH+1: 當時是誰嗎？
+  NEW:  就是，你當時知道
+303 [med/meaning] The current wording asks who Holmes was at the time
+  EN-1: Like, did you know / who Elizabeth Holmes
+  EN:   was at that time?
+  EN+1: I did, yeah. I mean,
+  ZH-1: 就是，你知道伊莉莎白霍姆斯
+  ZH:   當時是誰嗎？
+  ZH+1: 我知道，對，我是說
+  NEW:  伊莉莎白霍姆斯是誰嗎？
+358 [low/pronoun] 妳跟他 is a dangling fragment for the plural address
+  EN-1: Do you feel like it would've / gone in the same direction
+  EN:   with you guys
+  EN+1: if he knew from the very start / it was you?
+  ZH-1: 妳覺得事情還會往同樣的方向發展嗎
+  ZH:   妳跟他
+  ZH+1: 如果他從一開始就知道是妳？
+  NEW:  我是說你們兩個
+364 [low/naturalness] The before-or-after question follows English word order
+  EN-1: I fell in love / in that first conversation.
+  EN:   Before or after the--
+  EN+1: she revealed she was / the founder of Theranos?
+  ZH-1: 我在第一次聊天時就愛上她了
+  ZH:   是在…之前還是之後
+  ZH+1: 她透露她是Theranos創辦人？
+  NEW:  是在她透露…
+365 [low/naturalness] Complete the question with the alternatives after the event
+  EN-1: Before or after the--
+  EN:   she revealed she was / the founder of Theranos?
+  EN+1: Probably before.
+  ZH-1: 是在…之前還是之後
+  ZH:   她透露她是Theranos創辦人？
+  ZH+1: 大概是之前
+  NEW:  自己是Theranos創辦人\n之前還是之後？
+370 [med/naturalness] 感覺就是在 is a literal rendering that sounds incomplete
+  EN-1: - So then here you were stuck-- / - And maybe in an hour,
+  EN:   you know? It was just there. / It was, like, clear.
+  EN+1: You couldn't even / see her face, though.
+  ZH-1: -所以你那時就卡在…\n-也許是一個小時內
+  ZH:   你知道嗎？感覺就是在，很明確
+  ZH+1: 可是你連她的臉都看不到
+  NEW:  你知道嗎？就是有那種感覺，很明顯
+408 [low/naturalness] 比較是你爸媽 is an awkward literal rendering
+  EN-1: I'm not gonna answer / that question.
+  EN:   More your parents.
+  EN+1: Is that where the money is, / or...?
+  ZH-1: 那個問題我不會回答
+  ZH:   比較是你爸媽
+  ZH+1: 錢是在那邊嗎，還是…？
+  NEW:  主要是你爸媽有錢？
+436 [med/meaning] An absolute denial loses the distinction in how closely she questioned him
+  EN-1: But I know that
+  EN:   I didn't question him
+  EN+1: in the way / that I otherwise would have,
+  ZH-1: 但我知道
+  ZH:   我沒有去質疑他
+  ZH+1: 像我原本會做的那樣
+  NEW:  我當時沒怎麼質疑他
+437 [med/meaning] The current fragment obscures the counterfactual and can suggest the opposite
+  EN-1: I didn't question him
+  EN:   in the way / that I otherwise would have,
+  EN+1: had that relationship / not been in place.
+  ZH-1: 我沒有去質疑他
+  ZH:   像我原本會做的那樣
+  ZH+1: 如果不是因為那段感情的話
+  NEW:  我本來會問得更仔細
+464 [low/naturalness] 每件事 is stranded before its modifying clause
+  EN-1: What's your best guess?
+  EN:   I mean, if you-- / you feel like everything
+  EN+1: that you did was above board
+  ZH-1: 妳覺得最有可能是什麼？
+  ZH:   我是說，如果妳…妳覺得每件事
+  ZH+1: 妳做的都是光明正大的
+  NEW:  我是說，如果妳…妳覺得
+465 [low/naturalness] Restore natural word order across the cue boundary
+  EN-1: I mean, if you-- / you feel like everything
+  EN:   that you did was above board
+  EN+1: and you operated in good faith / and...
+  ZH-1: 我是說，如果妳…妳覺得每件事
+  ZH:   妳做的都是光明正大的
+  ZH+1: 而且妳是本著誠信在經營，而且…
+  NEW:  妳做的每件事都光明正大
+467 [low/pronoun] The filler you know takes 你知道 per the bible
+  EN-1: and you operated in good faith / and...
+  EN:   Do you feel like / your legal team, you know,
+  EN+1: their advice has led you / to this point?
+  ZH-1: 而且妳是本著誠信在經營，而且…
+  ZH:   妳覺得是妳的律師團隊，妳知道
+  ZH+1: 他們的建議讓妳走到這一步的嗎？
+  NEW:  妳覺得是妳的律師團隊，你知道
+612 [med/grammar] 這些莉茲 reads as “these Lizs” and obscures the acquittals
+  EN-1: - So they had three patients... / - Right.
+  EN:   ...all of which Liz / was acquitted of.
+  EN+1: - Like, each of those counts. / - Yes.
+  ZH-1: -所以他們有三個病人…\n-對
+  ZH:   …而這些莉茲全都被判無罪
+  ZH+1: -就是，每一項罪名都是\n-是的
+  NEW:  …這三項指控，莉茲都獲判無罪
+631 [low/grammar] 付她做這件事 is an unnatural English calque
+  EN-1: Um, you know, / the truth is like,
+  EN:   I don't have the money / to pay her to do that.
+  EN+1: So the question would be like,
+  ZH-1: 嗯，你知道，事實是
+  ZH:   我沒有錢付她做這件事
+  ZH+1: 所以問題會是
+  NEW:  我沒錢請她做這件事
+633 [low/fluency] English word order makes the question across 633–634 awkward
+  EN-1: So the question would be like,
+  EN:   would there be a role for her
+  EN+1: in, like, the telling of / our story? I don't know.
+  ZH-1: 所以問題會是
+  ZH:   她能不能扮演某種角色
+  ZH+1: 在講述我們的故事上？我不知道
+  NEW:  在講我們的故事時
+634 [low/fluency] 在講述我們的故事上 is an awkward trailing modifier
+  EN-1: would there be a role for her
+  EN:   in, like, the telling of / our story? I don't know.
+  EN+1: But she could / help give context
+  ZH-1: 她能不能扮演某種角色
+  ZH:   在講述我們的故事上？我不知道
+  ZH+1: 但她可以幫忙提供背景
+  NEW:  她能不能扮演什麼角色？我不知道
+672 [med/meaning] Changes looking very guilty into actually being guilty
+  EN-1: that makes you look guilty?
+  EN:   Really guilty?
+  EN+1: I'm not guilty.
+  ZH-1: 讓妳看起來有罪？
+  ZH:   真的有罪？
+  ZH+1: 我沒有罪
+  NEW:  看起來很像有罪？
+674 [med/fluency] 看起來像 lacks a complement and leaves the question incomplete
+  EN-1: I'm not guilty.
+  EN:   But what if I see something / that makes you look that way?
+  EN+1: Then you'll ask questions / about it.
+  ZH-1: 我沒有罪
+  ZH:   但萬一我看到什麼讓妳看起來像呢？
+  ZH+1: 那你就針對那件事提問
+  NEW:  但萬一我看到的事讓妳顯得有罪呢？
+753 [low/fluency] 一台單一裝置 redundantly expresses “single” twice
+  EN-1: We're still filing / a lot of patents around it.
+  EN:   The fact that / we have a single device
+  EN+1: that can perform any test
+  ZH-1: 我們還在為它申請很多專利
+  ZH:   我們擁有一台單一裝置
+  ZH+1: 能執行任何檢測
+  NEW:  我們有一台裝置
+754 [med/consistency] The original claim needs 可以 for the later dispute over that exact word
+  EN-1: The fact that / we have a single device
+  EN:   that can perform any test
+  EN+1: - is a big deal. / - Mm-hm.
+  ZH-1: 我們擁有一台單一裝置
+  ZH:   能執行任何檢測
+  ZH+1: -這件事意義重大\n-嗯哼
+  NEW:  光靠它就可以做任何檢測
+758 [low/fluency] Repeats the redundant 一台單一裝置 in Nathan’s quotation
+  EN-1: So you say there,
+  EN:   "The fact that / we have a single device
+  EN+1: "that can perform any test / is a big deal."
+  ZH-1: 所以妳在那裡說
+  ZH:   「我們擁有一台單一裝置
+  ZH+1: 「能執行任何檢測，意義重大」
+  NEW:  「我們有一台裝置
+759 [med/consistency] The repeated quotation should preserve 可以 for the later wordplay
+  EN-1: "The fact that / we have a single device
+  EN:   "that can perform any test / is a big deal."
+  EN+1: But, from what I know, / you couldn't do
+  ZH-1: 「我們擁有一台單一裝置
+  ZH:   「能執行任何檢測，意義重大」
+  ZH+1: 但是，就我所知，妳沒辦法
+  NEW:  「光靠它就可以做任何檢測\n這件事意義重大」
+767 [low/fluency] 一台單一裝置 is redundant and unnatural
+  EN-1: that could do any test.
+  EN:   But if you had / a single device
+  EN+1: that could run / any test then...
+  ZH-1: 可以做任何檢測
+  ZH:   但如果妳有一台單一裝置
+  ZH+1: 可以跑任何檢測，那…
+  NEW:  但如果妳有一台裝置
+777 [low/fluency] Repeats the redundant 一台單一裝置
+  EN-1: - That's a true statement? / - Yes.
+  EN:   That you have a single device / that can perform any test?
+  EN+1: We did. / That's what we invented.
+  ZH-1: -所以那句話是真的？\n-是的
+  ZH:   妳有一台單一裝置能執行任何檢測？
+  ZH+1: 我們有，那就是我們發明的東西
+  NEW:  妳有一台裝置就可以做任何檢測？
+804 [low/fluency] 做化學方法 is an unnatural verb-object pairing
+  EN-1: And we developed that
+  EN:   for all these different / methods of chemistry
+  EN+1: that we were running, tests.
+  ZH-1: 然後我們針對
+  ZH:   當時在做的各種化學方法
+  ZH+1: 也就是檢測，開發了這個
+  NEW:  當時採用的各種化學分析方法
+949 [low/style] Reading speed exceeds 9 characters per second.
+  EN-1: I know, a lotta / funny names. Nicknames.
+  EN:   - You know, like, Sticky Feels. / - Sticky Feels.
+  EN+1: Goofy Dan.
+  ZH-1: 我知道，很多好笑的名字，綽號
+  ZH:   -像Sticky Feels\n-Sticky Feels
+  ZH+1: Goofy Dan
+  NEW:  -Sticky Feels\n-Sticky Feels
+958 [low/style] Reading speed reaches 10.3 characters per second.
+  EN-1: I'm telling you, / Who's on first,
+  EN:   What's on second, / I Don't Know's on third.
+  EN+1: Ah, but you wanna be
+  ZH-1: 我跟你說了，「誰」在一壘
+  ZH:   「什麼」在二壘\n「我不知道」在三壘
+  ZH+1: 啊，但你想當
+  NEW:  「什麼」二壘\n「我不知道」三壘
+963 [low/fluency] 球隊上 is unnatural in Taiwan Mandarin.
+  EN-1: Well I should. / Well you tell me
+  EN:   the guys' names / on the baseball team.
+  EN+1: I said, / Who's on first,
+  ZH-1: -當然知道\n-那你告訴我
+  ZH:   球隊上那些人的名字
+  ZH+1: 我說了，「誰」在一壘
+  NEW:  隊上那些球員的名字
+965 [low/style] Reading speed reaches 9.6 characters per second.
+  EN-1: I said, / Who's on first,
+  EN:   What's on second, / I Don't Know's on third.
+  EN+1: You ain't said / nothin' to me yet.
+  ZH-1: 我說了，「誰」在一壘
+  ZH:   「什麼」在二壘\n「我不知道」在三壘
+  ZH+1: 你什麼都還沒跟我說啊
+  NEW:  「什麼」二壘\n「我不知道」三壘
+974 [low/wordplay] Unquoted 誰 obscures Abbott's answer as a player's name.
+  EN-1: - Who's on first? / - Yes.
+  EN:   - I mean, the guy's name. / - Who.
+  EN+1: - The guy playing first. / - Who.
+  ZH-1: -誰在一壘？\n-對
+  ZH:   -我是說那人的名字\n-誰
+  ZH+1: -守一壘的那個人\n-誰
+  NEW:  -我是說那人的名字\n-「誰」
+975 [low/wordplay] Keep the player's name quoted consistently with cue 982.
+  EN-1: - I mean, the guy's name. / - Who.
+  EN:   - The guy playing first. / - Who.
+  EN+1: - The guy playing first base. / - Who.
+  ZH-1: -我是說那人的名字\n-誰
+  ZH:   -守一壘的那個人\n-誰
+  ZH+1: -守一壘壘包的人\n-誰
+  NEW:  -守一壘的那個人\n-「誰」
+976 [low/wordplay] Unquoted name and awkward repetition of 壘.
+  EN-1: - The guy playing first. / - Who.
+  EN:   - The guy playing first base. / - Who.
+  EN+1: - The guy on first base. / - Who is on first!
+  ZH-1: -守一壘的那個人\n-誰
+  ZH:   -守一壘壘包的人\n-誰
+  ZH+1: -在一壘上的那個人\n-「誰」在一壘！
+  NEW:  -守一壘的球員\n-「誰」
+1006 [med/meaning] Both expressions convey talking past each other, losing the overlapping speech.
+  EN-1: What did you find funny / about it?
+  EN:   That they were just talking / over and past each other
+  EN+1: in a way that I thought / was funny.
+  ZH-1: 妳覺得哪裡好笑？
+  ZH:   就是他們一直雞同鴨講、各說各話
+  ZH+1: 我覺得那樣很好笑
+  NEW:  就是他們一直搶著講，又雞同鴨講
+1027 [low/fluency] 一台單一裝置 redundantly translates “a single device.”
+  EN-1: - Yeah. / - ...by the statement,
+  EN:   "The fact that we have / a single device
+  EN+1: "that can run any test, / is a big deal,"
+  ZH-1: -對\n-…就是那句話
+  ZH:   「我們擁有一台單一裝置
+  ZH+1: 「可以跑任何檢測，意義重大」
+  NEW:  「我們有這麼一台裝置
+1040 [low/style] Filler “like” is incorrectly rendered as a comparison.
+  EN-1: I know exactly / what you're saying.
+  EN:   And it's like one of the--
+  EN+1: I, I'm really glad / you showed us this
+  ZH-1: 我完全懂你在說什麼
+  ZH:   而且這就像其中一個…
+  ZH+1: 我、我真的很高興你給我們看這個
+  NEW:  而且這就是其中一個…
+1143 [med/fluency] The interrupting dialogue leaves the verb stranded before its object in 1144.
+  EN-1: going to a freshman / college program
+  EN:   - where he had sex / - Can I-- Can I finish?
+  EN+1: with multiple other students.
+  ZH-1: 去參加一個大一的課程
+  ZH:   -在那裡跟…上床\n-我可以說完嗎？
+  ZH+1: 跟好幾個其他學生
+  NEW:  -他在那裡跟…\n-我能…能說完嗎？
+1144 [med/fluency] Complete the interrupted sentence with natural Chinese word order.
+  EN-1: - where he had sex / - Can I-- Can I finish?
+  EN:   with multiple other students.
+  EN+1: I mean, I think that's / a pretty clear example
+  ZH-1: -在那裡跟…上床\n-我可以說完嗎？
+  ZH:   跟好幾個其他學生
+  ZH+1: 我是說，我覺得這是很明顯的例子
+  NEW:  跟其他好幾個學生上床
+1223 [med/humor] Literal translation loses Sunny's sarcastic reference to being the ideal son-in-law.
+  EN-1: On how it goes today / with my parents.
+  EN:   Yes, I'm every parent's dream.
+  EN+1: Is that / your new sword?
+  ZH-1: 看今天跟我爸媽見面順不順利
+  ZH:   是啊，我是每個父母的夢想
+  ZH+1: 那是你的新劍嗎？
+  NEW:  是啊，天下父母都想要我這種女婿
+1227 [med/fluency] 去問賴瑞艾利森武士刀 is an unnatural double-object construction.
+  EN-1: Look at it. / It's fucking ancient.
+  EN:   Ask Larry Ellison about / katanas. He loves Japan.
+  EN+1: How are you on the numbers?
+  ZH-1: 妳看看它，他媽的有夠古老
+  ZH:   去問賴瑞艾利森武士刀，他超愛日本
+  ZH+1: 數字的部分準備得怎麼樣？
+  NEW:  武士刀的事去問賴瑞艾利森\n他超愛日本
+1237 [low/meaning] Sunny is advising her against looking too beautiful, not describing her preference.
+  EN-1: You're beautiful.
+  EN:   But you don't want / to be too beautiful.
+  EN+1: They won't take you seriously.
+  ZH-1: 妳很美
+  ZH:   但妳不會想要太美
+  ZH+1: 他們會不把妳當一回事
+  NEW:  但妳也不能太美
+1260 [med/tone] 我好恨妳 initially reads as hatred toward Liz instead of anguish at her situation.
+  EN-1: You're so true / and so good.
+  EN:   I hate that you have / to do this.
+  EN+1: I think she gets / fussy when I hold her
+  ZH-1: 妳是這麼真誠，這麼善良
+  ZH:   我好恨妳必須經歷這些
+  ZH+1: 我覺得我抱她的時候她會鬧
+  NEW:  妳得受這種苦，我真的很心疼
+1273 [low/pronoun] Filler “you know” takes 你 per the bible.
+  EN-1: Hey, come here.
+  EN:   If you just said that, / you know,
+  EN+1: Theranos was a comedy bit,
+  ZH-1: 嘿，過來
+  ZH:   如果妳就說，妳知道
+  ZH+1: Theranos其實是一個喜劇橋段
+  NEW:  如果妳就說，你知道
+1323 [low/fluency] 部分透過 misplaces the qualifier for partial compensation.
+  EN-1: Whatever the limitations / and the optics are gonna be,
+  EN:   I think can be potentially / compensated for in part
+  EN+1: through the dataset / and through the algorithms.
+  ZH-1: 不管光學上會有什麼限制
+  ZH:   我覺得都有可能部分透過
+  ZH+1: 資料集和演算法來彌補
+  NEW:  我覺得有一部分或許能靠
+1388 [low/unnatural] 很簡單的機會 is an awkward literal rendering
+  EN-1: And then eventually, we file / so--
+  EN:   I think the opportunity / is super simple
+  EN+1: to illustrate to people / who are watching
+  ZH-1: 然後最後，我們就提出申請，所以…
+  ZH:   我覺得這是個很簡單的機會
+  ZH+1: 可以讓觀眾看到
+  NEW:  我覺得有個很簡單的方式
+1396 [med/meaning] Illustrating means showing her digitally, not drawing a picture
+  EN-1: that in some way is really / important for the kids.
+  EN:   Like, illustrating,
+  EN+1: reading them / a book or something.
+  ZH-1: 用某種方式呈現，對孩子很重要
+  ZH:   像是，畫成圖
+  ZH+1: 唸故事書給他們聽之類的
+  NEW:  比方說，讓他們看到妳
+1452 [low/unnatural] 用對的方式使用它 is needlessly repetitive
+  EN-1: Anyway, now I'm just, like,
+  EN:   wanting to make sure that / we use it in the right way
+  EN+1: and that / it's the right thing to do.
+  ZH-1: 總之，現在我就只是
+  ZH:   想確保我們用對的方式使用它
+  ZH+1: 而且這麼做是對的
+  NEW:  想確保我們能妥善運用它
+1510 [med/meaning] 重建那個想法 obscures the distinction between pursuing the idea again and rebuilding the company
+  EN-1: It's because I don't have / anything to hide.
+  EN:   I'm building the idea again. / It's not Theranos.
+  EN+1: But it's--
+  ZH-1: 那是因為我沒什麼好隱瞞的
+  ZH:   我在重建那個想法，不是Theranos
+  ZH+1: 但它是…
+  NEW:  我是在重新實現那個構想\n不是重建Theranos
+1561 [low/pronoun] Filler “you know” takes 你 per the bible
+  EN-1: 'cause you're gonna be gone / for a very--
+  EN:   You know, / it's a very long time.
+  EN+1: You won't be able to--
+  ZH-1: 因為妳要離開很…
+  ZH:   妳知道，很長一段時間
+  ZH+1: 妳會沒辦法…
+  NEW:  你知道，很長一段時間
+1587 [med/fluency] The subject and its modifier are reversed across cues 1587–1588
+  EN-1: but you watch, / a few decades from now,
+  EN:   - Okay. / - ...the whole story
+  EN+1: is gonna be coming out / about my daughter.
+  ZH-1: 但你看著吧，幾十年後
+  ZH:   -好\n-…整個真相
+  ZH+1: 關於我女兒的，都會水落石出
+  NEW:  -好\n-…關於我女兒的
+1588 [med/fluency] Complete the reordered sentence while preserving the father's claim
+  EN-1: - Okay. / - ...the whole story
+  EN:   is gonna be coming out / about my daughter.
+  EN+1: - Our daughter. / - Oh, hey.
+  ZH-1: -好\n-…整個真相
+  ZH:   關於我女兒的，都會水落石出
+  ZH+1: -我們的女兒\n-喔，嘿
+  NEW:  一切真相都會水落石出
+1681 [med/translation] High resolution describes how they detect differences, not a starting point
+  EN-1: at a specific molecule
+  EN:   and start with extremely / high resolution,
+  EN+1: tell you what's different / about its fingerprint today
+  ZH-1: 一個特定的分子
+  ZH:   從極高的解析度開始
+  ZH+1: 告訴你它今天的指紋
+  NEW:  一開始就能以極高的解析度
+1688 [low/fluency] Lasers emit light rather than “have” light
+  EN-1: Okay.
+  EN:   So those lasers can be 10,000
+  EN+1: different wavelengths / of light, each.
+  ZH-1: 好
+  ZH:   這些雷射各自可以有一萬種
+  ZH+1: 不同波長的光
+  NEW:  每台雷射都能發出1萬種
+1746 [med/translation] “Appreciate” acknowledges the reasoning behind the questions rather than expressing gratitude
+  EN-1: And there're people / doing it right now.
+  EN:   I appreciate / the line of questioning
+  EN+1: but I think that, / like, the truth is,
+  ZH-1: 而現在就有人在做這件事
+  ZH:   我很感謝你這個方向的提問
+  ZH+1: 但我覺得，就是，事實是
+  NEW:  我懂你為什麼這樣問
+1765 [low/fluency] 你到此為止 is an unnatural command in Taiwanese Mandarin
+  EN-1: And people paid money for it.
+  EN:   - So the point of-- / - You're done. Right now.
+  EN+1: Wait. What's going on?
+  ZH-1: 而且大家還付錢買了
+  ZH:   -所以重點是…\n-你到此為止，現在就停
+  ZH+1: 等等，怎麼了？
+  NEW:  -所以重點是…\n-夠了，現在就停
+1770 [med/translation] Drops Nathan's insistence that he wants to know the issue
+  EN-1: If you'd like / to talk about it,
+  EN:   - turn off the cameras. / - I wanna know the issue.
+  EN+1: I'm asking you to turn off / the cameras so--
+  ZH-1: 如果你想談這件事
+  ZH:   -就關掉攝影機\n-是什麼問題
+  ZH+1: 我是請你把攝影機關掉，這樣…
+  NEW:  -就先停拍\n-我想知道問題在哪
+1811 [med/grammar] Missing causal link between being remembered and their relationship
+  EN-1: Is the thing that
+  EN:   she thinks she will be / remembered for...
+  EN+1: Mm-hm.
+  ZH-1: 就是
+  ZH:   她覺得自己會被記住的…
+  ZH+1: 嗯哼
+  NEW:  她覺得能讓世人記住她的…
+1851 [low/naturalness] 替自己挺身而出的紀錄 sounds bureaucratic in conversation
+  EN-1: Do you feel like she has / a track record of
+  EN:   standing up for herself / in relationships?
+  EN+1: No.
+  ZH-1: 你覺得她過去在感情中
+  ZH:   有替自己挺身而出的紀錄嗎？
+  ZH+1: 沒有
+  NEW:  有為自己站出來過嗎？
+1867 [med/grammar] The nested relative clause across 1867–1868 is difficult to parse
+  EN-1: So-- so you / know this guy? You've met--
+  EN:   He's a guy who just / hates seeing people who are
+  EN+1: wrongfully accused of things.
+  ZH-1: 所以…所以你認識這個人？你見過…
+  ZH:   他就是一個很看不下去
+  ZH+1: 有人被冤枉的人
+  NEW:  他這個人最看不得
+1868 [med/grammar] Complete the preceding sentence without the dangling 的人
+  EN-1: He's a guy who just / hates seeing people who are
+  EN:   wrongfully accused of things.
+  EN+1: He also happens to run
+  ZH-1: 他就是一個很看不下去
+  ZH:   有人被冤枉的人
+  ZH+1: 他剛好也經營
+  NEW:  有人被冤枉
+1875 [low/grammar] The second object of 佩服 needs a noun phrase
+  EN-1: Look, I really admire / his conviction
+  EN:   and effort to try / and help Liz.
+  EN+1: But he's using
+  ZH-1: 聽著，我真的很佩服他的信念
+  ZH:   還有他努力想幫莉茲
+  ZH+1: 但他用的是
+  NEW:  還有他為了幫莉茲付出的努力
+1944 [med/meaning] Filler “like” becomes a comparison, obscuring the actual type of club
+  EN-1: - that also has strippers. / - Oh.
+  EN:   But, it's like a music club / in Miami.
+  EN+1: Oh, okay.
+  ZH-1: -只是也有脫衣舞孃\n-喔
+  ZH:   但它就像是邁阿密的一間音樂夜店
+  ZH+1: 喔，好
+  NEW:  但那是邁阿密的一間音樂夜店
+1954 [low/style] Missing opening quote on the continuation cue
+  EN-1: - Yes. / - Or "I'm giving you
+  EN:   18 months."
+  EN+1: Once I looked it up, you know,
+  ZH-1: -對\n-或是「我判你
+  ZH:   18個月」
+  ZH+1: 等我查了之後，你知道
+  NEW:  「18個月」
+1974 [low/meaning] 能動 suggests physical movement rather than a functioning prototype
+  EN-1: every time she goes to, like, / the different investors,
+  EN:   they say, where's / the working prototype,
+  EN+1: right? And it's--
+  ZH-1: 每次她去找，就是，不同的投資人
+  ZH:   他們都會問，能動的原型機在哪裡
+  ZH+1: 對吧？然後就…
+  NEW:  他們都會問，能用的原型機在哪裡
+1988 [med/grammar] 之所以 is misplaced before the subject
+  EN-1: Well, I mean, / at its simplest level,
+  EN:   I feel like the reason why Liz
+  EN+1: has been turned / into this monster is
+  ZH-1: 嗯，我是說，說得最簡單一點
+  ZH:   我覺得之所以莉茲
+  ZH+1: 會被塑造成這樣的怪物
+  NEW:  我覺得莉茲之所以
+2000 [med/grammar] 我錯在他覺得 makes his opinion sound like her mistake
+  EN-1: Okay.
+  EN:   What I was doing / wrong is he doesn't think
+  EN+1: that I'm mixing them / vigorously--
+  ZH-1: 好
+  ZH:   我錯在他覺得
+  ZH+1: 我打得不夠用力…
+  NEW:  我哪裡做錯？他覺得
+2071 [med/unnatural] Clumsy literal construction across cues 2071–2072
+  EN-1: she didn't wanna be / in pictures, but like...
+  EN:   But that's not / the kind of person
+  EN+1: that could create / what she created.
+  ZH-1: 她不想上鏡頭，但是，就是…
+  ZH:   但那不是那種
+  ZH+1: 能創造出她創造的東西的人
+  NEW:  但這種人根本沒辦法
+2072 [med/unnatural] Repetition of 創造 makes the sentence hard to follow
+  EN-1: But that's not / the kind of person
+  EN:   that could create / what she created.
+  EN+1: - What? What kind of person? / - Theranos.
+  ZH-1: 但那不是那種
+  ZH:   能創造出她創造的東西的人
+  ZH+1: -什麼？哪種人？\n-Theranos
+  NEW:  打造出她那樣的事業
+2103 [low/unnatural] 有一下子幻想過 is unidiomatic
+  EN-1: Not that I would do this,
+  EN:   but I fantasized, / for a minute, like,
+  EN+1: playing her, "post-trial."
+  ZH-1: 我不是說我會這麼做
+  ZH:   但我有一下子幻想過，就是
+  ZH+1: 演她「審判後」的樣子
+  NEW:  但有那麼一刻我幻想過，就是
+2114 [med/unnatural] 揮之不去 lacks a subject and leaves the thought unclear
+  EN-1: Wow. Yeah.
+  EN:   I feel, like, a-- / Feel, like, a little haunted.
+  EN+1: Um, because I have to just sit / with the discomfort of
+  ZH-1: 哇，對
+  ZH:   我覺得有點…覺得有點揮之不去
+  ZH+1: 嗯，因為我只能忍受那種不舒服
+  NEW:  我有點…感覺那些畫面一直纏著我
+2145 [low/unnatural] 還有點會想起的 is an unnatural rendering of the hesitation
+  EN-1: like, something / that happened here,
+  EN:   that I still sort of, / think about?
+  EN+1: Yeah.
+  ZH-1: 就是，在這裡發生的某件事
+  ZH:   我到現在還有點會想起的？
+  ZH+1: 好
+  NEW:  我到現在偶爾還會想起來
+2152 [low/unnatural] Restructure cues 2152–2154 to avoid English word order
+  EN-1: Yeah.
+  EN:   Basically, I went down / to meet her
+  EN+1: and Billy for the first time, / in San Diego,
+  ZH-1: 對
+  ZH:   基本上，我南下去見她
+  ZH+1: 和比利，第一次，在聖地牙哥
+  NEW:  基本上，我南下聖地牙哥
+2153 [med/unnatural] 第一次 is stranded between the people and the location
+  EN-1: Basically, I went down / to meet her
+  EN:   and Billy for the first time, / in San Diego,
+  EN+1: after I heard a rumor / through the grapevine
+  ZH-1: 基本上，我南下去見她
+  ZH:   和比利，第一次，在聖地牙哥
+  ZH+1: 在我聽到小道消息之後
+  NEW:  第一次跟她和比利見面
+2154 [low/unnatural] Postposed time clause disrupts the following explanation
+  EN-1: and Billy for the first time, / in San Diego,
+  EN:   after I heard a rumor / through the grapevine
+  EN+1: that maybe she was interested / in having her life documented.
+  ZH-1: 和比利，第一次，在聖地牙哥
+  ZH:   在我聽到小道消息之後
+  ZH+1: 說她可能有興趣把她的人生記錄下來
+  NEW:  之前我聽到小道消息
+2201 [med/grammar] 把 construction incorrectly makes the ice pick the object being pierced
+  EN-1: But I actually think / he's really sticking
+  EN:   the ice pick through his hand.
+  EN+1: Like I saw in an interview, / he said he, like,
+  ZH-1: 但我其實認為他真的
+  ZH:   把冰錐刺穿了他的手
+  ZH+1: 我看過一個訪問，他說他
+  NEW:  用冰錐刺穿了自己的手
+2208 [med/translation] Completes the entire thought prematurely, causing repetition in 2209
+  EN-1: And what I find / so interesting about you,
+  EN:   is that in the aftermath / of everything
+  EN+1: that's happened with you,
+  ZH-1: 而我覺得妳很有意思的地方是
+  ZH:   在妳經歷了這一切之後
+  ZH+1: 在妳身上發生的這一切
+  NEW:  在妳身上發生了
+2209 [med/translation] Repeats the preceding cue instead of completing its clause
+  EN-1: is that in the aftermath / of everything
+  EN:   that's happened with you,
+  EN+1: with the reputation you have,
+  ZH-1: 在妳經歷了這一切之後
+  ZH:   在妳身上發生的這一切
+  ZH+1: 以妳現在的名聲
+  NEW:  這麼多事之後
+2239 [low/unnatural] Move the destination before the filming action
+  EN-1: We basically went / from that first meeting
+  EN:   to coming down to shoot
+  EN+1: in the San Diego house / they were renting...
+  ZH-1: 我們基本上從第一次見面
+  ZH:   到南下拍攝
+  ZH+1: 在他們租的聖地牙哥那間房子
+  NEW:  到南下聖地牙哥
+2240 [med/unnatural] Current wording makes San Diego sound like the thing they rented
+  EN-1: to coming down to shoot
+  EN:   in the San Diego house / they were renting...
+  EN+1: - Yeah. / - ...within a week.
+  ZH-1: 到南下拍攝
+  ZH:   在他們租的聖地牙哥那間房子
+  ZH+1: -對\n-…一週之內
+  NEW:  在他們租的房子裡開拍…
+2286 [low/pronoun] Generic you becomes a direct address to someone absent from the meeting
+  EN-1: - really what to say. Yeah. / - For sure. Of course.
+  EN:   And then / you could hear
+  EN+1: her oldest child, / like, sort of
+  ZH-1: -該說什麼，對\n-當然，那當然
+  ZH:   然後你可以聽到
+  ZH+1: 她的大兒子，就是，在
+  NEW:  然後就聽得到
+2287 [low/translation] 大兒子 implies multiple sons, whereas Wills is the older of two children
+  EN-1: And then / you could hear
+  EN:   her oldest child, / like, sort of
+  EN+1: yelling and playing / in another room.
+  ZH-1: 然後你可以聽到
+  ZH:   她的大兒子，就是，在
+  ZH+1: 另一個房間大叫、玩耍
+  NEW:  她家老大，就是，在
+2327 [low/name] Move Harry here to fit his full title within the next cue's reading limit
+  EN-1: of documentary subjects / getting paid.
+  EN:   The Meghan Markle
+  EN+1: and Prince Harry documentary / on Netflix,
+  ZH-1: 都是紀錄片的當事人有拿錢
+  ZH:   梅根
+  ZH+1: 和哈利的Netflix紀錄片
+  NEW:  梅根和哈利王子
+2328 [low/name] Prince Harry should be 哈利王子 per the bible
+  EN-1: The Meghan Markle
+  EN:   and Prince Harry documentary / on Netflix,
+  EN+1: I read somewhere / that they got paid
+  ZH-1: 梅根
+  ZH:   和哈利的Netflix紀錄片
+  ZH+1: 我在哪裡讀到他們拿了
+  NEW:  拍的那部Netflix紀錄片
+2359 [med/fluency] The misplaced time clause makes 2359–2361 hard to follow
+  EN-1: Yup.
+  EN:   I'd assumed that even though, / like, Liz wasn't in the room
+  EN+1: when he started / making demands,
+  ZH-1: 對
+  ZH:   我原本以為，雖然莉茲不在場
+  ZH+1: 在他開始提出要求的時候
+  NEW:  我原本以為，雖然他開始提要求時
+2360 [med/fluency] Complete the concessive clause before returning to Billy
+  EN-1: I'd assumed that even though, / like, Liz wasn't in the room
+  EN:   when he started / making demands,
+  EN+1: he would eventually, like,
+  ZH-1: 我原本以為，雖然莉茲不在場
+  ZH:   在他開始提出要求的時候
+  ZH+1: 他最後還是會，就是
+  NEW:  莉茲並不在場
+2405 [med/idiom] Literal translation of keeping her hands clean sounds like physical hygiene
+  EN-1: it was just all a ruse / or a scheme
+  EN:   to keep her hands clean
+  EN+1: while her partner / does the dirty work
+  ZH-1: 這一切都只是個幌子或計謀
+  ZH:   好讓她的手保持乾淨
+  ZH+1: 髒事都由她的伴侶來做
+  NEW:  好讓她自己不用弄髒手
+2438 [med/meaning] 很私人的 suggests privacy instead of personal stakes
+  EN-1: I don't wanna let it happen.
+  EN:   That's just personal, for me.
+  EN+1: I get it. Yeah.
+  ZH-1: 我不想讓這種事發生
+  ZH:   這對我來說是很私人的
+  ZH+1: 我懂，對
+  NEW:  這件事我自己很在意
+2499 [low/joke] The cocktail joke is obscure without identifying the drink
+  EN-1: So you got it really going on.
+  EN:   It's a White Russian.
+  EN+1: - You got it goin' on, huh? / - Wills, guess who it is.
+  ZH-1: 所以妳真的超有型的
+  ZH:   這是白色俄羅斯
+  ZH+1: -妳超有型的，對不對？\n-威爾斯，猜猜是誰
+  NEW:  這是白俄羅斯調酒
+2505 [low/style] Exceeds the bible's nine-character-per-second limit
+  EN-1: You will not be charged / for this call.
+  EN:   - Okay, you ready? Okay, once-- / - This call is from...
+  EN+1: We only have two minutes / with Mommy right now.
+  ZH-1: 這通電話不會向您收費
+  ZH:   -準備好了嗎？\n-這通電話來自…
+  ZH+1: 我們只能跟媽咪講兩分鐘
+  NEW:  -好了嗎？\n-這通電話來自…
+2525 [med/fluency] 毀了妳 creates a misleading break before the awkward possessive in 2526
+  EN-1: I didn't think it was gonna be / right now.
+  EN:   I'm so sorry. I don't wanna / ruin your two minutes
+  EN+1: with your beautiful family.
+  ZH-1: 我沒想到會是現在
+  ZH:   真的很抱歉，我不想毀了妳
+  ZH+1: 跟妳美好家庭的這兩分鐘
+  NEW:  真的很抱歉，我不想破壞妳
+2526 [med/fluency] 跟妳美好家庭的這兩分鐘 is unnatural Chinese
+  EN-1: I'm so sorry. I don't wanna / ruin your two minutes
+  EN:   with your beautiful family.
+  EN+1: We're having a good talk. / Hopefully--
+  ZH-1: 真的很抱歉，我不想毀了妳
+  ZH:   跟妳美好家庭的這兩分鐘
+  ZH+1: 我們聊得很愉快，希望…
+  NEW:  和家人這兩分鐘的美好時光
+2537 [med/style] Billy and the children speak separately in the SDH
+  EN-1: Okay, uh...
+  EN:   Say "bye Mommy!" / Bye Mommy!
+  EN+1: - Wills, big bye! / - Bye!
+  ZH-1: 好，呃…
+  ZH:   說「掰掰媽咪！」掰掰媽咪！
+  ZH+1: -威爾斯，大聲說掰掰！\n-掰掰！
+  NEW:  -說「掰掰媽咪！」\n-掰掰媽咪！
+2551 [med/meaning] 大股東 loses the explicit majority ownership claim
+  EN-1: a billion and a half dollars, / personally,
+  EN:   and still been a majority / shareholder in the business.
+  EN+1: How are you guys / making money now?
+  ZH-1: 15億美元
+  ZH:   而且還是公司的大股東
+  ZH+1: 你們現在怎麼賺錢？
+  NEW:  而且還能持有公司過半的股份
+2607 [low/naturalness] 這是這一段文字 is an awkward literal rendering
+  EN-1: but she sends me / an email saying,
+  EN:   here's this line of text, / and I copy it and I paste it
+  EN+1: and I put it on the internet, / but she writes it.
+  ZH-1: 但她會寄電子郵件給我說
+  ZH:   這是這一段文字，然後我複製貼上
+  ZH+1: 貼上網，但內容是她寫的
+  NEW:  「就這一句」，然後我就複製貼上
+2614 [med/meaning] Not specifying a post is different from intending it to stay private
+  EN-1: No, she just trusts me.
+  EN:   Some things / that she doesn't frame
+  EN+1: as, like, for the internet, / I put up-- put there.
+  ZH-1: 不，她就是信任我
+  ZH:   有些她沒有打算
+  ZH+1: 要放上網路的東西，我也放上去了
+  NEW:  有些內容她沒特別說
+2615 [med/meaning] Preserve the distinction between explicit instructions and intent
+  EN-1: Some things / that she doesn't frame
+  EN:   as, like, for the internet, / I put up-- put there.
+  EN+1: How did it begin?
+  ZH-1: 有些她沒有打算
+  ZH:   要放上網路的東西，我也放上去了
+  ZH+1: 這是怎麼開始的？
+  NEW:  是要發上網的，我也發…發了
+2682 [low/naturalness] English word order leaves the time phrase dangling
+  EN-1: - You said yourself-- / - Your experience
+  EN:   with social media / hasn't exactly been successful
+  EN+1: over the course / of the last six months.
+  ZH-1: -你自己說過…\n-妳在社群上
+  ZH:   表現可不算成功
+  ZH+1: 在過去這六個月
+  NEW:  過去這半年的表現
+2683 [low/naturalness] Complete the reordered sentence with the punchline
+  EN-1: with social media / hasn't exactly been successful
+  EN:   over the course / of the last six months.
+  EN+1: It's been very successful, actually.
+  ZH-1: 表現可不算成功
+  ZH:   在過去這六個月
+  ZH+1: 其實非常成功
+  NEW:  可不算成功
+2688 [low/naturalness] The person being criticized is awkwardly tacked on afterward
+  EN-1: Yeah, Amanda was getting / dragged on social media
+  EN:   because she said / something shitty
+  EN+1: about Charlie Kirk.
+  ZH-1: 對，亞曼達在社群媒體上被罵翻了
+  ZH:   因為她講了很爛的話
+  ZH+1: 關於查理柯克的
+  NEW:  因為她把查理柯克
+2689 [low/naturalness] Complete the preceding clause naturally
+  EN-1: because she said / something shitty
+  EN:   about Charlie Kirk.
+  EN+1: I just said / he was hateful.
+  ZH-1: 因為她講了很爛的話
+  ZH:   關於查理柯克的
+  ZH+1: 我只是說他充滿仇恨
+  NEW:  說得很難聽
+2699 [low/naturalness] 講他一下 can mean telling him off
+  EN-1: - And-- / - I hope his voice carries far.
+  EN:   Can I say something about him, / real quick?
+  EN+1: You're not gonna / like my political beliefs,
+  ZH-1: -而且…\n-我希望他的聲音能傳得很遠
+  ZH:   我可以很快講他一下嗎？
+  ZH+1: 妳不會喜歡我的政治觀
+  NEW:  我能簡短談談他嗎？
+2716 [low/naturalness] 給你多一點背景 is an English calque
+  EN-1: I hear what you're saying.
+  EN:   I'm just giving you / a little bit more context--
+  EN+1: Yeah, I'm going / to ruin their lives.
+  ZH-1: 我懂你的意思
+  ZH:   我只是在給你多一點背景…
+  ZH+1: 對，我要毀了他們的人生
+  NEW:  我只是想讓你多了解一點內情…
+2773 [med/meaning] 就只有我 contradicts the children being in the car
+  EN-1: When I left the prison / the other day
+  EN:   with both of the kids / in the car and just me,
+  EN+1: there's three cars / tailing my car.
+  ZH-1: 前幾天我離開監獄的時候
+  ZH:   兩個孩子都在車上，就只有我
+  ZH+1: 有三台車在跟蹤我的車
+  NEW:  車上就我跟兩個孩子
+2806 [med/naturalness] The question ends prematurely before the deal is specified
+  EN-1: Is Liz aware of the details
+  EN:   of the deal you made for her
+  EN+1: to appear in this documentary?
+  ZH-1: 莉茲知道
+  ZH:   你替她談成的那筆交易的細節嗎
+  ZH+1: 關於她參與這部紀錄片的？
+  NEW:  你為了讓她參與這部紀錄片
+2807 [med/naturalness] Complete the question without a dangling modifier
+  EN-1: of the deal you made for her
+  EN:   to appear in this documentary?
+  EN+1: Which-- Which details?
+  ZH-1: 你替她談成的那筆交易的細節嗎
+  ZH:   關於她參與這部紀錄片的？
+  ZH+1: 哪些…哪些細節？
+  NEW:  談妥的交易細節嗎？
+2822 [low/naturalness] The central claim is awkwardly introduced twice
+  EN-1: No.
+  EN:   The central thing
+  EN+1: that you guys have been trying / to argue from the beginning is
+  ZH-1: 沒有
+  ZH:   最核心的一點
+  ZH+1: 你們從一開始就一直在主張的是
+  NEW:  你們從一開始
+2823 [low/naturalness] Complete the reordered introduction to the claim
+  EN-1: The central thing
+  EN:   that you guys have been trying / to argue from the beginning is
+  EN+1: Liz is someone / who doesn't care about money.
+  ZH-1: 最核心的一點
+  ZH:   你們從一開始就一直在主張的是
+  ZH+1: 莉茲是一個不在乎錢的人
+  NEW:  最想強調的一點就是
+2834 [med/meaning] Back-end participation is not necessarily limited to box office revenue
+  EN-1: I mean, / when you profit off, like,
+  EN:   the back end of a movie,
+  EN+1: like, that doesn't pay out / until the movie comes out.
+  ZH-1: 我是說，如果你拿的是，就是
+  ZH:   電影的票房分紅
+  ZH+1: 那要等電影上映才會給錢
+  NEW:  電影的收益分紅
+2840 [low/fluency] The placement of 一部分 makes the following noun phrase awkward
+  EN-1: When you said-
+  EN:   you said that Liz knew / some of the details
+  EN+1: of the deal that you made.
+  ZH-1: 你剛剛說…
+  ZH:   你說莉茲知道一部分
+  ZH+1: 你談成的那筆交易的細節
+  NEW:  你說你談成的那筆交易
+2841 [low/fluency] Complete the reordered sentence with a natural partitive
+  EN-1: you said that Liz knew / some of the details
+  EN:   of the deal that you made.
+  EN+1: - Yeah. / - What were those details?
+  ZH-1: 你說莉茲知道一部分
+  ZH:   你談成的那筆交易的細節
+  ZH+1: -對\n-那些細節是什麼？
+  NEW:  莉茲知道其中一些細節
+2911 [med/meaning] Guarded means she carefully rations her allotted minutes
+  EN-1: Is she gonna be around / to talk?
+  EN:   She's very guarded with / her minutes, on the phone.
+  EN+1: So I think--
+  ZH-1: 她會有空講電話嗎？
+  ZH:   她很珍惜她的通話分鐘數
+  ZH+1: 所以我覺得…
+  NEW:  她打電話很省，每分鐘都算得很仔細
+2943 [low/fluency] 是知情還配合 is grammatically awkward
+  EN-1: If they think that she is
+  EN:   knowingly / facilitating recording,
+  EN+1: she could get sent to / a higher security facility,
+  ZH-1: 如果他們認為她
+  ZH:   是知情還配合錄音
+  ZH+1: 她可能會被送到戒護等級更高的監獄
+  NEW:  明知對方在錄音還配合
+2972 [low/grammar] The call is monitored and needs a passive construction
+  EN-1: This call will be recorded / and subject to
+  EN:   - monitoring at any time. / - Let's just cut the mic, Rich.
+  EN+1: Cut my audio.
+  ZH-1: 這通電話將會錄音，並可能
+  ZH:   -隨時監聽\n-瑞奇，把麥克風關掉
+  ZH+1: 把我的收音關掉
+  NEW:  -隨時被監聽\n-瑞奇，關掉麥克風
+3009 [med/pronoun] Nathan is addressing Amanda playing Liz
+  EN-1: What do you mean?
+  EN:   Pardon me?
+  EN+1: What do you mean by that?
+  ZH-1: 什麼意思？
+  ZH:   你說什麼？
+  ZH+1: 你那是什麼意思？
+  NEW:  妳說什麼？
+3020 [med/meaning] 全區封鎖 adds an unsupported facility-wide lockdown
+  EN-1: "How was your day?"
+  EN:   It's like, well, I'm in a cell / and locked down a lot.
+  EN+1: Mm-hm.
+  ZH-1: 「妳今天過得怎麼樣？」
+  ZH:   就是，我在牢房，還常常全區封鎖
+  ZH+1: 嗯哼
+  NEW:  就是，我在牢房裡，常常不能出去
+3024 [low/fluency] 通話分鐘數早就超過了 is an awkward literal rendering
+  EN-1: Oh, gosh. / This guy's gonna hang up.
+  EN:   I went way past my minutes, / but I just--
+  EN+1: You need to come visit.
+  ZH-1: 喔，天啊，這個人要掛電話了
+  ZH:   我的通話分鐘數早就超過了，但我…
+  ZH+1: 你一定要來看我
+  NEW:  我已經超時很久了，但我只是…
+3042 [low/style] Sort of like is a filler here, not a comparison
+  EN-1: That's why / she wants you to come.
+  EN:   But then / the issue is, sort of like,
+  EN+1: we don't have the ability
+  ZH-1: 所以她才要你去
+  ZH:   但問題是，有點像是
+  ZH+1: 我們沒辦法
+  NEW:  但問題是，就是…
+3053 [low/pronoun] Filler “you know” takes 你知道 per the bible
+  EN-1: very good performer,
+  EN:   but, you know, you're not her.
+  EN+1: No, I know.
+  ZH-1: 非常好的表演者
+  ZH:   但是，妳知道，妳不是她
+  ZH+1: 不，我知道
+  NEW:  但是，你知道，妳不是她
+3079 [low/fluency] The current split leaves the duration disconnected from the visit
+  EN-1: So, my thinking is, / if I get there right at 8:00,
+  EN:   that I'll have, like, / a full hour
+  EN+1: with her, at least, / before he shows up.
+  ZH-1: 所以我想，如果我8點準時到
+  ZH:   我就會有，就是，整整一個小時
+  ZH+1: 至少在他出現前，可以跟她相處
+  NEW:  我就能，就是，趁他還沒來
+3080 [low/meaning] At least modifies the hour, not the time before Billy arrives
+  EN-1: that I'll have, like, / a full hour
+  EN:   with her, at least, / before he shows up.
+  EN+1: Then the door opens
+  ZH-1: 我就會有，就是，整整一個小時
+  ZH:   至少在他出現前，可以跟她相處
+  ZH+1: 然後門打開了
+  NEW:  跟她相處至少一整個小時
+3092 [low/fluency] 有點晃到 is an unnatural rendering of casual wandering
+  EN-1: Yeah.
+  EN:   And then I sort of wander over / to the vending machines,
+  EN+1: and I'm looking at those,
+  ZH-1: 對
+  ZH:   然後我就有點晃到販賣機那邊
+  ZH+1: 我在看那些販賣機
+  NEW:  然後我就晃到販賣機那邊
+3103 [med/meaning] Reads as though she watched Nathan approach, reversing the movement
+  EN-1: and it's her.
+  EN:   She looked right at me, / came towards me, I stood up,
+  EN+1: and she hugged me.
+  ZH-1: 是她
+  ZH:   她直直看著我走過來，我站起來
+  ZH+1: 然後她抱了我
+  NEW:  她直視著我，朝我走來，我站起來
+3203 [low/fluency] The nested possessives and trailing modifier in 3204 make the question awkward
+  EN-1: did Billy ever / tell you the details
+  EN:   of the deal he made
+  EN+1: for your involvement / in this project?
+  ZH-1: 比利有沒有告訴過妳
+  ZH:   他談成的那筆交易的細節
+  ZH+1: 關於妳參與這個計畫的？
+  NEW:  關於妳參與這部片的事
+3204 [low/fluency] Complete the question with the terms Billy negotiated
+  EN-1: of the deal he made
+  EN:   for your involvement / in this project?
+  EN+1: I...
+  ZH-1: 他談成的那筆交易的細節
+  ZH:   關於妳參與這個計畫的？
+  ZH+1: 我…
+  NEW:  他談妥了哪些條件？
+3227 [med/idiom] Literal hand hygiene phrasing obscures the idiom about avoiding complicity
+  EN-1: It's starting / to feel like she...
+  EN:   is just trying / to keep her hands clean.
+  EN+1: 'Cause it's interesting,
+  ZH-1: 開始讓人覺得她…
+  ZH:   就是想要讓自己的雙手保持乾淨
+  ZH+1: 因為這很有意思
+  NEW:  就是不想弄髒自己的手
+3257 [low/fluency] 從妳參與…來獲利 is an unnatural construction
+  EN-1: He negotiated a deal
+  EN:   to profit off / your participation
+  EN+1: in this movie,
+  ZH-1: 他談了一筆交易
+  ZH:   要從妳參與這部電影
+  ZH+1: 來獲利
+  NEW:  要藉著妳參與這部電影
+3280 [low/fluency] 得到任何幫助 sounds translated in this exasperated outburst
+  EN-1: This is so frustrating.
+  EN:   What does she-- / How is she gonna get any help
+  EN+1: if she's just like,
+  ZH-1: 這真的很讓人抓狂
+  ZH:   她到底在…她要怎麼得到任何幫助
+  ZH+1: 如果她就這樣
+  NEW:  她到底在…這樣誰幫得了她
+3296 [low/fluency] The stacked modifiers make 那張自己的照片 unnatural
+  EN-1: he's making on your behalf?
+  EN:   That photo of yourself / that you hate
+  EN+1: is currently blown up / on billboards
+  ZH-1: 他代表妳做了哪些決定？
+  ZH:   妳討厭的那張自己的照片
+  ZH+1: 現在被放大在看板上
+  NEW:  那張妳很討厭的個人照
+3355 [med/grammar] The adjectives run into the following prepositional phrase without a grammatical link
+  EN-1: I did not sense fear.
+  EN:   I sensed just complete, / unbridled,
+  EN+1: genuine love for this man.
+  ZH-1: 我沒有感覺到恐懼
+  ZH:   我只感覺到全然、毫無保留
+  ZH+1: 對這個男人真摯的愛
+  NEW:  我只感覺到她全心全意
+3356 [med/grammar] Complete the description of her unrestrained, genuine love
+  EN-1: I sensed just complete, / unbridled,
+  EN:   genuine love for this man.
+  EN+1: I caught fast. Come here.
+  ZH-1: 我只感覺到全然、毫無保留
+  ZH:   對這個男人真摯的愛
+  ZH+1: 我接得越來越快了，過來
+  NEW:  毫無保留地真心愛著這個男人
+3370 [med/fluency] 欺騙或操弄的 leaves both verbs without a clear object and ends awkwardly
+  EN-1: where she was...
+  EN:   being deceitful / or manipulative...
+  EN+1: and you're not including it, / because you're...
+  ZH-1: 她是…
+  ZH:   在欺騙或操弄的…
+  ZH+1: 而你沒有把它放進來，因為你…
+  NEW:  在騙你或操控你…
+3380 [low/meaning] Drops the uncertainty in might hurt her
+  EN-1: that might hurt her.
+  EN:   Why would I not wanna portray / something that might hurt her?
+  EN+1: Because you care about her.
+  ZH-1: 那些可能會傷害她的東西
+  ZH:   我為什麼會不想呈現傷害她的事？
+  ZH+1: 因為你在乎她
+  NEW:  我為什麼不想拍可能傷害她的事？
+3385 [low/fluency] 試著要準確 is an English calque for faithfully recounting events
+  EN-1: Or I'm trying not to. / I'm just...
+  EN:   trying to be accurate. / You know?
+  EN+1: Why? Why're you smiling?
+  ZH-1: 或者說我試著不要，我只是…
+  ZH:   試著要準確，你知道嗎？
+  ZH+1: 為什麼？你為什麼在笑？
+  NEW:  盡量照實還原，你知道嗎？

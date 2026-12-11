@@ -16,7 +16,7 @@ Dialogue: 0,0:00:02.21,0:00:03.83,ZH,,0,0,0,,{\rZH}你們在聖地牙哥嗎？\N
 Dialogue: 0,0:00:03.83,0:00:04.96,ZH,,0,0,0,,{\rZH}我們在聖地牙哥\N{\rEN}We are in San Diego.
 Dialogue: 0,0:00:04.96,0:00:07.38,ZH,,0,0,0,,{\rZH}我們在我們的，呃…\N{\rEN}We are at our, uh...
 Dialogue: 0,0:00:07.38,0:00:09.84,ZH,,0,0,0,,{\rZH}在這邊租的小房子\N{\rEN}at the little rental that we have down here,
-Dialogue: 0,0:00:09.84,0:00:11.13,ZH,,0,0,0,,{\rZH}這裡真的是很棒的\N{\rEN}which has been a really nice,
+Dialogue: 0,0:00:09.84,0:00:11.13,ZH,,0,0,0,,{\rZH}這裡真的很棒\N{\rEN}which has been a really nice,
 Dialogue: 0,0:00:11.13,0:00:13.22,ZH,,0,0,0,,{\rZH}就像是風暴中的避風港\N{\rEN}like, port in the storm.
 Dialogue: 0,0:00:18.97,0:00:20.52,ZH,,0,0,0,,{\rZH}然後你剛剛提到\N{\rEN}And then you mentioned
 Dialogue: 0,0:00:20.52,0:00:25.15,ZH,,0,0,0,,{\rZH}你們找了人要開始講述伊莉莎白的…\N{\rEN}you have someone who's gonna start telling Elizabeth's--
@@ -27,8 +27,8 @@ Dialogue: 0,0:00:34.66,0:00:36.45,ZH,,0,0,0,,{\rZH}一群人一直都在\N{\rEN}
 Dialogue: 0,0:00:36.70,0:00:38.24,ZH,,0,0,0,,{\rZH}開始捕捉這些時刻\N{\rEN}starting to capture these moments,
 Dialogue: 0,0:00:38.24,0:00:40.45,ZH,,0,0,0,,{\rZH}因為我們現在經歷的…\N{\rEN}because what we're going through right now--
 Dialogue: 0,0:00:41.08,0:00:42.96,ZH,,0,0,0,,{\rZH}嗯，我是說，說得最簡單一點\N{\rEN}Well, I mean at its simplest level,
-Dialogue: 0,0:00:43.25,0:00:44.87,ZH,,0,0,0,,{\rZH}我覺得之所以\N{\rEN}I feel like the reason why
-Dialogue: 0,0:00:45.21,0:00:46.50,ZH,,0,0,0,,{\rZH}莉茲被塑造成這種怪物\N{\rEN}Liz has been turned into this monster is
+Dialogue: 0,0:00:43.25,0:00:44.87,ZH,,0,0,0,,{\rZH}我覺得莉茲之所以\N{\rEN}I feel like the reason why
+Dialogue: 0,0:00:45.21,0:00:46.50,ZH,,0,0,0,,{\rZH}會被塑造成這種怪物\N{\rEN}Liz has been turned into this monster is
 Dialogue: 0,0:00:46.50,0:00:49.09,ZH,,0,0,0,,{\rZH}是因為沒有人知道她是誰，對吧？\N{\rEN}because nobody knows who she is. Right?
 Dialogue: 0,0:00:49.09,0:00:50.71,ZH,,0,0,0,,{\rZH}而且，在不了解一個人的情況下\N{\rEN}And, like, in absence of knowing somebody,
 Dialogue: 0,0:00:50.71,0:00:54.59,ZH,,0,0,0,,{\rZH}很容易就會覺得對方很異類、很可怕\N{\rEN}it's really easy to make them feel other and scary.
@@ -93,7 +93,7 @@ Dialogue: 0,0:04:15.83,0:04:18.71,ZH,,0,0,0,,{\rZH}「每一天我向太陽致�
 Dialogue: 0,0:04:19.17,0:04:21.80,ZH,,0,0,0,,{\rZH}「還有大地、樹木」\N{\rEN}"and the earth, the trees."
 Dialogue: 0,0:04:21.80,0:04:24.39,ZH,,0,0,0,,{\rZH}她說：「我為戰鬥鍛鍊我的身體」\N{\rEN}She says, "I train my body for battle,"
 Dialogue: 0,0:04:24.84,0:04:26.59,ZH,,0,0,0,,{\rZH}「也鍛鍊我的心智」\N{\rEN}"and I train my mind, too."
-Dialogue: 0,0:04:26.60,0:04:28.89,ZH,,0,0,0,,{\rZH}ABC Audio 為您帶來\N{\rEN}From ABC Audio, this is
+Dialogue: 0,0:04:26.60,0:04:28.89,ZH,,0,0,0,,{\rZH}ABC為您帶來\N{\rEN}From ABC Audio, this is
 Dialogue: 0,0:04:28.89,0:04:31.43,ZH,,0,0,0,,{\rZH}《伊莉莎白霍姆斯受審》\N{\rEN}Elizabeth Holmes on Trial.
 Dialogue: 0,0:04:31.43,0:04:33.64,ZH,,0,0,0,,{\rZH}你說霍姆斯女士很會操弄人心\N{\rEN}You said that Ms. Holmes was manipulative.
 Dialogue: 0,0:04:33.64,0:04:35.14,ZH,,0,0,0,,{\rZH}你這是什麼意思？\N{\rEN}What did you mean by that?
@@ -137,12 +137,12 @@ Dialogue: 0,0:05:54.60,0:05:57.35,ZH,,0,0,0,,{\rZH}「綠色蔬果汁、隨小�
 Dialogue: 0,0:05:57.35,0:05:59.15,ZH,,0,0,0,,{\rZH}「霍姆斯女士說，不知從何時起\N{\rEN}"somewhere along the way, Ms. Holmes says,
 Dialogue: 0,0:05:59.15,0:06:02.32,ZH,,0,0,0,,{\rZH}「那個人，不管她是誰，迷失了」\N{\rEN}"the person, whoever that is, got lost."
 Dialogue: 0,0:06:02.52,0:06:04.19,ZH,,0,0,0,,{\rZH}「我一度跟她說我聽說\N{\rEN}"At one point, I tell her that I heard
-Dialogue: 0,0:06:04.19,0:06:06.15,ZH,,0,0,0,,{\rZH}「珍妮佛勞倫斯已經退出了\N{\rEN}"Jennifer Lawrence had pulled out of
-Dialogue: 0,0:06:06.15,0:06:07.57,ZH,,0,0,0,,{\rZH}「飾演她的那部電影\N{\rEN}"portraying her in a movie.
+Dialogue: 0,0:06:04.19,0:06:06.15,ZH,,0,0,0,,{\rZH}「珍妮佛勞倫斯已經辭演\N{\rEN}"Jennifer Lawrence had pulled out of
+Dialogue: 0,0:06:06.15,0:06:07.57,ZH,,0,0,0,,{\rZH}「電影裡的霍姆斯一角\N{\rEN}"portraying her in a movie.
 Dialogue: 0,0:06:07.57,0:06:08.86,ZH,,0,0,0,,{\rZH}「她幾乎是若有所思地回答：」\N{\rEN}"She replied, almost reflectively,"
 Dialogue: 0,0:06:09.07,0:06:10.24,ZH,,0,0,0,,{\rZH}「『她們演的不是我\N{\rEN}"'They're not playing me.
 Dialogue: 0,0:06:10.24,0:06:13.95,ZH,,0,0,0,,{\rZH}「她們演的是我創造的角色』」\N{\rEN}"They're playing a character I created.'"
-Dialogue: 0,0:06:14.75,0:06:16.62,ZH,,0,0,0,,{\rZH}-這聽起來又是一件…\N-我沒說過那句話\N{\rEN}- That seems like another... - I did not say that.
+Dialogue: 0,0:06:14.75,0:06:16.62,ZH,,0,0,0,,{\rZH}-這聽起來又是一句…\N-我沒說過那句話\N{\rEN}- That seems like another... - I did not say that.
 Dialogue: 0,0:06:16.62,0:06:18.71,ZH,,0,0,0,,{\rZH}…妳這輩子絕對不會說的話\N{\rEN}...thing that you would never say in a million years.
 Dialogue: 0,0:06:18.71,0:06:20.21,ZH,,0,0,0,,{\rZH}妳才不會說「我創造的角色」\N{\rEN}You would never say, "a character I created."
 Dialogue: 0,0:06:20.21,0:06:21.33,ZH,,0,0,0,,{\rZH}妳大概是說\N{\rEN}You probably said,
@@ -183,7 +183,7 @@ Dialogue: 0,0:08:14.24,0:08:17.16,ZH,,0,0,0,,{\rZH}我可以說一件我有點�
 Dialogue: 0,0:08:17.74,0:08:20.29,ZH,,0,0,0,,{\rZH}-當然 -好\N{\rEN}- Always. - Okay.
 Dialogue: 0,0:08:21.71,0:08:26.67,ZH,,0,0,0,,{\rZH}我讀到妳曾經邀請，嗯，馬提斯將軍\N{\rEN}I read that you asked, um, General Mattis
 Dialogue: 0,0:08:27.21,0:08:28.88,ZH,,0,0,0,,{\rZH}加入妳公司的董事會\N{\rEN}to be on the board of your company.
-Dialogue: 0,0:08:28.88,0:08:31.01,ZH,,0,0,0,,{\rZH}-嗯 -然後，妳知道\N{\rEN}- Hm. - And, you know,
+Dialogue: 0,0:08:28.88,0:08:31.01,ZH,,0,0,0,,{\rZH}-嗯 -然後，你知道\N{\rEN}- Hm. - And, you know,
 Dialogue: 0,0:08:31.01,0:08:32.51,ZH,,0,0,0,,{\rZH}他是軍人出身\N{\rEN}he's a military guy,
 Dialogue: 0,0:08:32.93,0:08:34.26,ZH,,0,0,0,,{\rZH}但他不是搞科學的\N{\rEN}but he's not a science guy.
 Dialogue: 0,0:08:35.22,0:08:37.35,ZH,,0,0,0,,{\rZH}-嗯 -所以我心裡可能有一部分\N{\rEN}- Hm. - So part of me maybe
@@ -214,7 +214,7 @@ Dialogue: 0,0:09:51.88,0:09:57.09,ZH,,0,0,0,,{\rZH}我讀了很多關於Theranos
 Dialogue: 0,0:09:57.09,0:10:01.39,ZH,,0,0,0,,{\rZH}而且，我確實相信有很多證據\N{\rEN}and, you know, I do believe there is a lot of evidence
 Dialogue: 0,0:10:01.39,0:10:03.39,ZH,,0,0,0,,{\rZH}都指向一個事實，就是\N{\rEN}that points to the fact that
 Dialogue: 0,0:10:03.39,0:10:07.10,ZH,,0,0,0,,{\rZH}妳詐騙了投資人\N{\rEN}you defrauded investors
-Dialogue: 0,0:10:07.10,0:10:11.90,ZH,,0,0,0,,{\rZH}也欺騙了，妳知道，監管機關\N{\rEN}and also deceived, you know, regulators
+Dialogue: 0,0:10:07.10,0:10:11.90,ZH,,0,0,0,,{\rZH}也欺騙了，你知道，監管機關\N{\rEN}and also deceived, you know, regulators
 Dialogue: 0,0:10:11.90,0:10:15.11,ZH,,0,0,0,,{\rZH}還有大眾和病人\N{\rEN}and the public and patients
 Dialogue: 0,0:10:15.61,0:10:17.03,ZH,,0,0,0,,{\rZH}而且，嗯\N{\rEN}and, um,
 Dialogue: 0,0:10:18.86,0:10:20.66,ZH,,0,0,0,,{\rZH}也涉及共謀罪\N{\rEN}were involved in conspiracy, too.
@@ -313,8 +313,8 @@ Dialogue: 0,0:15:25.67,0:15:27.05,ZH,,0,0,0,,{\rZH}-你認識她的時候？ -�
 Dialogue: 0,0:15:27.05,0:15:28.05,ZH,,0,0,0,,{\rZH}像是什麼？\N{\rEN}Like what?
 Dialogue: 0,0:15:30.88,0:15:32.89,ZH,,0,0,0,,{\rZH}嗯，首先，我不知道她是誰\N{\rEN}Well, first, I didn't know who she was.
 Dialogue: 0,0:15:33.43,0:15:36.26,ZH,,0,0,0,,{\rZH}但你本來就知道她這個人嗎？\N{\rEN}But did you know who she was in general?
-Dialogue: 0,0:15:36.26,0:15:37.60,ZH,,0,0,0,,{\rZH}就是，你知道伊莉莎白霍姆斯\N{\rEN}Like, did you know who Elizabeth Holmes
-Dialogue: 0,0:15:37.60,0:15:38.72,ZH,,0,0,0,,{\rZH}當時是誰嗎？\N{\rEN}was at that time?
+Dialogue: 0,0:15:36.26,0:15:37.60,ZH,,0,0,0,,{\rZH}就是，你當時知道\N{\rEN}Like, did you know who Elizabeth Holmes
+Dialogue: 0,0:15:37.60,0:15:38.72,ZH,,0,0,0,,{\rZH}伊莉莎白霍姆斯是誰嗎？\N{\rEN}was at that time?
 Dialogue: 0,0:15:38.73,0:15:39.81,ZH,,0,0,0,,{\rZH}我知道，對，我是說\N{\rEN}I did, yeah. I mean,
 Dialogue: 0,0:15:39.81,0:15:41.14,ZH,,0,0,0,,{\rZH}我那時在矽谷工作\N{\rEN}I was working in Silicon Valley,
 Dialogue: 0,0:15:41.14,0:15:42.94,ZH,,0,0,0,,{\rZH}而且我才剛參觀過她的大樓\N{\rEN}and I had just toured her building
@@ -375,13 +375,13 @@ Dialogue: 0,0:17:31.55,0:17:33.59,ZH,,0,0,0,,{\rZH}-相較於… -我不知道\N
 Dialogue: 0,0:17:33.59,0:17:36.01,ZH,,0,0,0,,{\rZH}我不知道，也許不會，你知道嗎？\N{\rEN}I don't know. Maybe not. You know?
 Dialogue: 0,0:17:37.39,0:17:40.60,ZH,,0,0,0,,{\rZH}也許不會，我是說，偏見太強烈了\N{\rEN}Maybe not. I mean, the bias is so strong.
 Dialogue: 0,0:17:41.39,0:17:44.43,ZH,,0,0,0,,{\rZH}我在第一次聊天時就愛上她了\N{\rEN}I fell in love in that first conversation.
-Dialogue: 0,0:17:44.43,0:17:46.48,ZH,,0,0,0,,{\rZH}是在…之前還是之後\N{\rEN}Before or after the--
-Dialogue: 0,0:17:46.48,0:17:48.94,ZH,,0,0,0,,{\rZH}她透露她是Theranos創辦人？\N{\rEN}she revealed she was the founder of Theranos?
+Dialogue: 0,0:17:44.43,0:17:46.48,ZH,,0,0,0,,{\rZH}是在她透露…\N{\rEN}Before or after the--
+Dialogue: 0,0:17:46.48,0:17:48.94,ZH,,0,0,0,,{\rZH}自己是Theranos創辦人\N之前還是之後？\N{\rEN}she revealed she was the founder of Theranos?
 Dialogue: 0,0:17:48.94,0:17:50.19,ZH,,0,0,0,,{\rZH}大概是之前\N{\rEN}Probably before.
 Dialogue: 0,0:17:50.19,0:17:51.98,ZH,,0,0,0,,{\rZH}-好 -嗯，那是…\N{\rEN}- Okay. - Um, it was--
 Dialogue: 0,0:17:51.98,0:17:54.03,ZH,,0,0,0,,{\rZH}所以你幾分鐘內就愛上她了\N{\rEN}So you fell in love, like, in a few minutes.
 Dialogue: 0,0:17:54.03,0:17:56.11,ZH,,0,0,0,,{\rZH}-所以你那時就卡在…\N-也許是一個小時內\N{\rEN}- So then here you were stuck-- - And maybe in an hour,
-Dialogue: 0,0:17:56.11,0:17:58.07,ZH,,0,0,0,,{\rZH}你知道嗎？感覺就是在，很明確\N{\rEN}you know? It was just there. It was, like, clear.
+Dialogue: 0,0:17:56.11,0:17:58.07,ZH,,0,0,0,,{\rZH}你知道嗎？就是有那種感覺，很明顯\N{\rEN}you know? It was just there. It was, like, clear.
 Dialogue: 0,0:17:58.07,0:17:59.95,ZH,,0,0,0,,{\rZH}可是你連她的臉都看不到\N{\rEN}You couldn't even see her face, though.
 Dialogue: 0,0:18:00.37,0:18:02.16,ZH,,0,0,0,,{\rZH}對，我想那不是我在意的\N{\rEN}Yeah, I guess that wasn't what mattered to me.
 Dialogue: 0,0:18:03.12,0:18:05.95,ZH,,0,0,0,,{\rZH}我是說，你是個很帥的男人\N{\rEN}Like, you're a very handsome man.
@@ -447,8 +447,8 @@ Dialogue: 0,0:20:54.33,0:20:57.38,ZH,,0,0,0,,{\rZH}我是執行長，也是董�
 Dialogue: 0,0:20:58.96,0:21:04.43,ZH,,0,0,0,,{\rZH}嗯，我…我相信他，因為我認為\N{\rEN}Um, I-- I believed in him, because I thought
 Dialogue: 0,0:21:05.30,0:21:09.35,ZH,,0,0,0,,{\rZH}他在他那個領域是世界頂尖的\N{\rEN}he was the best in the world at what he was doing.
 Dialogue: 0,0:21:09.76,0:21:11.68,ZH,,0,0,0,,{\rZH}但我知道\N{\rEN}But I know that
-Dialogue: 0,0:21:12.93,0:21:17.40,ZH,,0,0,0,,{\rZH}我沒有去質疑他\N{\rEN}I didn't question him
-Dialogue: 0,0:21:18.15,0:21:21.32,ZH,,0,0,0,,{\rZH}像我原本會做的那樣\N{\rEN}in the way that I otherwise would have,
+Dialogue: 0,0:21:12.93,0:21:17.40,ZH,,0,0,0,,{\rZH}我沒有像原本該有的那樣\N{\rEN}I didn't question him
+Dialogue: 0,0:21:18.15,0:21:21.32,ZH,,0,0,0,,{\rZH}去質疑他\N{\rEN}in the way that I otherwise would have,
 Dialogue: 0,0:21:21.32,0:21:25.15,ZH,,0,0,0,,{\rZH}如果不是因為那段感情的話\N{\rEN}had that relationship not been in place.
 Dialogue: 0,0:21:29.08,0:21:31.79,ZH,,0,0,0,,{\rZH}妳覺得\N{\rEN}Do you feel like
 Dialogue: 0,0:21:31.79,0:21:33.87,ZH,,0,0,0,,{\rZH}妳是個太容易信任別人的人嗎？\N{\rEN}you're an overly trusting person?
@@ -475,10 +475,10 @@ Dialogue: 0,0:23:05.67,0:23:07.76,ZH,,0,0,0,,{\rZH}就是，妳怎麼會落到�
 Dialogue: 0,0:23:10.18,0:23:11.84,ZH,,0,0,0,,{\rZH}我不…我不知道\N{\rEN}I don't-- I don't know.
 Dialogue: 0,0:23:12.47,0:23:13.30,ZH,,0,0,0,,{\rZH}我…\N{\rEN}I...
 Dialogue: 0,0:23:14.81,0:23:15.93,ZH,,0,0,0,,{\rZH}妳覺得最有可能是什麼？\N{\rEN}What's your best guess?
-Dialogue: 0,0:23:15.93,0:23:18.85,ZH,,0,0,0,,{\rZH}我是說，如果妳…妳覺得每件事\N{\rEN}I mean, if you-- you feel like everything
-Dialogue: 0,0:23:18.85,0:23:20.89,ZH,,0,0,0,,{\rZH}妳做的都是光明正大的\N{\rEN}that you did was above board
+Dialogue: 0,0:23:15.93,0:23:18.85,ZH,,0,0,0,,{\rZH}我是說，如果妳…妳覺得\N{\rEN}I mean, if you-- you feel like everything
+Dialogue: 0,0:23:18.85,0:23:20.89,ZH,,0,0,0,,{\rZH}妳做的每件事都光明正大\N{\rEN}that you did was above board
 Dialogue: 0,0:23:20.90,0:23:24.27,ZH,,0,0,0,,{\rZH}而且妳是本著誠信在經營，而且…\N{\rEN}and you operated in good faith and...
-Dialogue: 0,0:23:24.86,0:23:27.90,ZH,,0,0,0,,{\rZH}妳覺得是妳的律師團隊，妳知道\N{\rEN}Do you feel like your legal team, you know,
+Dialogue: 0,0:23:24.86,0:23:27.90,ZH,,0,0,0,,{\rZH}妳覺得是妳的律師團隊，你知道\N{\rEN}Do you feel like your legal team, you know,
 Dialogue: 0,0:23:27.90,0:23:30.95,ZH,,0,0,0,,{\rZH}他們的建議讓妳走到這一步的嗎？\N{\rEN}their advice has led you to this point?
 Dialogue: 0,0:23:31.36,0:23:32.49,ZH,,0,0,0,,{\rZH}不是\N{\rEN}No.
 Dialogue: 0,0:23:32.49,0:23:36.33,ZH,,0,0,0,,{\rZH}我覺得他們全心全意\N{\rEN}I think they've put their hearts and souls
@@ -623,7 +623,7 @@ Dialogue: 0,0:29:10.87,0:29:13.37,ZH,,0,0,0,,{\rZH}檢方整個案子的立論�
 Dialogue: 0,0:29:13.37,0:29:16.04,ZH,,0,0,0,,{\rZH}那項技術行不通，對吧？\N{\rEN}that the technology didn't work. Right?
 Dialogue: 0,0:29:16.04,0:29:17.92,ZH,,0,0,0,,{\rZH}但他們沒有任何證據\N{\rEN}But they had no evidence to that.
 Dialogue: 0,0:29:17.92,0:29:19.42,ZH,,0,0,0,,{\rZH}-所以他們有三個病人… -對\N{\rEN}- So they had three patients... - Right.
-Dialogue: 0,0:29:19.42,0:29:20.96,ZH,,0,0,0,,{\rZH}…而這些莉茲全都被判無罪\N{\rEN}...all of which Liz was acquitted of.
+Dialogue: 0,0:29:19.42,0:29:20.96,ZH,,0,0,0,,{\rZH}…這三項指控，莉茲都獲判無罪\N{\rEN}...all of which Liz was acquitted of.
 Dialogue: 0,0:29:20.96,0:29:22.38,ZH,,0,0,0,,{\rZH}-就是，每一項罪名都是 -是的\N{\rEN}- Like, each of those counts. - Yes.
 Dialogue: 0,0:29:22.63,0:29:24.42,ZH,,0,0,0,,{\rZH}然後，他們就什麼都沒有了\N{\rEN}And then, they had nothing else,
 Dialogue: 0,0:29:24.43,0:29:26.43,ZH,,0,0,0,,{\rZH}所以他們找來這個專家證人\N{\rEN}so they brought in this expert witness
@@ -642,10 +642,10 @@ Dialogue: 0,0:30:00.50,0:30:01.96,ZH,,0,0,0,,{\rZH}Wi-Fi就不能用\N{\rEN}the 
 Dialogue: 0,0:30:02.51,0:30:03.63,ZH,,0,0,0,,{\rZH}所以你在考慮\N{\rEN}And so you're thinking
 Dialogue: 0,0:30:03.63,0:30:05.80,ZH,,0,0,0,,{\rZH}請她處理你們的案子嗎？\N{\rEN}of working with her on your case?
 Dialogue: 0,0:30:06.05,0:30:09.51,ZH,,0,0,0,,{\rZH}嗯，你知道，事實是\N{\rEN}Um, you know, the truth is like,
-Dialogue: 0,0:30:09.76,0:30:13.22,ZH,,0,0,0,,{\rZH}我沒有錢付她做這件事\N{\rEN}I don't have the money to pay her to do that.
+Dialogue: 0,0:30:09.76,0:30:13.22,ZH,,0,0,0,,{\rZH}我沒錢請她做這件事\N{\rEN}I don't have the money to pay her to do that.
 Dialogue: 0,0:30:13.22,0:30:14.60,ZH,,0,0,0,,{\rZH}所以問題會是\N{\rEN}So the question would be like,
-Dialogue: 0,0:30:14.85,0:30:17.73,ZH,,0,0,0,,{\rZH}她能不能扮演某種角色\N{\rEN}would there be a role for her
-Dialogue: 0,0:30:17.73,0:30:19.90,ZH,,0,0,0,,{\rZH}在講述我們的故事上？我不知道\N{\rEN}in, like, the telling of our story? I don't know.
+Dialogue: 0,0:30:14.85,0:30:17.73,ZH,,0,0,0,,{\rZH}在講我們的故事時\N{\rEN}would there be a role for her
+Dialogue: 0,0:30:17.73,0:30:19.90,ZH,,0,0,0,,{\rZH}她能不能扮演什麼角色？我不知道\N{\rEN}in, like, the telling of our story? I don't know.
 Dialogue: 0,0:30:20.31,0:30:22.19,ZH,,0,0,0,,{\rZH}但她可以幫忙提供背景\N{\rEN}But she could help give context
 Dialogue: 0,0:30:22.19,0:30:24.69,ZH,,0,0,0,,{\rZH}指出哪裡有線索可以追下去\N{\rEN}as to where there are strings to be pulled.
 Dialogue: 0,0:30:24.94,0:30:26.70,ZH,,0,0,0,,{\rZH}你知道，這是件很奇怪的事，因為\N{\rEN}You know, it's this weird thing because
@@ -683,9 +683,9 @@ Dialogue: 0,0:32:37.20,0:32:40.70,ZH,,0,0,0,,{\rZH}這就是…這就是一切\N
 Dialogue: 0,0:32:40.70,0:32:41.96,ZH,,0,0,0,,{\rZH}你知道嗎？\N{\rEN}You know?
 Dialogue: 0,0:32:42.37,0:32:44.58,ZH,,0,0,0,,{\rZH}但萬一我看到對妳不利的事呢\N{\rEN}But what if I see something that makes you look bad,
 Dialogue: 0,0:32:44.58,0:32:45.83,ZH,,0,0,0,,{\rZH}讓妳看起來有罪？\N{\rEN}that makes you look guilty?
-Dialogue: 0,0:32:46.13,0:32:47.38,ZH,,0,0,0,,{\rZH}真的有罪？\N{\rEN}Really guilty?
+Dialogue: 0,0:32:46.13,0:32:47.38,ZH,,0,0,0,,{\rZH}看起來很像有罪？\N{\rEN}Really guilty?
 Dialogue: 0,0:32:47.38,0:32:48.42,ZH,,0,0,0,,{\rZH}我沒有罪\N{\rEN}I'm not guilty.
-Dialogue: 0,0:32:48.67,0:32:51.09,ZH,,0,0,0,,{\rZH}但萬一我看到什麼讓妳看起來像呢？\N{\rEN}But what if I see something that makes you look that way?
+Dialogue: 0,0:32:48.67,0:32:51.09,ZH,,0,0,0,,{\rZH}但萬一我看到的事讓妳顯得有罪呢？\N{\rEN}But what if I see something that makes you look that way?
 Dialogue: 0,0:32:51.34,0:32:53.43,ZH,,0,0,0,,{\rZH}那你就針對那件事提問\N{\rEN}Then you'll ask questions about it.
 Dialogue: 0,0:32:54.89,0:32:56.85,ZH,,0,0,0,,{\rZH}妳真的覺得妳沒做錯任何事？\N{\rEN}You really feel you did nothing wrong?
 Dialogue: 0,0:32:57.14,0:32:58.76,ZH,,0,0,0,,{\rZH}我沒有\N{\rEN}I did not.
@@ -764,13 +764,13 @@ Dialogue: 0,0:37:32.70,0:37:35.92,ZH,,0,0,0,,{\rZH}妳已經到了分析儀的�
 Dialogue: 0,0:37:35.92,0:37:37.12,ZH,,0,0,0,,{\rZH}沒錯，這比較是\N{\rEN}That's right. It's more
 Dialogue: 0,0:37:37.13,0:37:38.54,ZH,,0,0,0,,{\rZH}屬於商業機密的範疇\N{\rEN}in the context of the trade secret.
 Dialogue: 0,0:37:38.54,0:37:43.76,ZH,,0,0,0,,{\rZH}我們還在為它申請很多專利\N{\rEN}We're still filing a lot of patents around it.
-Dialogue: 0,0:37:43.76,0:37:45.76,ZH,,0,0,0,,{\rZH}我們擁有一台單一裝置\N{\rEN}The fact that we have a single device
-Dialogue: 0,0:37:45.76,0:37:47.84,ZH,,0,0,0,,{\rZH}能執行任何檢測\N{\rEN}that can perform any test
+Dialogue: 0,0:37:43.76,0:37:45.76,ZH,,0,0,0,,{\rZH}我們單靠一台裝置\N{\rEN}The fact that we have a single device
+Dialogue: 0,0:37:45.76,0:37:47.84,ZH,,0,0,0,,{\rZH}就可以執行任何檢測\N{\rEN}that can perform any test
 Dialogue: 0,0:37:47.84,0:37:50.05,ZH,,0,0,0,,{\rZH}-這件事意義重大 -嗯哼\N{\rEN}- is a big deal. - Mm-hm.
 Dialogue: 0,0:37:50.06,0:37:53.31,ZH,,0,0,0,,{\rZH}所以，如果我們從這個角度來想…\N{\rEN}And so I mean, if we think about this in terms of--
 Dialogue: 0,0:37:53.64,0:37:54.69,ZH,,0,0,0,,{\rZH}所以妳在那裡說\N{\rEN}So you say there,
-Dialogue: 0,0:37:55.14,0:37:57.27,ZH,,0,0,0,,{\rZH}「我們擁有一台單一裝置\N{\rEN}"The fact that we have a single device
-Dialogue: 0,0:37:57.27,0:38:00.27,ZH,,0,0,0,,{\rZH}「能執行任何檢測，意義重大」\N{\rEN}"that can perform any test is a big deal."
+Dialogue: 0,0:37:55.14,0:37:57.27,ZH,,0,0,0,,{\rZH}「我們單靠一台裝置\N{\rEN}"The fact that we have a single device
+Dialogue: 0,0:37:57.27,0:38:00.27,ZH,,0,0,0,,{\rZH}「就可以執行任何檢測，意義重大」\N{\rEN}"that can perform any test is a big deal."
 Dialogue: 0,0:38:00.73,0:38:04.03,ZH,,0,0,0,,{\rZH}但是，就我所知，妳沒辦法\N{\rEN}But, from what I know, you couldn't do
 Dialogue: 0,0:38:04.28,0:38:06.95,ZH,,0,0,0,,{\rZH}用一台裝置做所有檢測，問題就在這\N{\rEN}every test on a single device. That's the whole problem.
 Dialogue: 0,0:38:06.95,0:38:09.16,ZH,,0,0,0,,{\rZH}這就是為什麼妳要去坐牢，對吧？\N{\rEN}That's why you're going to prison. Right?
@@ -778,8 +778,8 @@ Dialogue: 0,0:38:10.45,0:38:11.58,ZH,,0,0,0,,{\rZH}不是\N{\rEN}No.
 Dialogue: 0,0:38:11.58,0:38:13.79,ZH,,0,0,0,,{\rZH}那是我們的發明，而且在案子裡\N{\rEN}That was our invention. And in the case,
 Dialogue: 0,0:38:13.79,0:38:17.83,ZH,,0,0,0,,{\rZH}我談到我們發明了一台裝置\N{\rEN}I talked about the fact that we had invented a device
 Dialogue: 0,0:38:17.83,0:38:20.21,ZH,,0,0,0,,{\rZH}可以做任何檢測\N{\rEN}that could do any test.
-Dialogue: 0,0:38:21.55,0:38:22.84,ZH,,0,0,0,,{\rZH}但如果妳有一台單一裝置\N{\rEN}But if you had a single device
-Dialogue: 0,0:38:22.84,0:38:24.92,ZH,,0,0,0,,{\rZH}可以跑任何檢測，那…\N{\rEN}that could run any test then...
+Dialogue: 0,0:38:21.55,0:38:22.84,ZH,,0,0,0,,{\rZH}但如果妳單靠一台裝置\N{\rEN}But if you had a single device
+Dialogue: 0,0:38:22.84,0:38:24.92,ZH,,0,0,0,,{\rZH}就可以跑任何檢測，那…\N{\rEN}that could run any test then...
 Dialogue: 0,0:38:25.84,0:38:27.38,ZH,,0,0,0,,{\rZH}那不就是整件事的重點嗎？\N{\rEN}wasn't that the whole thing?
 Dialogue: 0,0:38:29.80,0:38:33.18,ZH,,0,0,0,,{\rZH}我不懂你說的「整件事」是什麼意思\N{\rEN}I don't know what you mean by "the whole thing,"
 Dialogue: 0,0:38:33.18,0:38:35.85,ZH,,0,0,0,,{\rZH}但你說的並不是事實\N{\rEN}but what you said is not the case,
@@ -788,7 +788,7 @@ Dialogue: 0,0:38:38.56,0:38:40.23,ZH,,0,0,0,,{\rZH}-我說的不是事實？ -�
 Dialogue: 0,0:38:40.23,0:38:41.44,ZH,,0,0,0,,{\rZH}什麼意思？\N{\rEN}What do you mean?
 Dialogue: 0,0:38:41.44,0:38:43.90,ZH,,0,0,0,,{\rZH}你說那些話不是真的，這不對\N{\rEN}That those statements were untrue.
 Dialogue: 0,0:38:45.03,0:38:48.11,ZH,,0,0,0,,{\rZH}-所以那句話是真的？ -是的\N{\rEN}- That's a true statement? - Yes.
-Dialogue: 0,0:38:48.11,0:38:50.87,ZH,,0,0,0,,{\rZH}妳有一台單一裝置能執行任何檢測？\N{\rEN}That you have a single device that can perform any test?
+Dialogue: 0,0:38:48.11,0:38:50.87,ZH,,0,0,0,,{\rZH}妳單靠一台裝置就可以做任何檢測？\N{\rEN}That you have a single device that can perform any test?
 Dialogue: 0,0:38:50.87,0:38:53.08,ZH,,0,0,0,,{\rZH}我們有，那就是我們發明的東西\N{\rEN}We did. That's what we invented.
 Dialogue: 0,0:39:25.82,0:39:29.36,ZH,,0,0,0,,{\rZH}所以這就是那台有名的詐騙機器？\N{\rEN}So this is the famous scam device?
 Dialogue: 0,0:39:29.74,0:39:31.36,ZH,,0,0,0,,{\rZH}這不是詐騙機器\N{\rEN}It is not a scam device.
@@ -815,7 +815,7 @@ Dialogue: 0,0:40:32.88,0:40:34.64,ZH,,0,0,0,,{\rZH}傳送到裝置上\N{\rEN}dow
 Dialogue: 0,0:40:35.30,0:40:37.97,ZH,,0,0,0,,{\rZH}告訴它要怎麼處理\N{\rEN}telling you what to do with the cartridge
 Dialogue: 0,0:40:37.97,0:40:40.14,ZH,,0,0,0,,{\rZH}剛剛插進去的那個卡匣\N{\rEN}that had just been put in.
 Dialogue: 0,0:40:40.98,0:40:42.81,ZH,,0,0,0,,{\rZH}然後我們針對\N{\rEN}And we developed that
-Dialogue: 0,0:40:43.10,0:40:46.36,ZH,,0,0,0,,{\rZH}當時在做的各種化學方法\N{\rEN}for all these different methods of chemistry
+Dialogue: 0,0:40:43.10,0:40:46.36,ZH,,0,0,0,,{\rZH}當時採用的各種化學分析方法\N{\rEN}for all these different methods of chemistry
 Dialogue: 0,0:40:46.65,0:40:48.07,ZH,,0,0,0,,{\rZH}也就是檢測，開發了這個\N{\rEN}that we were running, tests.
 Dialogue: 0,0:40:49.07,0:40:52.15,ZH,,0,0,0,,{\rZH}所以這樣一來，就可以跑任何檢測\N{\rEN}So in that way, you can run any test
 Dialogue: 0,0:40:52.15,0:40:53.99,ZH,,0,0,0,,{\rZH}因為它的基礎是\N{\rEN}because it's based on
@@ -974,7 +974,7 @@ Dialogue: 0,0:48:47.30,0:48:48.42,ZH,,0,0,0,,{\rZH}啊，但你想當\N{\rEN}Ah,
 Dialogue: 0,0:48:48.42,0:48:49.46,ZH,,0,0,0,,{\rZH}棒球隊的總教練？\N{\rEN}the manager of the baseball team?
 Dialogue: 0,0:48:49.46,0:48:50.67,ZH,,0,0,0,,{\rZH}-對 -你知道那些人的名字？\N{\rEN}- Yes. - You know the guys' names?
 Dialogue: 0,0:48:50.67,0:48:51.67,ZH,,0,0,0,,{\rZH}-當然知道 -那你告訴我\N{\rEN}Well I should. Well you tell me
-Dialogue: 0,0:48:51.67,0:48:52.72,ZH,,0,0,0,,{\rZH}球隊上那些人的名字\N{\rEN}the guys' names on the baseball team.
+Dialogue: 0,0:48:51.67,0:48:52.72,ZH,,0,0,0,,{\rZH}隊上那些球員的名字\N{\rEN}the guys' names on the baseball team.
 Dialogue: 0,0:48:52.72,0:48:53.84,ZH,,0,0,0,,{\rZH}我說了，「誰」在一壘\N{\rEN}I said, Who's on first,
 Dialogue: 0,0:48:53.84,0:48:55.09,ZH,,0,0,0,,{\rZH}「什麼」在二壘\N「我不知道」在三壘\N{\rEN}What's on second, I Don't Know's on third.
 Dialogue: 0,0:48:55.09,0:48:56.26,ZH,,0,0,0,,{\rZH}你什麼都還沒跟我說啊\N{\rEN}You ain't said nothin' to me yet.
@@ -985,9 +985,9 @@ Dialogue: 0,0:49:01.73,0:49:03.27,ZH,,0,0,0,,{\rZH}「我不知道」在三壘\N
 Dialogue: 0,0:49:03.27,0:49:04.35,ZH,,0,0,0,,{\rZH}你知道球員的名字？\N{\rEN}You know the guys' names on the baseball team?
 Dialogue: 0,0:49:04.35,0:49:05.40,ZH,,0,0,0,,{\rZH}-知道 -那說啊\N{\rEN}- Yes. - Well go 'head.
 Dialogue: 0,0:49:05.40,0:49:06.52,ZH,,0,0,0,,{\rZH}-誰在一壘？ -對\N{\rEN}- Who's on first? - Yes.
-Dialogue: 0,0:49:06.52,0:49:07.61,ZH,,0,0,0,,{\rZH}-我是說那人的名字 -誰\N{\rEN}- I mean, the guy's name. - Who.
-Dialogue: 0,0:49:07.61,0:49:08.65,ZH,,0,0,0,,{\rZH}-守一壘的那個人 -誰\N{\rEN}- The guy playing first. - Who.
-Dialogue: 0,0:49:08.65,0:49:09.73,ZH,,0,0,0,,{\rZH}-守一壘壘包的人 -誰\N{\rEN}- The guy playing first base. - Who.
+Dialogue: 0,0:49:06.52,0:49:07.61,ZH,,0,0,0,,{\rZH}-我是說那人的名字 -「誰」\N{\rEN}- I mean, the guy's name. - Who.
+Dialogue: 0,0:49:07.61,0:49:08.65,ZH,,0,0,0,,{\rZH}-守一壘的那個人 -「誰」\N{\rEN}- The guy playing first. - Who.
+Dialogue: 0,0:49:08.65,0:49:09.73,ZH,,0,0,0,,{\rZH}-守一壘的球員 -「誰」\N{\rEN}- The guy playing first base. - Who.
 Dialogue: 0,0:49:09.73,0:49:12.28,ZH,,0,0,0,,{\rZH}-在一壘上的那個人\N-「誰」在一壘！\N{\rEN}- The guy on first base. - Who is on first!
 Dialogue: 0,0:49:12.28,0:49:14.24,ZH,,0,0,0,,{\rZH}你問我幹嘛？我不知道啊！\N{\rEN}What're ya asking me for? I don't know!
 Dialogue: 0,0:49:14.24,0:49:15.32,ZH,,0,0,0,,{\rZH}等一下，我不是…\N{\rEN}Now wait a minute, I'm not--
@@ -1017,7 +1017,7 @@ Dialogue: 0,0:50:01.33,0:50:02.95,ZH,,0,0,0,,{\rZH}理解對方？\N{\rEN}unders
 Dialogue: 0,0:50:07.46,0:50:08.71,ZH,,0,0,0,,{\rZH}妳覺得好笑嗎？\N{\rEN}Did you find it funny?
 Dialogue: 0,0:50:08.71,0:50:09.63,ZH,,0,0,0,,{\rZH}好笑\N{\rEN}I did.
 Dialogue: 0,0:50:09.88,0:50:12.13,ZH,,0,0,0,,{\rZH}妳覺得哪裡好笑？\N{\rEN}What did you find funny about it?
-Dialogue: 0,0:50:14.22,0:50:19.18,ZH,,0,0,0,,{\rZH}就是他們一直雞同鴨講、各說各話\N{\rEN}That they were just talking over and past each other
+Dialogue: 0,0:50:14.22,0:50:19.18,ZH,,0,0,0,,{\rZH}就是他們一直搶話、雞同鴨講\N{\rEN}That they were just talking over and past each other
 Dialogue: 0,0:50:19.18,0:50:20.81,ZH,,0,0,0,,{\rZH}我覺得那樣很好笑\N{\rEN}in a way that I thought was funny.
 Dialogue: 0,0:50:22.35,0:50:25.35,ZH,,0,0,0,,{\rZH}那哪裡好笑？\N{\rEN}And what was funny about it?
 Dialogue: 0,0:50:25.35,0:50:27.48,ZH,,0,0,0,,{\rZH}他們不懂的是什麼？\N{\rEN}What did they not understand?
@@ -1038,8 +1038,8 @@ Dialogue: 0,0:51:10.77,0:51:11.65,ZH,,0,0,0,,{\rZH}懂了\N{\rEN}Yeah.
 Dialogue: 0,0:51:13.86,0:51:15.86,ZH,,0,0,0,,{\rZH}當妳跟我解釋\N{\rEN}When you were telling me your explanation
 Dialogue: 0,0:51:15.86,0:51:16.90,ZH,,0,0,0,,{\rZH}妳想表達的意思時…\N{\rEN}of what you meant...
 Dialogue: 0,0:51:17.11,0:51:18.82,ZH,,0,0,0,,{\rZH}-對 -…就是那句話\N{\rEN}- Yeah. - ...by the statement,
-Dialogue: 0,0:51:19.45,0:51:21.62,ZH,,0,0,0,,{\rZH}「我們擁有一台單一裝置\N{\rEN}"The fact that we have a single device
-Dialogue: 0,0:51:21.62,0:51:24.29,ZH,,0,0,0,,{\rZH}「可以跑任何檢測，意義重大」\N{\rEN}"that can run any test, is a big deal,"
+Dialogue: 0,0:51:19.45,0:51:21.62,ZH,,0,0,0,,{\rZH}「我們單靠一台裝置\N{\rEN}"The fact that we have a single device
+Dialogue: 0,0:51:21.62,0:51:24.29,ZH,,0,0,0,,{\rZH}「就可以跑任何檢測，意義重大」\N{\rEN}"that can run any test, is a big deal,"
 Dialogue: 0,0:51:24.79,0:51:26.58,ZH,,0,0,0,,{\rZH}我覺得\N{\rEN}it felt like to me,
 Dialogue: 0,0:51:26.95,0:51:32.17,ZH,,0,0,0,,{\rZH}那句話實在太讓人搞混了\N{\rEN}well that statement is so clearly confusing
 Dialogue: 0,0:51:32.17,0:51:34.80,ZH,,0,0,0,,{\rZH}幾乎到了搞笑的程度\N{\rEN}to almost like a comedic level.
@@ -1051,7 +1051,7 @@ Dialogue: 0,0:51:50.10,0:51:53.86,ZH,,0,0,0,,{\rZH}妳也有這種感覺嗎？�
 Dialogue: 0,0:51:55.86,0:51:56.98,ZH,,0,0,0,,{\rZH}什麼意思？\N{\rEN}What do you mean?
 Dialogue: 0,0:51:57.57,0:51:59.15,ZH,,0,0,0,,{\rZH}比利，你懂我在說什麼嗎？\N{\rEN}Billy, do you understand what I'm saying?
 Dialogue: 0,0:51:59.15,0:52:00.40,ZH,,0,0,0,,{\rZH}我完全懂你在說什麼\N{\rEN}I know exactly what you're saying.
-Dialogue: 0,0:52:00.40,0:52:01.49,ZH,,0,0,0,,{\rZH}而且這就像其中一個…\N{\rEN}And it's like one of the--
+Dialogue: 0,0:52:00.40,0:52:01.49,ZH,,0,0,0,,{\rZH}而且這就是其中一個…\N{\rEN}And it's like one of the--
 Dialogue: 0,0:52:01.49,0:52:03.28,ZH,,0,0,0,,{\rZH}我、我真的很高興你給我們看這個\N{\rEN}I, I'm really glad you showed us this
 Dialogue: 0,0:52:03.28,0:52:04.57,ZH,,0,0,0,,{\rZH}因為這…這，就是\N{\rEN}because it's- It, like,
 Dialogue: 0,0:52:04.58,0:52:07.20,ZH,,0,0,0,,{\rZH}在某些方面，完美說明了\N{\rEN}in some ways, perfectly illustrates
@@ -1154,8 +1154,8 @@ Dialogue: 0,0:56:59.29,0:57:00.45,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yeah.
 Dialogue: 0,0:57:00.45,0:57:02.04,ZH,,0,0,0,,{\rZH}莉茲說她看不出來\N{\rEN}Liz says she couldn't tell.
 Dialogue: 0,0:57:02.54,0:57:03.75,ZH,,0,0,0,,{\rZH}嗯，我是說，他大了30歲\N{\rEN}Well, I mean, he's 30 years older,
 Dialogue: 0,0:57:03.75,0:57:05.63,ZH,,0,0,0,,{\rZH}去參加一個大一的課程\N{\rEN}going to a freshman college program
-Dialogue: 0,0:57:05.63,0:57:07.04,ZH,,0,0,0,,{\rZH}-在那裡跟…上床 -我可以說完嗎？\N{\rEN}- where he had sex - Can I-- Can I finish?
-Dialogue: 0,0:57:07.04,0:57:08.29,ZH,,0,0,0,,{\rZH}跟好幾個其他學生\N{\rEN}with multiple other students.
+Dialogue: 0,0:57:05.63,0:57:07.04,ZH,,0,0,0,,{\rZH}-他在那裡跟… -我能…能說完嗎？\N{\rEN}- where he had sex - Can I-- Can I finish?
+Dialogue: 0,0:57:07.04,0:57:08.29,ZH,,0,0,0,,{\rZH}跟其他好幾個學生上床\N{\rEN}with multiple other students.
 Dialogue: 0,0:57:08.30,0:57:10.09,ZH,,0,0,0,,{\rZH}我是說，我覺得這是很明顯的例子\N{\rEN}I mean, I think that's a pretty clear example
 Dialogue: 0,0:57:10.09,0:57:11.92,ZH,,0,0,0,,{\rZH}說明他想找年輕的孩子下手\N{\rEN}of him trying to seek out young kids.
 Dialogue: 0,0:57:11.92,0:57:15.43,ZH,,0,0,0,,{\rZH}所以、所以伊莉莎白，嗯…\N{\rEN}So, so Elizabeth, um...
@@ -1234,11 +1234,11 @@ Dialogue: 0,1:00:48.85,1:00:50.60,ZH,,0,0,0,,{\rZH}妳什麼時候要搬進來�
 Dialogue: 0,1:00:51.14,1:00:52.81,ZH,,0,0,0,,{\rZH}看情況\N{\rEN}It depends.
 Dialogue: 0,1:00:52.81,1:00:54.27,ZH,,0,0,0,,{\rZH}看什麼情況？\N{\rEN}On what?
 Dialogue: 0,1:00:54.69,1:00:57.48,ZH,,0,0,0,,{\rZH}看今天跟我爸媽見面順不順利\N{\rEN}On how it goes today with my parents.
-Dialogue: 0,1:00:57.48,1:01:00.61,ZH,,0,0,0,,{\rZH}是啊，我是每個父母的夢想\N{\rEN}Yes, I'm every parent's dream.
+Dialogue: 0,1:00:57.48,1:01:00.61,ZH,,0,0,0,,{\rZH}是啊，天下父母都想要我這種女婿\N{\rEN}Yes, I'm every parent's dream.
 Dialogue: 0,1:01:00.61,1:01:01.95,ZH,,0,0,0,,{\rZH}那是你的新劍嗎？\N{\rEN}Is that your new sword?
 Dialogue: 0,1:01:02.32,1:01:03.74,ZH,,0,0,0,,{\rZH}武士刀\N{\rEN}Katana.
 Dialogue: 0,1:01:04.11,1:01:07.62,ZH,,0,0,0,,{\rZH}妳看看它，他媽的有夠古老\N{\rEN}Look at it. It's fucking ancient.
-Dialogue: 0,1:01:08.45,1:01:11.91,ZH,,0,0,0,,{\rZH}去問賴瑞艾利森武士刀，他超愛日本\N{\rEN}Ask Larry Ellison about katanas. He loves Japan.
+Dialogue: 0,1:01:08.45,1:01:11.91,ZH,,0,0,0,,{\rZH}武士刀的事去問賴瑞艾利森\N他超愛日本\N{\rEN}Ask Larry Ellison about katanas. He loves Japan.
 Dialogue: 0,1:01:13.79,1:01:15.42,ZH,,0,0,0,,{\rZH}數字的部分準備得怎麼樣？\N{\rEN}How are you on the numbers?
 Dialogue: 0,1:01:16.21,1:01:18.92,ZH,,0,0,0,,{\rZH}「大多數的血液檢測定價都太高」\N{\rEN}"Most blood tests are priced too high."
 Dialogue: 0,1:01:18.92,1:01:20.67,ZH,,0,0,0,,{\rZH}我們提供一個低成本的替代方案\N{\rEN}We offer a low-cost alternative
@@ -1248,7 +1248,7 @@ Dialogue: 0,1:01:25.26,1:01:27.10,ZH,,0,0,0,,{\rZH}我不會講拯救世界\N{\r
 Dialogue: 0,1:01:27.39,1:01:28.89,ZH,,0,0,0,,{\rZH}不要用妳那種興奮的聲音\N{\rEN}Don't use your giddy voice.
 Dialogue: 0,1:01:29.60,1:01:31.64,ZH,,0,0,0,,{\rZH}不要說「超棒」\N{\rEN}Don't say "awesome."
 Dialogue: 0,1:01:33.14,1:01:34.60,ZH,,0,0,0,,{\rZH}妳很美\N{\rEN}You're beautiful.
-Dialogue: 0,1:01:38.40,1:01:40.82,ZH,,0,0,0,,{\rZH}但妳不會想要太美\N{\rEN}But you don't want to be too beautiful.
+Dialogue: 0,1:01:38.40,1:01:40.82,ZH,,0,0,0,,{\rZH}但妳也不能太美\N{\rEN}But you don't want to be too beautiful.
 Dialogue: 0,1:01:41.03,1:01:42.65,ZH,,0,0,0,,{\rZH}他們會不把妳當一回事\N{\rEN}They won't take you seriously.
 Dialogue: 0,1:01:42.65,1:01:44.20,ZH,,0,0,0,,{\rZH}我真的不想看這個\N{\rEN}I really don't wanna watch this.
 Dialogue: 0,1:01:44.20,1:01:45.82,ZH,,0,0,0,,{\rZH}我們餐廳見\N{\rEN}I'll meet you at the restaurant.
@@ -1271,7 +1271,7 @@ Dialogue: 0,1:02:24.15,1:02:27.66,ZH,,0,0,0,,{\rZH}但我向妳保證，我們�
 Dialogue: 0,1:02:31.16,1:02:33.91,ZH,,0,0,0,,{\rZH}嗯，我愛妳\N{\rEN}Mm. I love you.
 Dialogue: 0,1:02:35.37,1:02:37.08,ZH,,0,0,0,,{\rZH}我好愛你\N{\rEN}I love you so much.
 Dialogue: 0,1:02:37.37,1:02:39.46,ZH,,0,0,0,,{\rZH}妳是這麼真誠，這麼善良\N{\rEN}You're so true and so good.
-Dialogue: 0,1:02:39.75,1:02:41.75,ZH,,0,0,0,,{\rZH}我好恨妳必須經歷這些\N{\rEN}I hate that you have to do this.
+Dialogue: 0,1:02:39.75,1:02:41.75,ZH,,0,0,0,,{\rZH}妳得受這種苦，我真的很心疼\N{\rEN}I hate that you have to do this.
 Dialogue: 0,1:02:47.55,1:02:49.05,ZH,,0,0,0,,{\rZH}我覺得我抱她的時候她會鬧\N{\rEN}I think she gets fussy when I hold her
 Dialogue: 0,1:02:49.05,1:02:50.47,ZH,,0,0,0,,{\rZH}因為她想再喝奶\N{\rEN}because she wants to feed again
 Dialogue: 0,1:02:50.47,1:02:51.76,ZH,,0,0,0,,{\rZH}-每次抱都這樣 -她聞到妳了\N{\rEN}- every time I hold her. - She smells you.
@@ -1284,7 +1284,7 @@ Dialogue: 0,1:03:03.61,1:03:05.90,ZH,,0,0,0,,{\rZH}因為，就是，商業詐�
 Dialogue: 0,1:03:08.57,1:03:10.49,ZH,,0,0,0,,{\rZH}我從來沒把這兩件事聯想在一起\N{\rEN}I never actually made that connection.
 Dialogue: 0,1:03:10.91,1:03:16.54,ZH,,0,0,0,,{\rZH}但是，我覺得這是很不一樣的情況\N{\rEN}But, I think it's a pretty different situation.
 Dialogue: 0,1:03:17.58,1:03:18.66,ZH,,0,0,0,,{\rZH}嘿，過來\N{\rEN}Hey, come here.
-Dialogue: 0,1:03:18.67,1:03:21.46,ZH,,0,0,0,,{\rZH}如果妳就說，妳知道\N{\rEN}If you just said that, you know,
+Dialogue: 0,1:03:18.67,1:03:21.46,ZH,,0,0,0,,{\rZH}如果妳就說，你知道\N{\rEN}If you just said that, you know,
 Dialogue: 0,1:03:21.46,1:03:23.09,ZH,,0,0,0,,{\rZH}Theranos其實是一個喜劇橋段\N{\rEN}Theranos was a comedy bit,
 Dialogue: 0,1:03:23.09,1:03:27.55,ZH,,0,0,0,,{\rZH}說不定妳就可以全身而退\N{\rEN}maybe you could get off scot-free.
 Dialogue: 0,1:03:28.47,1:03:30.72,ZH,,0,0,0,,{\rZH}那是真的\N{\rEN}It was real.
@@ -1334,7 +1334,7 @@ Dialogue: 0,1:05:30.30,1:05:32.63,ZH,,0,0,0,,{\rZH}怎麼把它微型化、降�
 Dialogue: 0,1:05:32.63,1:05:34.30,ZH,,0,0,0,,{\rZH}而莉茲打造Theranos的經驗\N{\rEN}which Liz's experience
 Dialogue: 0,1:05:34.30,1:05:35.72,ZH,,0,0,0,,{\rZH}我覺得，正好派得上用場\N{\rEN}in building Theranos, I think, is so relevant.
 Dialogue: 0,1:05:35.72,1:05:38.47,ZH,,0,0,0,,{\rZH}不管光學上會有什麼限制\N{\rEN}Whatever the limitations and the optics are gonna be,
-Dialogue: 0,1:05:38.47,1:05:42.68,ZH,,0,0,0,,{\rZH}我覺得都有可能部分透過\N{\rEN}I think can be potentially compensated for in part
+Dialogue: 0,1:05:38.47,1:05:42.68,ZH,,0,0,0,,{\rZH}我覺得有一部分或許能靠\N{\rEN}I think can be potentially compensated for in part
 Dialogue: 0,1:05:43.06,1:05:45.56,ZH,,0,0,0,,{\rZH}資料集和演算法來彌補\N{\rEN}through the dataset and through the algorithms.
 Dialogue: 0,1:05:45.90,1:05:48.31,ZH,,0,0,0,,{\rZH}我覺得你能夠想出\N{\rEN}I think you would be able to come up with
 Dialogue: 0,1:05:48.32,1:05:49.90,ZH,,0,0,0,,{\rZH}一些最好的演算法\N{\rEN}some of the best algorithms
@@ -1399,7 +1399,7 @@ Dialogue: 0,1:07:52.02,1:07:53.19,ZH,,0,0,0,,{\rZH}深度學習的部分\N{\rEN}
 Dialogue: 0,1:07:53.19,1:07:54.69,ZH,,0,0,0,,{\rZH}我們需要一個做訊號處理的人\N{\rEN}We need somebody on signal processing.
 Dialogue: 0,1:07:54.69,1:07:56.23,ZH,,0,0,0,,{\rZH}他們也會列名在專利上\N{\rEN}They would be added to the patents, as well.
 Dialogue: 0,1:07:56.23,1:07:58.24,ZH,,0,0,0,,{\rZH}然後最後，我們就提出申請，所以…\N{\rEN}And then eventually, we file so--
-Dialogue: 0,1:08:09.37,1:08:11.96,ZH,,0,0,0,,{\rZH}我覺得這是個很簡單的機會\N{\rEN}I think the opportunity is super simple
+Dialogue: 0,1:08:09.37,1:08:11.96,ZH,,0,0,0,,{\rZH}我覺得有個很簡單的方式\N{\rEN}I think the opportunity is super simple
 Dialogue: 0,1:08:12.38,1:08:14.38,ZH,,0,0,0,,{\rZH}可以讓觀眾看到\N{\rEN}to illustrate to people who are watching
 Dialogue: 0,1:08:14.38,1:08:16.84,ZH,,0,0,0,,{\rZH}雖然妳人可能不在我身邊\N{\rEN}that although you might not physically be there with me,
 Dialogue: 0,1:08:16.84,1:08:17.88,ZH,,0,0,0,,{\rZH}就是…\N{\rEN}like...
@@ -1463,7 +1463,7 @@ Dialogue: 0,1:10:23.72,1:10:24.92,ZH,,0,0,0,,{\rZH}是我身邊有一堆人\N{\r
 Dialogue: 0,1:10:24.93,1:10:27.05,ZH,,0,0,0,,{\rZH}叫我去接受那些專訪，說是為了幫…\N{\rEN}telling me to go do those stories to help...
 Dialogue: 0,1:10:27.89,1:10:30.56,ZH,,0,0,0,,{\rZH}嗯，幫助我們公司，你知道嗎？\N{\rEN}um, help our company, you know?
 Dialogue: 0,1:10:31.93,1:10:33.22,ZH,,0,0,0,,{\rZH}總之，現在我就只是\N{\rEN}Anyway, now I'm just, like,
-Dialogue: 0,1:10:33.22,1:10:36.31,ZH,,0,0,0,,{\rZH}想確保我們用對的方式使用它\N{\rEN}wanting to make sure that we use it in the right way
+Dialogue: 0,1:10:33.22,1:10:36.31,ZH,,0,0,0,,{\rZH}想確保我們能妥善運用它\N{\rEN}wanting to make sure that we use it in the right way
 Dialogue: 0,1:10:36.31,1:10:38.40,ZH,,0,0,0,,{\rZH}而且這麼做是對的\N{\rEN}and that it's the right thing to do.
 Dialogue: 0,1:10:40.98,1:10:44.57,ZH,,0,0,0,,{\rZH}一，二，三\N{\rEN}One. Two. Three.
 Dialogue: 0,1:10:44.82,1:10:47.95,ZH,,0,0,0,,{\rZH}然後往前，頭抬起來，好，這樣很好\N{\rEN}And then go ahead, up ahead. Yup, that's good.
@@ -1521,7 +1521,7 @@ Dialogue: 0,1:13:36.20,1:13:37.83,ZH,,0,0,0,,{\rZH}妳又在重新打造它\N{\r
 Dialogue: 0,1:13:39.20,1:13:42.12,ZH,,0,0,0,,{\rZH}就是，這裡的一切都指向\N{\rEN}It's like, everything here points to, like,
 Dialogue: 0,1:13:42.62,1:13:45.46,ZH,,0,0,0,,{\rZH}一個沒什麼好隱瞞的人\N{\rEN}someone with nothing to hide.
 Dialogue: 0,1:13:47.13,1:13:49.13,ZH,,0,0,0,,{\rZH}那是因為我沒什麼好隱瞞的\N{\rEN}It's because I don't have anything to hide.
-Dialogue: 0,1:13:51.46,1:13:54.26,ZH,,0,0,0,,{\rZH}我在重建那個想法，不是Theranos\N{\rEN}I'm building the idea again. It's not Theranos.
+Dialogue: 0,1:13:51.46,1:13:54.26,ZH,,0,0,0,,{\rZH}我是在重新打造那個構想\N這不是Theranos\N{\rEN}I'm building the idea again. It's not Theranos.
 Dialogue: 0,1:13:54.26,1:13:55.47,ZH,,0,0,0,,{\rZH}但它是…\N{\rEN}But it's--
 Dialogue: 0,1:13:56.76,1:13:58.93,ZH,,0,0,0,,{\rZH}它是那項發明、那項技術、那些想法\N{\rEN}it's the invention, the technology, the ideas.
 Dialogue: 0,1:13:59.22,1:14:01.10,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yeah.
@@ -1572,7 +1572,7 @@ Dialogue: 0,1:17:12.21,1:17:13.67,ZH,,0,0,0,,{\rZH}嗯，我們確實得去洗�
 Dialogue: 0,1:17:13.67,1:17:15.79,ZH,,0,0,0,,{\rZH}因為我們今天早上沒洗\N{\rEN}'cause we didn't shower this morning.
 Dialogue: 0,1:17:16.34,1:17:17.92,ZH,,0,0,0,,{\rZH}我只是…讓你們有個選擇\N{\rEN}I just-- To give you the option,
 Dialogue: 0,1:17:17.92,1:17:19.63,ZH,,0,0,0,,{\rZH}因為妳要離開很…\N{\rEN}'cause you're gonna be gone for a very--
-Dialogue: 0,1:17:19.63,1:17:21.30,ZH,,0,0,0,,{\rZH}妳知道，很長一段時間\N{\rEN}You know, it's a very long time.
+Dialogue: 0,1:17:19.63,1:17:21.30,ZH,,0,0,0,,{\rZH}你知道，很長一段時間\N{\rEN}You know, it's a very long time.
 Dialogue: 0,1:17:21.30,1:17:22.76,ZH,,0,0,0,,{\rZH}妳會沒辦法…\N{\rEN}You won't be able to--
 Dialogue: 0,1:17:23.51,1:17:26.05,ZH,,0,0,0,,{\rZH}沒辦法做愛，所以我很樂意就先離開\N{\rEN}to have sex, so I'm happy to just leave.
 Dialogue: 0,1:17:26.30,1:17:28.06,ZH,,0,0,0,,{\rZH}我可以去我車上\N{\rEN}I can go in my car,
@@ -1598,8 +1598,8 @@ Dialogue: 0,1:18:48.22,1:18:49.47,ZH,,0,0,0,,{\rZH}而不是正面的那一面\N
 Dialogue: 0,1:18:49.89,1:18:51.76,ZH,,0,0,0,,{\rZH}但你看著吧，我是說，我早就死了\N{\rEN}But you watch. I mean, I'll be dead
 Dialogue: 0,1:18:51.76,1:18:53.56,ZH,,0,0,0,,{\rZH}等這一切發生的時候\N{\rEN}when this all happens,
 Dialogue: 0,1:18:53.56,1:18:55.52,ZH,,0,0,0,,{\rZH}但你看著吧，幾十年後\N{\rEN}but you watch, a few decades from now,
-Dialogue: 0,1:18:55.52,1:18:56.89,ZH,,0,0,0,,{\rZH}-好 -…整個真相\N{\rEN}- Okay. - ...the whole story
-Dialogue: 0,1:18:56.89,1:18:59.19,ZH,,0,0,0,,{\rZH}關於我女兒的，都會水落石出\N{\rEN}is gonna be coming out about my daughter.
+Dialogue: 0,1:18:55.52,1:18:56.89,ZH,,0,0,0,,{\rZH}-好 -…關於我女兒的\N{\rEN}- Okay. - ...the whole story
+Dialogue: 0,1:18:56.89,1:18:59.19,ZH,,0,0,0,,{\rZH}一切真相都會水落石出\N{\rEN}is gonna be coming out about my daughter.
 Dialogue: 0,1:18:59.19,1:19:01.23,ZH,,0,0,0,,{\rZH}-我們的女兒 -喔，嘿\N{\rEN}- Our daughter. - Oh, hey.
 Dialogue: 0,1:19:02.15,1:19:03.65,ZH,,0,0,0,,{\rZH}怎麼樣？\N{\rEN}How was it?
 Dialogue: 0,1:19:05.11,1:19:06.19,ZH,,0,0,0,,{\rZH}還好嗎？\N{\rEN}Good?
@@ -1692,14 +1692,14 @@ Dialogue: 0,1:26:44.86,1:26:48.49,ZH,,0,0,0,,{\rZH}全世界最創新技術的�
 Dialogue: 0,1:26:48.49,1:26:50.33,ZH,,0,0,0,,{\rZH}研究這些子元件以及它們的用法\N{\rEN}for these subcomponents and how they're used.
 Dialogue: 0,1:26:50.33,1:26:51.99,ZH,,0,0,0,,{\rZH}我們有一項技術，可以觀察\N{\rEN}We have a technology where we can look
 Dialogue: 0,1:26:51.99,1:26:54.33,ZH,,0,0,0,,{\rZH}一個特定的分子\N{\rEN}at a specific molecule
-Dialogue: 0,1:26:54.33,1:26:57.67,ZH,,0,0,0,,{\rZH}從極高的解析度開始\N{\rEN}and start with extremely high resolution,
+Dialogue: 0,1:26:54.33,1:26:57.67,ZH,,0,0,0,,{\rZH}一開始就能以極高的解析度\N{\rEN}and start with extremely high resolution,
 Dialogue: 0,1:26:57.67,1:27:01.00,ZH,,0,0,0,,{\rZH}告訴你它今天的指紋\N{\rEN}tell you what's different about its fingerprint today
 Dialogue: 0,1:27:01.00,1:27:02.46,ZH,,0,0,0,,{\rZH}跟上週有什麼不同\N{\rEN}than it was last week.
 Dialogue: 0,1:27:02.46,1:27:05.67,ZH,,0,0,0,,{\rZH}我是說，這會徹底改變\N{\rEN}I mean, that changes everything
 Dialogue: 0,1:27:05.67,1:27:07.22,ZH,,0,0,0,,{\rZH}整個醫學界\N{\rEN}in the medical universe.
 Dialogue: 0,1:27:07.22,1:27:09.47,ZH,,0,0,0,,{\rZH}這裡紫色的盒子是雷射\N{\rEN}The purple boxes here are lasers.
 Dialogue: 0,1:27:09.89,1:27:10.85,ZH,,0,0,0,,{\rZH}好\N{\rEN}Okay.
-Dialogue: 0,1:27:10.85,1:27:12.60,ZH,,0,0,0,,{\rZH}這些雷射各自可以有一萬種\N{\rEN}So those lasers can be 10,000
+Dialogue: 0,1:27:10.85,1:27:12.60,ZH,,0,0,0,,{\rZH}這些雷射各自能發出一萬種\N{\rEN}So those lasers can be 10,000
 Dialogue: 0,1:27:12.60,1:27:14.39,ZH,,0,0,0,,{\rZH}不同波長的光\N{\rEN}different wavelengths of light, each.
 Dialogue: 0,1:27:14.39,1:27:15.89,ZH,,0,0,0,,{\rZH}你讓光穿過樣本…\N{\rEN}You send light through a sample...
 Dialogue: 0,1:27:15.89,1:27:17.19,ZH,,0,0,0,,{\rZH}-好 -…血液、尿液\N{\rEN}Okay. ...blood or urine
@@ -1757,7 +1757,7 @@ Dialogue: 0,1:29:50.09,1:29:51.97,ZH,,0,0,0,,{\rZH}你覺得他們做錯了什�
 Dialogue: 0,1:29:52.22,1:29:53.93,ZH,,0,0,0,,{\rZH}喔，他們用錯了技術\N{\rEN}Oh, they used the wrong technology.
 Dialogue: 0,1:29:54.55,1:29:55.76,ZH,,0,0,0,,{\rZH}那是這條路上的一步\N{\rEN}And it was a step along the way.
 Dialogue: 0,1:29:55.76,1:29:57.01,ZH,,0,0,0,,{\rZH}而現在就有人在做這件事\N{\rEN}And there're people doing it right now.
-Dialogue: 0,1:29:57.01,1:29:59.18,ZH,,0,0,0,,{\rZH}我很感謝你這個方向的提問\N{\rEN}I appreciate the line of questioning
+Dialogue: 0,1:29:57.01,1:29:59.18,ZH,,0,0,0,,{\rZH}我懂你為什麼這樣問\N{\rEN}I appreciate the line of questioning
 Dialogue: 0,1:29:59.18,1:30:02.39,ZH,,0,0,0,,{\rZH}但我覺得，就是，事實是\N{\rEN}but I think that, like, the truth is,
 Dialogue: 0,1:30:02.73,1:30:04.85,ZH,,0,0,0,,{\rZH}喬當時不在那裡，就是…\N{\rEN}Joe wasn't there, like--
 Dialogue: 0,1:30:05.15,1:30:07.06,ZH,,0,0,0,,{\rZH}嗯，我可以問…\N{\rEN}Well, I can ask--
@@ -1776,12 +1776,12 @@ Dialogue: 0,1:30:34.88,1:30:36.97,ZH,,0,0,0,,{\rZH}都會說出不符事實的�
 Dialogue: 0,1:30:36.97,1:30:38.80,ZH,,0,0,0,,{\rZH}在任何時間點都會，對吧？\N{\rEN}at any given point in time. Right?
 Dialogue: 0,1:30:38.80,1:30:42.06,ZH,,0,0,0,,{\rZH}「我們會做出自駕車…」\N{\rEN}"We're gonna have a self-driving car--"
 Dialogue: 0,1:30:42.06,1:30:43.73,ZH,,0,0,0,,{\rZH}而且大家還付錢買了\N{\rEN}And people paid money for it.
-Dialogue: 0,1:30:43.98,1:30:46.44,ZH,,0,0,0,,{\rZH}-所以重點是…\N-你到此為止，現在就停\N{\rEN}- So the point of-- - You're done. Right now.
+Dialogue: 0,1:30:43.98,1:30:46.44,ZH,,0,0,0,,{\rZH}-所以重點是… -夠了，現在就停\N{\rEN}- So the point of-- - You're done. Right now.
 Dialogue: 0,1:30:46.44,1:30:47.52,ZH,,0,0,0,,{\rZH}等等，怎麼了？\N{\rEN}Wait. What's going on?
 Dialogue: 0,1:30:47.52,1:30:49.31,ZH,,0,0,0,,{\rZH}你們可以把攝影機關掉了，謝謝\N{\rEN}You guys can turn off the cameras, thank you.
 Dialogue: 0,1:30:49.52,1:30:50.82,ZH,,0,0,0,,{\rZH}有什麼問題？\N{\rEN}What's the issue?
 Dialogue: 0,1:30:51.15,1:30:52.61,ZH,,0,0,0,,{\rZH}如果你想談這件事\N{\rEN}If you'd like to talk about it,
-Dialogue: 0,1:30:52.61,1:30:54.07,ZH,,0,0,0,,{\rZH}-就關掉攝影機 -是什麼問題\N{\rEN}- turn off the cameras. - I wanna know the issue.
+Dialogue: 0,1:30:52.61,1:30:54.07,ZH,,0,0,0,,{\rZH}-就關掉攝影機 -我想知道問題在哪\N{\rEN}- turn off the cameras. - I wanna know the issue.
 Dialogue: 0,1:30:54.07,1:30:55.40,ZH,,0,0,0,,{\rZH}我是請你把攝影機關掉，這樣…\N{\rEN}I'm asking you to turn off the cameras so--
 Dialogue: 0,1:30:55.40,1:30:57.45,ZH,,0,0,0,,{\rZH}比利，你不能訪問到一半闖進來\N{\rEN}Billy, you can't just walk in,\Nin the middle of an interview
 Dialogue: 0,1:30:57.45,1:30:58.49,ZH,,0,0,0,,{\rZH}然後說「把攝影機關掉」\N{\rEN}and say, "turn off the cameras"
@@ -1862,7 +1862,7 @@ Dialogue: 0,1:34:01.38,1:34:03.43,ZH,,0,0,0,,{\rZH}如果她對你不滿的話�
 Dialogue: 0,1:34:03.80,1:34:06.30,ZH,,0,0,0,,{\rZH}-對 -就算你沒問？\N{\rEN}- Yeah. - Even without you asking?
 Dialogue: 0,1:34:06.30,1:34:07.55,ZH,,0,0,0,,{\rZH}嗯哼\N{\rEN}Uh-huh.
 Dialogue: 0,1:34:11.93,1:34:14.64,ZH,,0,0,0,,{\rZH}你覺得她過去在感情中\N{\rEN}Do you feel like she has a track record of
-Dialogue: 0,1:34:15.02,1:34:17.44,ZH,,0,0,0,,{\rZH}有替自己挺身而出的紀錄嗎？\N{\rEN}standing up for herself in relationships?
+Dialogue: 0,1:34:15.02,1:34:17.44,ZH,,0,0,0,,{\rZH}有為自己站出來過嗎？\N{\rEN}standing up for herself in relationships?
 Dialogue: 0,1:34:21.28,1:34:22.28,ZH,,0,0,0,,{\rZH}沒有\N{\rEN}No.
 Dialogue: 0,1:34:44.05,1:34:46.05,ZH,,0,0,0,,{\rZH}這些廣告看板是怎麼回事\N{\rEN}What are these billboards
 Dialogue: 0,1:34:46.05,1:34:47.26,ZH,,0,0,0,,{\rZH}整個洛杉磯都是？\N{\rEN}that are all over LA?
@@ -1878,15 +1878,15 @@ Dialogue: 0,1:35:03.19,1:35:05.57,ZH,,0,0,0,,{\rZH}在佛州大概又花了25萬
 Dialogue: 0,1:35:05.57,1:35:06.65,ZH,,0,0,0,,{\rZH}「他」是誰？\N{\rEN}Who's "he?"
 Dialogue: 0,1:35:06.66,1:35:08.57,ZH,,0,0,0,,{\rZH}他在時代廣場有兩個看板\N{\rEN}He had two billboards in Times Square.
 Dialogue: 0,1:35:08.91,1:35:11.37,ZH,,0,0,0,,{\rZH}所以…所以你認識這個人？你見過…\N{\rEN}So-- so you know this guy? You've met--
-Dialogue: 0,1:35:11.37,1:35:14.50,ZH,,0,0,0,,{\rZH}他就是一個很看不下去\N{\rEN}He's a guy who just hates seeing people who are
-Dialogue: 0,1:35:15.37,1:35:17.25,ZH,,0,0,0,,{\rZH}有人被冤枉的人\N{\rEN}wrongfully accused of things.
+Dialogue: 0,1:35:11.37,1:35:14.50,ZH,,0,0,0,,{\rZH}他這個人最看不得\N{\rEN}He's a guy who just hates seeing people who are
+Dialogue: 0,1:35:15.37,1:35:17.25,ZH,,0,0,0,,{\rZH}有人被冤枉\N{\rEN}wrongfully accused of things.
 Dialogue: 0,1:35:17.25,1:35:18.71,ZH,,0,0,0,,{\rZH}他剛好也經營\N{\rEN}He also happens to run
 Dialogue: 0,1:35:18.71,1:35:21.71,ZH,,0,0,0,,{\rZH}全國最大的檢驗實驗室之一\N{\rEN}one of the largest diagnostics lab in the country
 Dialogue: 0,1:35:21.71,1:35:22.92,ZH,,0,0,0,,{\rZH}而且他覺得她是無辜的\N{\rEN}and he feels like she's innocent.
 Dialogue: 0,1:35:25.05,1:35:27.22,ZH,,0,0,0,,{\rZH}你對這件事有什麼感覺\N{\rEN}How do you feel about this,
 Dialogue: 0,1:35:27.22,1:35:30.76,ZH,,0,0,0,,{\rZH}他這樣用她的臉來宣傳他的東西？\N{\rEN}him using her face like that to promote his stuff?
 Dialogue: 0,1:35:30.76,1:35:33.68,ZH,,0,0,0,,{\rZH}聽著，我真的很佩服他的信念\N{\rEN}Look, I really admire his conviction
-Dialogue: 0,1:35:33.68,1:35:36.27,ZH,,0,0,0,,{\rZH}還有他努力想幫莉茲\N{\rEN}and effort to try and help Liz.
+Dialogue: 0,1:35:33.68,1:35:36.27,ZH,,0,0,0,,{\rZH}還有他為了幫莉茲付出的努力\N{\rEN}and effort to try and help Liz.
 Dialogue: 0,1:35:36.27,1:35:37.35,ZH,,0,0,0,,{\rZH}但他用的是\N{\rEN}But he's using
 Dialogue: 0,1:35:37.35,1:35:38.94,ZH,,0,0,0,,{\rZH}她那張有名的照片，對吧？\N{\rEN}that famous photo of her, right?
 Dialogue: 0,1:35:38.94,1:35:41.11,ZH,,0,0,0,,{\rZH}唉，你知道，他人很好…\N{\rEN}Oh man, you know, he's a very nice guy--
@@ -1955,7 +1955,7 @@ Dialogue: 0,1:37:48.69,1:37:50.53,ZH,,0,0,0,,{\rZH}-在Eleven -在哪裡？\N{\r
 Dialogue: 0,1:37:50.53,1:37:52.65,ZH,,0,0,0,,{\rZH}-我想是Eleven\N-那間脫衣舞俱樂部？\N{\rEN}- I think it was Eleven. - That strip club?
 Dialogue: 0,1:37:52.99,1:37:54.24,ZH,,0,0,0,,{\rZH}嗯，那是一間夜店\N{\rEN}Well it's a club,
 Dialogue: 0,1:37:54.24,1:37:55.36,ZH,,0,0,0,,{\rZH}-只是也有脫衣舞孃 -喔\N{\rEN}- that also has strippers. - Oh.
-Dialogue: 0,1:37:55.37,1:37:57.16,ZH,,0,0,0,,{\rZH}但它就像是邁阿密的一間音樂夜店\N{\rEN}But, it's like a music club in Miami.
+Dialogue: 0,1:37:55.37,1:37:57.16,ZH,,0,0,0,,{\rZH}但那是邁阿密的一間音樂夜店\N{\rEN}But, it's like a music club in Miami.
 Dialogue: 0,1:37:57.16,1:37:58.24,ZH,,0,0,0,,{\rZH}喔，好\N{\rEN}Oh, okay.
 Dialogue: 0,1:37:58.24,1:37:59.33,ZH,,0,0,0,,{\rZH}就是，那算是一間夜店\N{\rEN}Like, it's like a club
 Dialogue: 0,1:37:59.33,1:38:00.58,ZH,,0,0,0,,{\rZH}他們也有人在跳舞\N{\rEN}that they also have people dancing.
@@ -1965,7 +1965,7 @@ Dialogue: 0,1:38:09.46,1:38:10.71,ZH,,0,0,0,,{\rZH}他們其實想怎麼判都�
 Dialogue: 0,1:38:10.71,1:38:11.84,ZH,,0,0,0,,{\rZH}他們會說：「量刑準則說\N{\rEN}They're like, "Look, the guideline says
 Dialogue: 0,1:38:11.84,1:38:13.97,ZH,,0,0,0,,{\rZH}「我應該這樣判，但我判你緩刑」\N{\rEN}"I should do this but I'm giving you probation."
 Dialogue: 0,1:38:13.97,1:38:15.05,ZH,,0,0,0,,{\rZH}-對 -或是「我判你\N{\rEN}- Yes. - Or "I'm giving you
-Dialogue: 0,1:38:15.05,1:38:16.43,ZH,,0,0,0,,{\rZH}18個月」\N{\rEN}18 months."
+Dialogue: 0,1:38:15.05,1:38:16.43,ZH,,0,0,0,,{\rZH}「18個月」\N{\rEN}18 months."
 Dialogue: 0,1:38:17.01,1:38:18.35,ZH,,0,0,0,,{\rZH}等我查了之後，你知道\N{\rEN}Once I looked it up, you know,
 Dialogue: 0,1:38:18.35,1:38:21.35,ZH,,0,0,0,,{\rZH}我聽說有一部劇在演這件事\N{\rEN}I heard that there is a show about it.
 Dialogue: 0,1:38:22.06,1:38:23.64,ZH,,0,0,0,,{\rZH}一部Hulu的劇\N{\rEN}A Hulu show.
@@ -1985,7 +1985,7 @@ Dialogue: 0,1:38:55.59,1:38:56.76,ZH,,0,0,0,,{\rZH}大家都只看那個盒子\N
 Dialogue: 0,1:38:56.76,1:38:57.76,ZH,,0,0,0,,{\rZH}但那個盒子就像…\N{\rEN}but the box is like--
 Dialogue: 0,1:38:57.76,1:38:59.01,ZH,,0,0,0,,{\rZH}嗯，因為那就是…\N{\rEN}Well 'cause that's what--
 Dialogue: 0,1:38:59.01,1:39:02.39,ZH,,0,0,0,,{\rZH}每次她去找，就是，不同的投資人\N{\rEN}every time she goes to, like, the different investors,
-Dialogue: 0,1:39:02.39,1:39:04.31,ZH,,0,0,0,,{\rZH}他們都會問，能動的原型機在哪裡\N{\rEN}they say, where's the working prototype,
+Dialogue: 0,1:39:02.39,1:39:04.31,ZH,,0,0,0,,{\rZH}他們都會問，能用的原型機在哪裡\N{\rEN}they say, where's the working prototype,
 Dialogue: 0,1:39:04.31,1:39:05.39,ZH,,0,0,0,,{\rZH}對吧？然後就…\N{\rEN}right? And it's--
 Dialogue: 0,1:39:07.40,1:39:09.15,ZH,,0,0,0,,{\rZH}他們沒辦法讓它運作\N{\rEN}They couldn't get it to work.
 Dialogue: 0,1:39:09.44,1:39:12.82,ZH,,0,0,0,,{\rZH}所以那就是，整件事最扯的地方\N{\rEN}So that was, like, the whole craziness.
@@ -1999,7 +1999,7 @@ Dialogue: 0,1:39:40.60,1:39:42.64,ZH,,0,0,0,,{\rZH}一群人一直都在\N{\rEN}
 Dialogue: 0,1:39:42.64,1:39:43.97,ZH,,0,0,0,,{\rZH}開始捕捉這些時刻\N{\rEN}starting to capture these moments,
 Dialogue: 0,1:39:43.97,1:39:46.43,ZH,,0,0,0,,{\rZH}因為我們現在經歷的…\N{\rEN}because what we're going through right now--
 Dialogue: 0,1:39:47.02,1:39:48.98,ZH,,0,0,0,,{\rZH}嗯，我是說，說得最簡單一點\N{\rEN}Well, I mean, at its simplest level,
-Dialogue: 0,1:39:48.98,1:39:51.31,ZH,,0,0,0,,{\rZH}我覺得之所以莉茲\N{\rEN}I feel like the reason why Liz
+Dialogue: 0,1:39:48.98,1:39:51.31,ZH,,0,0,0,,{\rZH}我覺得莉茲之所以\N{\rEN}I feel like the reason why Liz
 Dialogue: 0,1:39:51.31,1:39:52.61,ZH,,0,0,0,,{\rZH}會被塑造成這樣的怪物\N{\rEN}has been turned into this monster is
 Dialogue: 0,1:39:52.61,1:39:54.40,ZH,,0,0,0,,{\rZH}是因為沒有人知道她是誰\N{\rEN}because nobody knows who she is.
 Dialogue: 0,1:39:54.40,1:39:56.70,ZH,,0,0,0,,{\rZH}妳覺得妳沒有犯任何罪？\N{\rEN}You didn't commit any crime, you think?
@@ -2011,7 +2011,7 @@ Dialogue: 0,1:40:07.16,1:40:09.71,ZH,,0,0,0,,{\rZH}她打蛋哪裡做錯了？\N
 Dialogue: 0,1:40:09.71,1:40:11.04,ZH,,0,0,0,,{\rZH}我只是想幫她\N{\rEN}I just wanted to help her,
 Dialogue: 0,1:40:11.04,1:40:12.63,ZH,,0,0,0,,{\rZH}讓她可以專心跟你說話\N{\rEN}so she could focus on talking to you.
 Dialogue: 0,1:40:12.63,1:40:13.63,ZH,,0,0,0,,{\rZH}好\N{\rEN}Okay.
-Dialogue: 0,1:40:13.88,1:40:14.88,ZH,,0,0,0,,{\rZH}我錯在他覺得\N{\rEN}What I was doing wrong is he doesn't think
+Dialogue: 0,1:40:13.88,1:40:14.88,ZH,,0,0,0,,{\rZH}我做錯的地方是，他覺得\N{\rEN}What I was doing wrong is he doesn't think
 Dialogue: 0,1:40:14.88,1:40:16.17,ZH,,0,0,0,,{\rZH}我打得不夠用力…\N{\rEN}that I'm mixing them vigorously--
 Dialogue: 0,1:40:16.17,1:40:17.38,ZH,,0,0,0,,{\rZH}她是這樣打的\N{\rEN}She does it like this.
 Dialogue: 0,1:40:17.38,1:40:19.30,ZH,,0,0,0,,{\rZH}可以說一下公司名字嗎？\N{\rEN}Can you say the company name?
@@ -2082,8 +2082,8 @@ Dialogue: 0,1:43:13.93,1:43:16.31,ZH,,0,0,0,,{\rZH}她真的可能就只是…\N
 Dialogue: 0,1:43:20.82,1:43:22.28,ZH,,0,0,0,,{\rZH}瘋了\N{\rEN}crazy.
 Dialogue: 0,1:43:22.65,1:43:24.11,ZH,,0,0,0,,{\rZH}而且她說她不想出名\N{\rEN}And she said she didn't wanna be famous,
 Dialogue: 0,1:43:24.11,1:43:26.15,ZH,,0,0,0,,{\rZH}她不想上鏡頭，但是，就是…\N{\rEN}she didn't wanna be in pictures, but like...
-Dialogue: 0,1:43:31.16,1:43:33.83,ZH,,0,0,0,,{\rZH}但那不是那種\N{\rEN}But that's not the kind of person
-Dialogue: 0,1:43:33.83,1:43:36.54,ZH,,0,0,0,,{\rZH}能創造出她創造的東西的人\N{\rEN}that could create what she created.
+Dialogue: 0,1:43:31.16,1:43:33.83,ZH,,0,0,0,,{\rZH}但這種人根本沒辦法\N{\rEN}But that's not the kind of person
+Dialogue: 0,1:43:33.83,1:43:36.54,ZH,,0,0,0,,{\rZH}打造出她那樣的事業\N{\rEN}that could create what she created.
 Dialogue: 0,1:43:36.54,1:43:39.04,ZH,,0,0,0,,{\rZH}-什麼？哪種人？ -Theranos\N{\rEN}- What? What kind of person? - Theranos.
 Dialogue: 0,1:43:39.04,1:43:41.25,ZH,,0,0,0,,{\rZH}我覺得那需要一個…\N{\rEN}I think it takes somebody--
 Dialogue: 0,1:43:41.25,1:43:43.13,ZH,,0,0,0,,{\rZH}我覺得那需要別的特質\N{\rEN}I think it takes something else.
@@ -2114,7 +2114,7 @@ Dialogue: 0,1:44:38.06,1:44:39.94,ZH,,0,0,0,,{\rZH}對，我當然想\N{\rEN}Yea
 Dialogue: 0,1:44:42.61,1:44:44.90,ZH,,0,0,0,,{\rZH}沒有女人想看到另一個女人…\N{\rEN}No woman wants to see another woman go--
 Dialogue: 0,1:44:44.90,1:44:47.57,ZH,,0,0,0,,{\rZH}被那種男人控制\N{\rEN}be controlled by that kind of guy.
 Dialogue: 0,1:44:52.41,1:44:53.70,ZH,,0,0,0,,{\rZH}我不是說我會這麼做\N{\rEN}Not that I would do this,
-Dialogue: 0,1:44:53.70,1:44:56.33,ZH,,0,0,0,,{\rZH}但我有一下子幻想過，就是\N{\rEN}but I fantasized, for a minute, like,
+Dialogue: 0,1:44:53.70,1:44:56.33,ZH,,0,0,0,,{\rZH}但有那麼一刻我幻想過，就是\N{\rEN}but I fantasized, for a minute, like,
 Dialogue: 0,1:44:56.74,1:44:59.83,ZH,,0,0,0,,{\rZH}演她「審判後」的樣子\N{\rEN}playing her, "post-trial."
 Dialogue: 0,1:45:01.46,1:45:03.42,ZH,,0,0,0,,{\rZH}妳什麼時候幻想的？\N{\rEN}When did you fantasize?
 Dialogue: 0,1:45:03.42,1:45:04.96,ZH,,0,0,0,,{\rZH}在我…就是我在看的時候…\N{\rEN}When I'm-- Just when I was watching--
@@ -2125,7 +2125,7 @@ Dialogue: 0,1:45:14.10,1:45:16.47,ZH,,0,0,0,,{\rZH}…「聊得不錯」，她�
 Dialogue: 0,1:45:16.85,1:45:18.22,ZH,,0,0,0,,{\rZH}她就怎樣？\N{\rEN}She's like, what?
 Dialogue: 0,1:45:18.22,1:45:19.43,ZH,,0,0,0,,{\rZH}她就…\N{\rEN}She just--
 Dialogue: 0,1:45:20.81,1:45:22.85,ZH,,0,0,0,,{\rZH}哇，對\N{\rEN}Wow. Yeah.
-Dialogue: 0,1:45:31.28,1:45:34.78,ZH,,0,0,0,,{\rZH}我覺得有點…覺得有點揮之不去\N{\rEN}I feel, like, a-- Feel, like, a little haunted.
+Dialogue: 0,1:45:31.28,1:45:34.78,ZH,,0,0,0,,{\rZH}我有點…感覺有東西一直纏著我\N{\rEN}I feel, like, a-- Feel, like, a little haunted.
 Dialogue: 0,1:45:36.28,1:45:40.54,ZH,,0,0,0,,{\rZH}嗯，因為我只能忍受那種不舒服\N{\rEN}Um, because I have to just sit with the discomfort of
 Dialogue: 0,1:45:40.54,1:45:41.71,ZH,,0,0,0,,{\rZH}第一，不知道\N{\rEN}A, not knowing,
 Dialogue: 0,1:45:41.71,1:45:43.62,ZH,,0,0,0,,{\rZH}第二，不知道我對這件事的感覺\N{\rEN}and B, not knowing how I feel about it,
@@ -2156,16 +2156,16 @@ Dialogue: 0,1:47:59.59,1:48:01.72,ZH,,0,0,0,,{\rZH}我不知道，「想念」�
 Dialogue: 0,1:48:06.81,1:48:10.65,ZH,,0,0,0,,{\rZH}我可以跟妳說一件事嗎\N{\rEN}Can I tell you something
 Dialogue: 0,1:48:11.06,1:48:12.36,ZH,,0,0,0,,{\rZH}或是一個故事，關於這個\N{\rEN}or a story about how this,
 Dialogue: 0,1:48:12.36,1:48:14.03,ZH,,0,0,0,,{\rZH}就是，在這裡發生的某件事\N{\rEN}like, something that happened here,
-Dialogue: 0,1:48:14.28,1:48:17.95,ZH,,0,0,0,,{\rZH}我到現在還有點會想起的？\N{\rEN}that I still sort of, think about?
+Dialogue: 0,1:48:14.28,1:48:17.95,ZH,,0,0,0,,{\rZH}我到現在偶爾還會想起來\N{\rEN}that I still sort of, think about?
 Dialogue: 0,1:48:18.32,1:48:19.36,ZH,,0,0,0,,{\rZH}好\N{\rEN}Yeah.
 Dialogue: 0,1:48:22.41,1:48:24.49,ZH,,0,0,0,,{\rZH}那是在我們帶攝影機來之前\N{\rEN}It was before we had cameras here.
 Dialogue: 0,1:48:24.49,1:48:25.75,ZH,,0,0,0,,{\rZH}這有點…\N{\rEN}It sort of--
 Dialogue: 0,1:48:28.04,1:48:31.17,ZH,,0,0,0,,{\rZH}跟這整個計畫怎麼開始的有點關係\N{\rEN}it sort of relates to how this whole project came about.
 Dialogue: 0,1:48:33.21,1:48:34.17,ZH,,0,0,0,,{\rZH}你們第一次見面時？\N{\rEN}Like, when you first met?
 Dialogue: 0,1:48:34.80,1:48:35.63,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yeah.
-Dialogue: 0,1:48:36.84,1:48:39.30,ZH,,0,0,0,,{\rZH}基本上，我南下去見她\N{\rEN}Basically, I went down to meet her
-Dialogue: 0,1:48:39.30,1:48:42.22,ZH,,0,0,0,,{\rZH}和比利，第一次，在聖地牙哥\N{\rEN}and Billy for the first time, in San Diego,
-Dialogue: 0,1:48:42.22,1:48:45.10,ZH,,0,0,0,,{\rZH}在我聽到小道消息之後\N{\rEN}after I heard a rumor through the grapevine
+Dialogue: 0,1:48:36.84,1:48:39.30,ZH,,0,0,0,,{\rZH}基本上，我南下聖地牙哥\N{\rEN}Basically, I went down to meet her
+Dialogue: 0,1:48:39.30,1:48:42.22,ZH,,0,0,0,,{\rZH}第一次跟她和比利見面\N{\rEN}and Billy for the first time, in San Diego,
+Dialogue: 0,1:48:42.22,1:48:45.10,ZH,,0,0,0,,{\rZH}之前我聽到小道消息\N{\rEN}after I heard a rumor through the grapevine
 Dialogue: 0,1:48:45.10,1:48:49.56,ZH,,0,0,0,,{\rZH}說她可能有興趣把她的人生記錄下來\N{\rEN}that maybe she was interested\Nin having her life documented.
 Dialogue: 0,1:48:49.56,1:48:51.10,ZH,,0,0,0,,{\rZH}你確定不要來點燕麥粥嗎？\N{\rEN}You sure you don't want any oatmeal?
 Dialogue: 0,1:48:51.35,1:48:52.94,ZH,,0,0,0,,{\rZH}我不用了，謝謝\N{\rEN}I'm all right. Thanks.
@@ -2212,15 +2212,15 @@ Dialogue: 0,1:50:18.82,1:50:21.57,ZH,,0,0,0,,{\rZH}他會把一根冰錐\N{\rEN}
 Dialogue: 0,1:50:21.57,1:50:23.95,ZH,,0,0,0,,{\rZH}直接刺穿他的手掌\N{\rEN}right through the palm of his hand.
 Dialogue: 0,1:50:24.41,1:50:27.99,ZH,,0,0,0,,{\rZH}他表演的方式讓它看起來像魔術\N{\rEN}And, the way he presents it, it looks like a magic trick.
 Dialogue: 0,1:50:28.41,1:50:30.33,ZH,,0,0,0,,{\rZH}但我其實認為他真的\N{\rEN}But I actually think he's really sticking
-Dialogue: 0,1:50:30.33,1:50:32.00,ZH,,0,0,0,,{\rZH}把冰錐刺穿了他的手\N{\rEN}the ice pick through his hand.
+Dialogue: 0,1:50:30.33,1:50:32.00,ZH,,0,0,0,,{\rZH}用冰錐刺穿了自己的手\N{\rEN}the ice pick through his hand.
 Dialogue: 0,1:50:32.00,1:50:33.62,ZH,,0,0,0,,{\rZH}我看過一個訪問，他說他\N{\rEN}Like I saw in an interview, he said he, like,
 Dialogue: 0,1:50:33.62,1:50:35.50,ZH,,0,0,0,,{\rZH}在手上挖了一個小洞\N{\rEN}dug a tiny hole through his hand
 Dialogue: 0,1:50:35.50,1:50:37.63,ZH,,0,0,0,,{\rZH}所以那，就是，真的是穿過去的\N{\rEN}so it, like, actually is going through.
 Dialogue: 0,1:50:38.21,1:50:41.17,ZH,,0,0,0,,{\rZH}但它…大家看了永遠只覺得是魔術\N{\rEN}But, it will-- It always just\Nlooks like a trick to people,
 Dialogue: 0,1:50:41.38,1:50:43.01,ZH,,0,0,0,,{\rZH}因為他表演的方式\N{\rEN}'cause of how he presents it.
 Dialogue: 0,1:50:45.18,1:50:47.68,ZH,,0,0,0,,{\rZH}而我覺得妳很有意思的地方是\N{\rEN}And what I find so interesting about you,
-Dialogue: 0,1:50:47.89,1:50:49.93,ZH,,0,0,0,,{\rZH}在妳經歷了這一切之後\N{\rEN}is that in the aftermath of everything
-Dialogue: 0,1:50:49.93,1:50:51.18,ZH,,0,0,0,,{\rZH}在妳身上發生的這一切\N{\rEN}that's happened with you,
+Dialogue: 0,1:50:47.89,1:50:49.93,ZH,,0,0,0,,{\rZH}在妳身上發生了\N{\rEN}is that in the aftermath of everything
+Dialogue: 0,1:50:49.93,1:50:51.18,ZH,,0,0,0,,{\rZH}這麼多事之後\N{\rEN}that's happened with you,
 Dialogue: 0,1:50:51.18,1:50:52.64,ZH,,0,0,0,,{\rZH}以妳現在的名聲\N{\rEN}with the reputation you have,
 Dialogue: 0,1:50:53.27,1:50:54.77,ZH,,0,0,0,,{\rZH}無意冒犯，但我…\N{\rEN}no offense, but I--
 Dialogue: 0,1:50:55.19,1:50:58.77,ZH,,0,0,0,,{\rZH}我覺得再也不會有人相信妳了\N{\rEN}I don't think anyone will ever believe you ever again.
@@ -2250,8 +2250,8 @@ Dialogue: 0,1:51:49.91,1:51:51.87,ZH,,0,0,0,,{\rZH}而你看事情的角度不�
 Dialogue: 0,1:51:52.45,1:51:55.83,ZH,,0,0,0,,{\rZH}而且你他媽的不在乎別人怎麼想\N{\rEN}And you don't give a fuck what people think.
 Dialogue: 0,1:51:56.75,1:51:59.50,ZH,,0,0,0,,{\rZH}所以在那之後，事情很快就談成了\N{\rEN}So after that, things came together really quickly.
 Dialogue: 0,1:51:59.50,1:52:01.38,ZH,,0,0,0,,{\rZH}我們基本上從第一次見面\N{\rEN}We basically went from that first meeting
-Dialogue: 0,1:52:01.38,1:52:02.54,ZH,,0,0,0,,{\rZH}到南下拍攝\N{\rEN}to coming down to shoot
-Dialogue: 0,1:52:02.55,1:52:04.80,ZH,,0,0,0,,{\rZH}在他們租的聖地牙哥那間房子\N{\rEN}in the San Diego house they were renting...
+Dialogue: 0,1:52:01.38,1:52:02.54,ZH,,0,0,0,,{\rZH}到南下聖地牙哥\N{\rEN}to coming down to shoot
+Dialogue: 0,1:52:02.55,1:52:04.80,ZH,,0,0,0,,{\rZH}在他們租的房子裡開拍…\N{\rEN}in the San Diego house they were renting...
 Dialogue: 0,1:52:04.80,1:52:05.92,ZH,,0,0,0,,{\rZH}-對 -…一週之內\N{\rEN}- Yeah. - ...within a week.
 Dialogue: 0,1:52:05.92,1:52:07.47,ZH,,0,0,0,,{\rZH}-天啊 -對\N{\rEN}- Oh my God. - Yeah.
 Dialogue: 0,1:52:07.72,1:52:08.63,ZH,,0,0,0,,{\rZH}哇\N{\rEN}Wow.
@@ -2297,8 +2297,8 @@ Dialogue: 0,1:53:32.01,1:53:34.05,ZH,,0,0,0,,{\rZH}所以你們全都在說有�
 Dialogue: 0,1:53:34.26,1:53:35.76,ZH,,0,0,0,,{\rZH}嗯，我們只是想保持禮貌\N{\rEN}Well we were trying to be polite.
 Dialogue: 0,1:53:35.76,1:53:36.89,ZH,,0,0,0,,{\rZH}-絕對是 -我真的不知道\N{\rEN}- Absolutely. - I didn't know
 Dialogue: 0,1:53:36.89,1:53:38.14,ZH,,0,0,0,,{\rZH}-該說什麼，對 -當然，那當然\N{\rEN}- really what to say. Yeah. - For sure. Of course.
-Dialogue: 0,1:53:40.18,1:53:41.31,ZH,,0,0,0,,{\rZH}然後你可以聽到\N{\rEN}And then you could hear
-Dialogue: 0,1:53:41.31,1:53:43.35,ZH,,0,0,0,,{\rZH}她的大兒子，就是，在\N{\rEN}her oldest child, like, sort of
+Dialogue: 0,1:53:40.18,1:53:41.31,ZH,,0,0,0,,{\rZH}然後就聽得到\N{\rEN}And then you could hear
+Dialogue: 0,1:53:41.31,1:53:43.35,ZH,,0,0,0,,{\rZH}她家老大，就是，在\N{\rEN}her oldest child, like, sort of
 Dialogue: 0,1:53:43.35,1:53:45.77,ZH,,0,0,0,,{\rZH}另一個房間大叫、玩耍\N{\rEN}yelling and playing in another room.
 Dialogue: 0,1:53:45.77,1:53:46.86,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yeah.
 Dialogue: 0,1:53:46.86,1:53:48.15,ZH,,0,0,0,,{\rZH}所以她就在那時候站起來\N{\rEN}So she gets up in that moment
@@ -2338,8 +2338,8 @@ Dialogue: 0,1:55:15.90,1:55:18.66,ZH,,0,0,0,,{\rZH}這不是…這對電影不�
 Dialogue: 0,1:55:18.66,1:55:20.12,ZH,,0,0,0,,{\rZH}不，但我研究過這件事\N{\rEN}No, but I've looked into this,
 Dialogue: 0,1:55:20.12,1:55:22.41,ZH,,0,0,0,,{\rZH}而且有非常、非常多例子\N{\rEN}and there are many, many examples
 Dialogue: 0,1:55:22.41,1:55:25.16,ZH,,0,0,0,,{\rZH}都是紀錄片的當事人有拿錢\N{\rEN}of documentary subjects getting paid.
-Dialogue: 0,1:55:25.79,1:55:26.91,ZH,,0,0,0,,{\rZH}梅根\N{\rEN}The Meghan Markle
-Dialogue: 0,1:55:26.92,1:55:28.12,ZH,,0,0,0,,{\rZH}和哈利的Netflix紀錄片\N{\rEN}and Prince Harry documentary on Netflix,
+Dialogue: 0,1:55:25.79,1:55:26.91,ZH,,0,0,0,,{\rZH}梅根和哈利王子\N{\rEN}The Meghan Markle
+Dialogue: 0,1:55:26.92,1:55:28.12,ZH,,0,0,0,,{\rZH}拍的那部Netflix紀錄片\N{\rEN}and Prince Harry documentary on Netflix,
 Dialogue: 0,1:55:28.13,1:55:29.50,ZH,,0,0,0,,{\rZH}我在哪裡讀到他們拿了\N{\rEN}I read somewhere that they got paid
 Dialogue: 0,1:55:29.50,1:55:30.71,ZH,,0,0,0,,{\rZH}1億美元拍那部片\N{\rEN}$100 million to make that.
 Dialogue: 0,1:55:30.96,1:55:33.05,ZH,,0,0,0,,{\rZH}那不是真正的紀錄片，比利\N{\rEN}That's not a real documentary, Billy.
@@ -2370,8 +2370,8 @@ Dialogue: 0,1:56:33.52,1:56:35.36,ZH,,0,0,0,,{\rZH}這些人是怎麼做生意�
 Dialogue: 0,1:56:35.36,1:56:36.65,ZH,,0,0,0,,{\rZH}還有她在感情裡\N{\rEN}and how she operates
 Dialogue: 0,1:56:36.65,1:56:39.24,ZH,,0,0,0,,{\rZH}是怎麼跟另一半互動的\N{\rEN}with her romantic partner in relationships.
 Dialogue: 0,1:56:39.45,1:56:40.41,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yup.
-Dialogue: 0,1:56:41.82,1:56:45.28,ZH,,0,0,0,,{\rZH}我原本以為，雖然莉茲不在場\N{\rEN}I'd assumed that even though, like, Liz wasn't in the room
-Dialogue: 0,1:56:45.29,1:56:47.16,ZH,,0,0,0,,{\rZH}在他開始提出要求的時候\N{\rEN}when he started making demands,
+Dialogue: 0,1:56:41.82,1:56:45.28,ZH,,0,0,0,,{\rZH}我原本以為，雖然他開始提要求時\N{\rEN}I'd assumed that even though, like, Liz wasn't in the room
+Dialogue: 0,1:56:45.29,1:56:47.16,ZH,,0,0,0,,{\rZH}莉茲並不在場\N{\rEN}when he started making demands,
 Dialogue: 0,1:56:47.16,1:56:48.37,ZH,,0,0,0,,{\rZH}他最後還是會，就是\N{\rEN}he would eventually, like,
 Dialogue: 0,1:56:48.37,1:56:50.12,ZH,,0,0,0,,{\rZH}當然會把他談的交易告訴她\N{\rEN}obviously tell her about the deal he made.
 Dialogue: 0,1:56:50.62,1:56:51.71,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yeah.
@@ -2416,7 +2416,7 @@ Dialogue: 0,1:58:29.60,1:58:31.10,ZH,,0,0,0,,{\rZH}我覺得我們需要談一�
 Dialogue: 0,1:58:31.10,1:58:34.48,ZH,,0,0,0,,{\rZH}我們參與這個計畫的條件\N{\rEN}about the terms of our involvement in this project.
 Dialogue: 0,1:58:34.81,1:58:36.69,ZH,,0,0,0,,{\rZH}而說到底\N{\rEN}And ultimately,
 Dialogue: 0,1:58:36.69,1:58:38.65,ZH,,0,0,0,,{\rZH}這一切都只是個幌子或計謀\N{\rEN}it was just all a ruse or a scheme
-Dialogue: 0,1:58:38.65,1:58:40.48,ZH,,0,0,0,,{\rZH}好讓她的手保持乾淨\N{\rEN}to keep her hands clean
+Dialogue: 0,1:58:38.65,1:58:40.48,ZH,,0,0,0,,{\rZH}好讓她自己不用弄髒手\N{\rEN}to keep her hands clean
 Dialogue: 0,1:58:40.48,1:58:44.20,ZH,,0,0,0,,{\rZH}髒事都由她的伴侶來做\N{\rEN}while her partner does the dirty work
 Dialogue: 0,1:58:45.41,1:58:47.74,ZH,,0,0,0,,{\rZH}而這讓我們看到她的行事手法\N{\rEN}and this is an insight into how she operates.
 Dialogue: 0,1:58:47.74,1:58:48.83,ZH,,0,0,0,,{\rZH}他媽的去搞錢！\N{\rEN}Get the fuckin' money!
@@ -2449,7 +2449,7 @@ Dialogue: 0,2:00:02.19,2:00:06.78,ZH,,0,0,0,,{\rZH}就算被她騙了，也不�
 Dialogue: 0,2:00:06.78,2:00:07.74,ZH,,0,0,0,,{\rZH}又一次\N{\rEN}Again.
 Dialogue: 0,2:00:08.03,2:00:09.70,ZH,,0,0,0,,{\rZH}如果她真的這麼厲害的話\N{\rEN}If she's that good.
 Dialogue: 0,2:00:12.33,2:00:13.83,ZH,,0,0,0,,{\rZH}我不想讓這種事發生\N{\rEN}I don't wanna let it happen.
-Dialogue: 0,2:00:15.33,2:00:16.83,ZH,,0,0,0,,{\rZH}這對我來說是很私人的\N{\rEN}That's just personal, for me.
+Dialogue: 0,2:00:15.33,2:00:16.83,ZH,,0,0,0,,{\rZH}這件事我自己很在意\N{\rEN}That's just personal, for me.
 Dialogue: 0,2:00:16.83,2:00:18.42,ZH,,0,0,0,,{\rZH}我懂，對\N{\rEN}I get it. Yeah.
 Dialogue: 0,2:00:19.12,2:00:21.88,ZH,,0,0,0,,{\rZH}他這樣做對她沒有任何好處\N{\rEN}She has nothing to gain from him behaving like this.
 Dialogue: 0,2:00:21.88,2:00:24.17,ZH,,0,0,0,,{\rZH}-太扯了 -錢，錢\N{\rEN}- It's crazy. - Money. Money.
@@ -2536,8 +2536,8 @@ Dialogue: 0,2:03:32.44,2:03:34.82,ZH,,0,0,0,,{\rZH}-嗨 -嗨\N{\rEN}- Hi. - Hi.
 Dialogue: 0,2:03:34.82,2:03:36.78,ZH,,0,0,0,,{\rZH}妳知道我會在這裡嗎？\N{\rEN}Did you know I was gonna be here?
 Dialogue: 0,2:03:38.03,2:03:41.91,ZH,,0,0,0,,{\rZH}-我、我…也許吧，我不知道 -好\N{\rEN}- I, I-- Maybe, I don't know. - Okay.
 Dialogue: 0,2:03:41.91,2:03:43.58,ZH,,0,0,0,,{\rZH}我沒想到會是現在\N{\rEN}I didn't think it was gonna be right now.
-Dialogue: 0,2:03:43.58,2:03:46.08,ZH,,0,0,0,,{\rZH}真的很抱歉，我不想毀了妳\N{\rEN}I'm so sorry. I don't wanna ruin your two minutes
-Dialogue: 0,2:03:46.08,2:03:47.50,ZH,,0,0,0,,{\rZH}跟妳美好家庭的這兩分鐘\N{\rEN}with your beautiful family.
+Dialogue: 0,2:03:43.58,2:03:46.08,ZH,,0,0,0,,{\rZH}真的很抱歉，我不想破壞妳\N{\rEN}I'm so sorry. I don't wanna ruin your two minutes
+Dialogue: 0,2:03:46.08,2:03:47.50,ZH,,0,0,0,,{\rZH}和家人這兩分鐘的美好時光\N{\rEN}with your beautiful family.
 Dialogue: 0,2:03:48.88,2:03:50.42,ZH,,0,0,0,,{\rZH}我們聊得很愉快，希望…\N{\rEN}We're having a good talk. Hopefully--
 Dialogue: 0,2:03:50.67,2:03:52.75,ZH,,0,0,0,,{\rZH}妳有一個美好的家庭\N{\rEN}You have a beautiful family.
 Dialogue: 0,2:03:53.46,2:03:56.01,ZH,,0,0,0,,{\rZH}對，天啊，我情緒都上來了\N{\rEN}Yeah. Oh my God, that makes me really emotional.
@@ -2548,7 +2548,7 @@ Dialogue: 0,2:04:04.56,2:04:05.81,ZH,,0,0,0,,{\rZH}我晚點再打給你好嗎�
 Dialogue: 0,2:04:06.18,2:04:07.43,ZH,,0,0,0,,{\rZH}好，妳可以晚點打給我\N{\rEN}Yeah. You can give me a call later.
 Dialogue: 0,2:04:07.44,2:04:08.98,ZH,,0,0,0,,{\rZH}她可以晚點打，我不想浪費時間\N{\rEN}She can. I don't wanna waste the time.
 Dialogue: 0,2:04:08.98,2:04:10.27,ZH,,0,0,0,,{\rZH}好，呃…\N{\rEN}Okay, uh...
-Dialogue: 0,2:04:10.27,2:04:12.48,ZH,,0,0,0,,{\rZH}說「掰掰媽咪！」掰掰媽咪！\N{\rEN}Say "bye Mommy!" Bye Mommy!
+Dialogue: 0,2:04:10.27,2:04:12.48,ZH,,0,0,0,,{\rZH}-說「掰掰媽咪！」 -掰掰媽咪！\N{\rEN}Say "bye Mommy!" Bye Mommy!
 Dialogue: 0,2:04:12.48,2:04:14.65,ZH,,0,0,0,,{\rZH}-威爾斯，大聲說掰掰！ -掰掰！\N{\rEN}- Wills, big bye! - Bye!
 Dialogue: 0,2:04:14.65,2:04:16.49,ZH,,0,0,0,,{\rZH}好，大家說晚安\N{\rEN}Okay. Say good night, everyone.
 Dialogue: 0,2:04:16.49,2:04:17.86,ZH,,0,0,0,,{\rZH}-好，威爾斯，來吧！ -晚安\N{\rEN}- Okay Wills, come on! - Good night.
@@ -2562,7 +2562,7 @@ Dialogue: 0,2:04:40.55,2:04:41.64,ZH,,0,0,0,,{\rZH}一股都沒有\N{\rEN}Nothin
 Dialogue: 0,2:04:41.89,2:04:43.43,ZH,,0,0,0,,{\rZH}零\N{\rEN}Zero.
 Dialogue: 0,2:04:43.81,2:04:45.72,ZH,,0,0,0,,{\rZH}她個人本來可以拿到\N{\rEN}She literally could've had
 Dialogue: 0,2:04:45.72,2:04:47.43,ZH,,0,0,0,,{\rZH}15億美元\N{\rEN}a billion and a half dollars, personally,
-Dialogue: 0,2:04:47.43,2:04:49.27,ZH,,0,0,0,,{\rZH}而且還是公司的大股東\N{\rEN}and still been a majority shareholder in the business.
+Dialogue: 0,2:04:47.43,2:04:49.27,ZH,,0,0,0,,{\rZH}而且還能持有公司過半的股份\N{\rEN}and still been a majority shareholder in the business.
 Dialogue: 0,2:04:49.27,2:04:50.60,ZH,,0,0,0,,{\rZH}你們現在怎麼賺錢？\N{\rEN}How are you guys making money now?
 Dialogue: 0,2:04:52.02,2:04:53.57,ZH,,0,0,0,,{\rZH}她一小時賺30美分\N{\rEN}She gets paid 30 cents an hour.
 Dialogue: 0,2:04:53.82,2:04:55.15,ZH,,0,0,0,,{\rZH}那你呢？\N{\rEN}But what about you?
@@ -2618,15 +2618,15 @@ Dialogue: 0,2:06:42.26,2:06:44.63,ZH,,0,0,0,,{\rZH}對，大概80%是她\N{\rEN}
 Dialogue: 0,2:06:44.88,2:06:46.55,ZH,,0,0,0,,{\rZH}她要怎麼發？\N{\rEN}How does she do it?
 Dialogue: 0,2:06:47.05,2:06:49.22,ZH,,0,0,0,,{\rZH}嗯，實際貼上網的人是我\N{\rEN}Well, I mean, I'm physically putting it on the internet,
 Dialogue: 0,2:06:49.22,2:06:50.89,ZH,,0,0,0,,{\rZH}但她會寄電子郵件給我說\N{\rEN}but she sends me an email saying,
-Dialogue: 0,2:06:51.60,2:06:53.93,ZH,,0,0,0,,{\rZH}這是這一段文字，然後我複製貼上\N{\rEN}here's this line of text, and I copy it and I paste it
+Dialogue: 0,2:06:51.60,2:06:53.93,ZH,,0,0,0,,{\rZH}「就這一句」，然後我就複製貼上\N{\rEN}here's this line of text, and I copy it and I paste it
 Dialogue: 0,2:06:53.94,2:06:56.48,ZH,,0,0,0,,{\rZH}貼上網，但內容是她寫的\N{\rEN}and I put it on the internet, but she writes it.
 Dialogue: 0,2:06:56.48,2:06:57.90,ZH,,0,0,0,,{\rZH}你有…你有跟她說你這樣做嗎？\N{\rEN}Did you-- Do you tell her that you're doing it?
 Dialogue: 0,2:06:58.61,2:06:59.61,ZH,,0,0,0,,{\rZH}有\N{\rEN}Yeah.
 Dialogue: 0,2:07:00.23,2:07:02.07,ZH,,0,0,0,,{\rZH}所以她知道她寄的任何東西\N{\rEN}So she knows that whatever she sends is,
 Dialogue: 0,2:07:02.07,2:07:03.40,ZH,,0,0,0,,{\rZH}就是，都可能被…\N{\rEN}like, fair game for the--
 Dialogue: 0,2:07:03.82,2:07:06.11,ZH,,0,0,0,,{\rZH}不，她就是信任我\N{\rEN}No, she just trusts me.
-Dialogue: 0,2:07:06.11,2:07:07.82,ZH,,0,0,0,,{\rZH}有些她沒有打算\N{\rEN}Some things that she doesn't frame
-Dialogue: 0,2:07:07.82,2:07:11.29,ZH,,0,0,0,,{\rZH}要放上網路的東西，我也放上去了\N{\rEN}as, like, for the internet, I put up-- put there.
+Dialogue: 0,2:07:06.11,2:07:07.82,ZH,,0,0,0,,{\rZH}有些內容她沒特別說\N{\rEN}Some things that she doesn't frame
+Dialogue: 0,2:07:07.82,2:07:11.29,ZH,,0,0,0,,{\rZH}是要發上網的，我也發…發了\N{\rEN}as, like, for the internet, I put up-- put there.
 Dialogue: 0,2:07:11.58,2:07:12.70,ZH,,0,0,0,,{\rZH}這是怎麼開始的？\N{\rEN}How did it begin?
 Dialogue: 0,2:07:12.70,2:07:14.66,ZH,,0,0,0,,{\rZH}是她說「我想開始發文」嗎？\N{\rEN}Like, was she like, I wanna start?
 Dialogue: 0,2:07:15.00,2:07:16.62,ZH,,0,0,0,,{\rZH}不是，是我叫她這樣做的\N{\rEN}No. I told her to.
@@ -2693,14 +2693,14 @@ Dialogue: 0,2:09:21.75,2:09:24.25,ZH,,0,0,0,,{\rZH}-每件事都沒意見\N-但�
 Dialogue: 0,2:09:24.25,2:09:25.75,ZH,,0,0,0,,{\rZH}亞曼達，恕我直言，妳的建議\N{\rEN}Amanda, with all due respect, your advice is
 Dialogue: 0,2:09:25.75,2:09:28.21,ZH,,0,0,0,,{\rZH}是我在這件事上最不會採納的\N{\rEN}one of the last ones I would take on the subject.
 Dialogue: 0,2:09:28.42,2:09:29.55,ZH,,0,0,0,,{\rZH}-你自己說過… -妳在社群上\N{\rEN}- You said yourself-- - Your experience
-Dialogue: 0,2:09:29.55,2:09:31.59,ZH,,0,0,0,,{\rZH}表現可不算成功\N{\rEN}with social media hasn't exactly been successful
-Dialogue: 0,2:09:31.59,2:09:32.93,ZH,,0,0,0,,{\rZH}在過去這六個月\N{\rEN}over the course of the last six months.
+Dialogue: 0,2:09:29.55,2:09:31.59,ZH,,0,0,0,,{\rZH}過去這半年的表現\N{\rEN}with social media hasn't exactly been successful
+Dialogue: 0,2:09:31.59,2:09:32.93,ZH,,0,0,0,,{\rZH}可不算成功\N{\rEN}over the course of the last six months.
 Dialogue: 0,2:09:32.93,2:09:34.39,ZH,,0,0,0,,{\rZH}其實非常成功\N{\rEN}It's been very successful, actually.
 Dialogue: 0,2:09:34.39,2:09:36.68,ZH,,0,0,0,,{\rZH}成功得罪了全國一半的人\N{\rEN}At distancing 50% of the country.
 Dialogue: 0,2:09:36.93,2:09:37.81,ZH,,0,0,0,,{\rZH}等等，因為什麼？\N{\rEN}Wait. For what?
 Dialogue: 0,2:09:38.06,2:09:39.93,ZH,,0,0,0,,{\rZH}對，亞曼達在社群媒體上被罵翻了\N{\rEN}Yeah, Amanda was getting dragged on social media
-Dialogue: 0,2:09:39.93,2:09:40.93,ZH,,0,0,0,,{\rZH}因為她講了很爛的話\N{\rEN}because she said something shitty
-Dialogue: 0,2:09:40.94,2:09:42.39,ZH,,0,0,0,,{\rZH}關於查理柯克的\N{\rEN}about Charlie Kirk.
+Dialogue: 0,2:09:39.93,2:09:40.93,ZH,,0,0,0,,{\rZH}因為她把查理柯克\N{\rEN}because she said something shitty
+Dialogue: 0,2:09:40.94,2:09:42.39,ZH,,0,0,0,,{\rZH}說得很難聽\N{\rEN}about Charlie Kirk.
 Dialogue: 0,2:09:42.40,2:09:43.81,ZH,,0,0,0,,{\rZH}我只是說他充滿仇恨\N{\rEN}I just said he was hateful.
 Dialogue: 0,2:09:44.23,2:09:45.32,ZH,,0,0,0,,{\rZH}嗯…\N{\rEN}Um...
 Dialogue: 0,2:09:45.65,2:09:46.65,ZH,,0,0,0,,{\rZH}有兩天我就…\N{\rEN}For two days I was, like--
@@ -2710,7 +2710,7 @@ Dialogue: 0,2:09:50.45,2:09:51.40,ZH,,0,0,0,,{\rZH}我是\N{\rEN}I am.
 Dialogue: 0,2:09:51.40,2:09:52.57,ZH,,0,0,0,,{\rZH}-你是？ -對\N{\rEN}- You are? - Yeah.
 Dialogue: 0,2:09:52.57,2:09:53.95,ZH,,0,0,0,,{\rZH}我覺得他他媽的是個孬種\N{\rEN}I think he's a fuckin' pussy.
 Dialogue: 0,2:09:54.87,2:09:57.03,ZH,,0,0,0,,{\rZH}-而且…\N-我希望他的聲音能傳得很遠\N{\rEN}- And-- - I hope his voice carries far.
-Dialogue: 0,2:09:57.04,2:09:58.29,ZH,,0,0,0,,{\rZH}我可以很快講他一下嗎？\N{\rEN}Can I say something about him, real quick?
+Dialogue: 0,2:09:57.04,2:09:58.29,ZH,,0,0,0,,{\rZH}我能簡短談談他嗎？\N{\rEN}Can I say something about him, real quick?
 Dialogue: 0,2:09:58.29,2:09:59.45,ZH,,0,0,0,,{\rZH}妳不會喜歡我的政治觀\N{\rEN}You're not gonna like my political beliefs,
 Dialogue: 0,2:09:59.45,2:10:01.04,ZH,,0,0,0,,{\rZH}所以我們大概不該深入討論\N{\rEN}so we probably shouldn't dive into it.
 Dialogue: 0,2:10:01.04,2:10:02.58,ZH,,0,0,0,,{\rZH}因為我讀的書比妳多\N{\rEN}'Cause I'm better read than you.
@@ -2727,7 +2727,7 @@ Dialogue: 0,2:10:20.23,2:10:22.14,ZH,,0,0,0,,{\rZH}都是很卑劣的人\N{\rEN}
 Dialogue: 0,2:10:22.14,2:10:24.14,ZH,,0,0,0,,{\rZH}嗯，聽著，我們就來談談那些片廠…\N{\rEN}Well, listen. Let's just talk about the studios--
 Dialogue: 0,2:10:24.15,2:10:25.27,ZH,,0,0,0,,{\rZH}對，他們亂編一堆屁話\N{\rEN}Yeah, they just made a bunch of shit up.
 Dialogue: 0,2:10:25.27,2:10:26.40,ZH,,0,0,0,,{\rZH}我懂你的意思\N{\rEN}I hear what you're saying.
-Dialogue: 0,2:10:26.40,2:10:28.36,ZH,,0,0,0,,{\rZH}我只是在給你多一點背景…\N{\rEN}I'm just giving you a little bit more context--
+Dialogue: 0,2:10:26.40,2:10:28.36,ZH,,0,0,0,,{\rZH}我只是想讓你多了解一點內情…\N{\rEN}I'm just giving you a little bit more context--
 Dialogue: 0,2:10:28.36,2:10:30.23,ZH,,0,0,0,,{\rZH}對，我要毀了他們的人生\N{\rEN}Yeah, I'm going to ruin their lives.
 Dialogue: 0,2:10:30.24,2:10:31.53,ZH,,0,0,0,,{\rZH}-我懂，我懂 -誰的人生？\N{\rEN}- I hear you. I hear you. - Whose lives?
 Dialogue: 0,2:10:31.82,2:10:33.03,ZH,,0,0,0,,{\rZH}他媽的每個人\N{\rEN}Fuckin' everyone.
@@ -2784,7 +2784,7 @@ Dialogue: 0,2:13:13.77,2:13:15.15,ZH,,0,0,0,,{\rZH}-艾薇不… -喔，好，�
 Dialogue: 0,2:13:15.15,2:13:16.44,ZH,,0,0,0,,{\rZH}對，我會建議這樣\N{\rEN}Yeah. That's what I'd recommend.
 Dialogue: 0,2:13:16.44,2:13:17.78,ZH,,0,0,0,,{\rZH}-好 -太謝謝妳了\N{\rEN}- Okay. - Thank you so much.
 Dialogue: 0,2:13:18.03,2:13:19.57,ZH,,0,0,0,,{\rZH}前幾天我離開監獄的時候\N{\rEN}When I left the prison the other day
-Dialogue: 0,2:13:19.82,2:13:21.91,ZH,,0,0,0,,{\rZH}兩個孩子都在車上，就只有我\N{\rEN}with both of the kids in the car and just me,
+Dialogue: 0,2:13:19.82,2:13:21.91,ZH,,0,0,0,,{\rZH}車上就我跟兩個孩子\N{\rEN}with both of the kids in the car and just me,
 Dialogue: 0,2:13:21.91,2:13:23.91,ZH,,0,0,0,,{\rZH}有三台車在跟蹤我的車\N{\rEN}there's three cars tailing my car.
 Dialogue: 0,2:13:24.28,2:13:27.20,ZH,,0,0,0,,{\rZH}所以，我錄了一段訪問\N{\rEN}So, I recorded an interview
 Dialogue: 0,2:13:27.20,2:13:29.20,ZH,,0,0,0,,{\rZH}目的是，就是\N{\rEN}for the purpose of, like,
@@ -2817,8 +2817,8 @@ Dialogue: 0,2:14:31.93,2:14:33.69,ZH,,0,0,0,,{\rZH}那是擋不住的\N{\rEN}Lik
 Dialogue: 0,2:14:38.52,2:14:39.36,ZH,,0,0,0,,{\rZH}好\N{\rEN}Okay.
 Dialogue: 0,2:14:40.53,2:14:41.69,ZH,,0,0,0,,{\rZH}我問你一件事\N{\rEN}Let me ask you this.
 Dialogue: 0,2:14:43.57,2:14:48.33,ZH,,0,0,0,,{\rZH}莉茲知道\N{\rEN}Is Liz aware of the details
-Dialogue: 0,2:14:48.33,2:14:50.12,ZH,,0,0,0,,{\rZH}你替她談成的那筆交易的細節嗎\N{\rEN}of the deal you made for her
-Dialogue: 0,2:14:50.12,2:14:52.58,ZH,,0,0,0,,{\rZH}關於她參與這部紀錄片的？\N{\rEN}to appear in this documentary?
+Dialogue: 0,2:14:48.33,2:14:50.12,ZH,,0,0,0,,{\rZH}你為了讓她參與這部紀錄片\N{\rEN}of the deal you made for her
+Dialogue: 0,2:14:50.12,2:14:52.58,ZH,,0,0,0,,{\rZH}談妥的交易細節嗎？\N{\rEN}to appear in this documentary?
 Dialogue: 0,2:14:53.29,2:14:55.12,ZH,,0,0,0,,{\rZH}哪些…哪些細節？\N{\rEN}Which-- Which details?
 Dialogue: 0,2:14:55.79,2:14:59.13,ZH,,0,0,0,,{\rZH}所以，莉茲在她進去之前跟我說…\N{\rEN}So, Liz told me before she went in--
 Dialogue: 0,2:14:59.13,2:15:01.17,ZH,,0,0,0,,{\rZH}嗯，她知道一部分的細節\N{\rEN}Well, she's aware of some of the details.
@@ -2833,8 +2833,8 @@ Dialogue: 0,2:15:26.11,2:15:29.16,ZH,,0,0,0,,{\rZH}我很樂意回答任何非�
 Dialogue: 0,2:15:30.08,2:15:31.37,ZH,,0,0,0,,{\rZH}好\N{\rEN}Okay.
 Dialogue: 0,2:15:32.91,2:15:36.50,ZH,,0,0,0,,{\rZH}她有興趣從這件事賺錢嗎？\N{\rEN}Is she interested in making money from this?
 Dialogue: 0,2:15:36.50,2:15:37.46,ZH,,0,0,0,,{\rZH}沒有\N{\rEN}No.
-Dialogue: 0,2:15:50.56,2:15:52.85,ZH,,0,0,0,,{\rZH}最核心的一點\N{\rEN}The central thing
-Dialogue: 0,2:15:52.85,2:15:55.98,ZH,,0,0,0,,{\rZH}你們從一開始就一直在主張的是\N{\rEN}that you guys have been trying\Nto argue from the beginning is
+Dialogue: 0,2:15:50.56,2:15:52.85,ZH,,0,0,0,,{\rZH}你們從一開始\N{\rEN}The central thing
+Dialogue: 0,2:15:52.85,2:15:55.98,ZH,,0,0,0,,{\rZH}最想強調的一點就是\N{\rEN}that you guys have been trying\Nto argue from the beginning is
 Dialogue: 0,2:15:55.98,2:15:58.52,ZH,,0,0,0,,{\rZH}莉茲是一個不在乎錢的人\N{\rEN}Liz is someone who doesn't care about money.
 Dialogue: 0,2:15:58.86,2:15:59.86,ZH,,0,0,0,,{\rZH}-她不在乎 -那不是\N{\rEN}- She doesn't. - That's not
 Dialogue: 0,2:15:59.86,2:16:01.40,ZH,,0,0,0,,{\rZH}-她的動力 -對\N{\rEN}- what motivates her. - Yeah.
@@ -2845,14 +2845,14 @@ Dialogue: 0,2:16:09.95,2:16:12.16,ZH,,0,0,0,,{\rZH}嗯，我之所以提這件�
 Dialogue: 0,2:16:12.83,2:16:14.70,ZH,,0,0,0,,{\rZH}還是有，就是\N{\rEN}there's still, like,
 Dialogue: 0,2:16:15.00,2:16:17.25,ZH,,0,0,0,,{\rZH}機會可以改變這件事\N{\rEN}opportunity to change this.
 Dialogue: 0,2:16:17.25,2:16:19.33,ZH,,0,0,0,,{\rZH}我是說，如果你拿的是，就是\N{\rEN}I mean, when you profit off, like,
-Dialogue: 0,2:16:19.33,2:16:21.09,ZH,,0,0,0,,{\rZH}電影的票房分紅\N{\rEN}the back end of a movie,
+Dialogue: 0,2:16:19.33,2:16:21.09,ZH,,0,0,0,,{\rZH}電影的收益分紅\N{\rEN}the back end of a movie,
 Dialogue: 0,2:16:21.46,2:16:24.30,ZH,,0,0,0,,{\rZH}那要等電影上映才會給錢\N{\rEN}like, that doesn't pay out until the movie comes out.
 Dialogue: 0,2:16:24.51,2:16:26.97,ZH,,0,0,0,,{\rZH}所以，你懂嗎？\N{\rEN}So like, you know?
 Dialogue: 0,2:16:31.68,2:16:35.18,ZH,,0,0,0,,{\rZH}我明白，我會…我會考慮一下\N{\rEN}I hear you. And I will, I'll think about it.
 Dialogue: 0,2:16:37.69,2:16:38.64,ZH,,0,0,0,,{\rZH}嗯\N{\rEN}Mm.
 Dialogue: 0,2:16:40.65,2:16:42.48,ZH,,0,0,0,,{\rZH}你剛剛說…\N{\rEN}When you said-
-Dialogue: 0,2:16:42.48,2:16:45.15,ZH,,0,0,0,,{\rZH}你說莉茲知道一部分\N{\rEN}you said that Liz knew some of the details
-Dialogue: 0,2:16:45.15,2:16:47.36,ZH,,0,0,0,,{\rZH}你談成的那筆交易的細節\N{\rEN}of the deal that you made.
+Dialogue: 0,2:16:42.48,2:16:45.15,ZH,,0,0,0,,{\rZH}你說你談成的那筆交易\N{\rEN}you said that Liz knew some of the details
+Dialogue: 0,2:16:45.15,2:16:47.36,ZH,,0,0,0,,{\rZH}莉茲知道其中一些細節\N{\rEN}of the deal that you made.
 Dialogue: 0,2:16:47.36,2:16:49.65,ZH,,0,0,0,,{\rZH}-對 -那些細節是什麼？\N{\rEN}- Yeah. - What were those details?
 Dialogue: 0,2:16:49.66,2:16:51.28,ZH,,0,0,0,,{\rZH}喔，天啊，我不記得了\N{\rEN}Oh, gosh. I don't remember.
 Dialogue: 0,2:16:51.28,2:16:53.78,ZH,,0,0,0,,{\rZH}我只記得…\N{\rEN}All I do remember is that...
@@ -2922,7 +2922,7 @@ Dialogue: 0,2:21:49.29,2:21:52.50,ZH,,0,0,0,,{\rZH}喔，但我有傳…有傳�
 Dialogue: 0,2:21:54.29,2:21:57.84,ZH,,0,0,0,,{\rZH}對，但我想先了解來龍去脈，而你…\N{\rEN}Yeah, but I wanted to get context. And you--
 Dialogue: 0,2:21:58.92,2:22:01.38,ZH,,0,0,0,,{\rZH}抱歉，我以為已經確認好了\N{\rEN}Sorry, I thought it was already confirmed.
 Dialogue: 0,2:22:01.68,2:22:04.14,ZH,,0,0,0,,{\rZH}她會有空講電話嗎？\N{\rEN}Is she gonna be around to talk?
-Dialogue: 0,2:22:05.05,2:22:08.64,ZH,,0,0,0,,{\rZH}她很珍惜她的通話分鐘數\N{\rEN}She's very guarded with her minutes, on the phone.
+Dialogue: 0,2:22:05.05,2:22:08.64,ZH,,0,0,0,,{\rZH}她打電話很省，每分鐘都算得很仔細\N{\rEN}She's very guarded with her minutes, on the phone.
 Dialogue: 0,2:22:08.93,2:22:10.39,ZH,,0,0,0,,{\rZH}所以我覺得…\N{\rEN}So I think--
 Dialogue: 0,2:22:15.61,2:22:17.40,ZH,,0,0,0,,{\rZH}對，嗯…\N{\rEN}Yeah. Um...
 Dialogue: 0,2:22:19.74,2:22:21.78,ZH,,0,0,0,,{\rZH}你知道，我對辦公室那次的\N{\rEN}You know, I wasn't super happy about
@@ -2954,7 +2954,7 @@ Dialogue: 0,2:23:19.80,2:23:22.55,ZH,,0,0,0,,{\rZH}她就會被送到別的監�
 Dialogue: 0,2:23:23.30,2:23:26.05,ZH,,0,0,0,,{\rZH}如果有任何人在她坐牢的時候錄她？\N{\rEN}If anyone records her while she's in prison?
 Dialogue: 0,2:23:28.26,2:23:29.85,ZH,,0,0,0,,{\rZH}-她會被… -如果你們…\N{\rEN}- She will be-- - If you guys are--
 Dialogue: 0,2:23:29.85,2:23:32.27,ZH,,0,0,0,,{\rZH}如果他們認為她\N{\rEN}If they think that she is
-Dialogue: 0,2:23:32.27,2:23:34.77,ZH,,0,0,0,,{\rZH}是知情還配合錄音\N{\rEN}knowingly facilitating recording,
+Dialogue: 0,2:23:32.27,2:23:34.77,ZH,,0,0,0,,{\rZH}明知對方在錄音還配合\N{\rEN}knowingly facilitating recording,
 Dialogue: 0,2:23:34.77,2:23:38.27,ZH,,0,0,0,,{\rZH}她可能會被送到戒護等級更高的監獄\N{\rEN}she could get sent to a higher security facility,
 Dialogue: 0,2:23:38.27,2:23:39.94,ZH,,0,0,0,,{\rZH}那代表我跟孩子們\N{\rEN}which means that the kids and I wouldn't be able
 Dialogue: 0,2:23:39.94,2:23:41.53,ZH,,0,0,0,,{\rZH}週末就沒辦法去看她了\N{\rEN}to see her on the weekends.
@@ -2983,7 +2983,7 @@ Dialogue: 0,2:25:14.41,2:25:16.08,ZH,,0,0,0,,{\rZH}…來自聯邦監獄\N{\rEN}
 Dialogue: 0,2:25:16.08,2:25:18.33,ZH,,0,0,0,,{\rZH}這通電話不會向您收費\N{\rEN}You will not be charged for this call.
 Dialogue: 0,2:25:18.33,2:25:21.67,ZH,,0,0,0,,{\rZH}-這通電話來自… -伊莉莎白霍姆斯\N{\rEN}- This call is from... - Elizabeth Holmes.
 Dialogue: 0,2:25:22.29,2:25:23.92,ZH,,0,0,0,,{\rZH}這通電話將會錄音，並可能\N{\rEN}This call will be recorded and subject to
-Dialogue: 0,2:25:23.92,2:25:25.25,ZH,,0,0,0,,{\rZH}-隨時監聽 -瑞奇，把麥克風關掉\N{\rEN}- monitoring at any time. - Let's just cut the mic, Rich.
+Dialogue: 0,2:25:23.92,2:25:25.25,ZH,,0,0,0,,{\rZH}-隨時被監聽 -瑞奇，關掉麥克風\N{\rEN}- monitoring at any time. - Let's just cut the mic, Rich.
 Dialogue: 0,2:25:25.25,2:25:26.34,ZH,,0,0,0,,{\rZH}把我的收音關掉\N{\rEN}Cut my audio.
 Dialogue: 0,2:25:27.09,2:25:29.38,ZH,,0,0,0,,{\rZH}接聽這通電話，請按5\N{\rEN}To accept this call, press five.
 Dialogue: 0,2:25:29.59,2:25:32.05,ZH,,0,0,0,,{\rZH}封鎖這通電話及所有未來的來電\N{\rEN}To block this call and all future calls,
@@ -3031,11 +3031,11 @@ Dialogue: 0,2:27:55.20,2:27:58.70,ZH,,0,0,0,,{\rZH}喔，就只是，呃，開�
 Dialogue: 0,2:27:58.70,2:28:00.70,ZH,,0,0,0,,{\rZH}我不知道妳最近怎麼樣\N{\rEN}I don't know what's been going on.
 Dialogue: 0,2:28:00.70,2:28:02.70,ZH,,0,0,0,,{\rZH}我只是好奇，就是，閒聊\N{\rEN}I was just curious, just like, small talk.
 Dialogue: 0,2:28:02.70,2:28:04.83,ZH,,0,0,0,,{\rZH}「妳今天過得怎麼樣？」\N{\rEN}"How was your day?"
-Dialogue: 0,2:28:04.83,2:28:08.38,ZH,,0,0,0,,{\rZH}就是，我在牢房，還常常全區封鎖\N{\rEN}It's like, well, I'm in a cell and locked down a lot.
+Dialogue: 0,2:28:04.83,2:28:08.38,ZH,,0,0,0,,{\rZH}就是，我在牢房裡，常常不能出去\N{\rEN}It's like, well, I'm in a cell and locked down a lot.
 Dialogue: 0,2:28:08.58,2:28:09.59,ZH,,0,0,0,,{\rZH}嗯哼\N{\rEN}Mm-hm.
 Dialogue: 0,2:28:11.75,2:28:13.88,ZH,,0,0,0,,{\rZH}我想問妳一件事\N{\rEN}I wanted to ask you something.
 Dialogue: 0,2:28:14.13,2:28:15.72,ZH,,0,0,0,,{\rZH}喔，天啊，這個人要掛電話了\N{\rEN}Oh, gosh. This guy's gonna hang up.
-Dialogue: 0,2:28:15.72,2:28:17.93,ZH,,0,0,0,,{\rZH}我的通話分鐘數早就超過了，但我…\N{\rEN}I went way past my minutes, but I just--
+Dialogue: 0,2:28:15.72,2:28:17.93,ZH,,0,0,0,,{\rZH}我已經超時很久了，但我只是…\N{\rEN}I went way past my minutes, but I just--
 Dialogue: 0,2:28:18.43,2:28:19.89,ZH,,0,0,0,,{\rZH}你一定要來看我\N{\rEN}You need to come visit.
 Dialogue: 0,2:28:19.89,2:28:22.10,ZH,,0,0,0,,{\rZH}喔，好，我想見妳\N{\rEN}Oh, yeah. I wanna see you.
 Dialogue: 0,2:28:22.10,2:28:23.18,ZH,,0,0,0,,{\rZH}我們會想辦法的\N{\rEN}We'll make it happen.
@@ -3053,7 +3053,7 @@ Dialogue: 0,2:28:42.62,2:28:45.25,ZH,,0,0,0,,{\rZH}私下相處的機會\N{\rEN}
 Dialogue: 0,2:28:45.70,2:28:46.79,ZH,,0,0,0,,{\rZH}而且我覺得她在掩飾\N{\rEN}And I also think she's covering
 Dialogue: 0,2:28:46.79,2:28:49.08,ZH,,0,0,0,,{\rZH}因為監獄會錄音\N{\rEN}because she's being recorded by the prison.
 Dialogue: 0,2:28:49.33,2:28:50.75,ZH,,0,0,0,,{\rZH}所以她才要你去\N{\rEN}That's why she wants you to come.
-Dialogue: 0,2:28:50.96,2:28:52.79,ZH,,0,0,0,,{\rZH}但問題是，有點像是\N{\rEN}But then the issue is, sort of like,
+Dialogue: 0,2:28:50.96,2:28:52.79,ZH,,0,0,0,,{\rZH}但問題是，就是…\N{\rEN}But then the issue is, sort of like,
 Dialogue: 0,2:28:53.30,2:28:54.63,ZH,,0,0,0,,{\rZH}我們沒辦法\N{\rEN}we don't have the ability
 Dialogue: 0,2:28:54.63,2:28:56.51,ZH,,0,0,0,,{\rZH}把攝影機帶進去，即使我們…\N{\rEN}to bring cameras in there, even though we--
 Dialogue: 0,2:28:56.51,2:28:58.38,ZH,,0,0,0,,{\rZH}但你就只能相信你自己\N{\rEN}But you're gonna have to just trust yourself
@@ -3064,7 +3064,7 @@ Dialogue: 0,2:29:06.10,2:29:10.23,ZH,,0,0,0,,{\rZH}你要我重演什麼我都�
 Dialogue: 0,2:29:10.44,2:29:11.98,ZH,,0,0,0,,{\rZH}我這樣說沒有要冒犯妳\N{\rEN}I mean this is no offense to you,
 Dialogue: 0,2:29:11.98,2:29:14.19,ZH,,0,0,0,,{\rZH}妳是個非常有才華的演員\N{\rEN}you're a very talented actress,
 Dialogue: 0,2:29:14.44,2:29:15.78,ZH,,0,0,0,,{\rZH}非常好的表演者\N{\rEN}very good performer,
-Dialogue: 0,2:29:15.78,2:29:18.78,ZH,,0,0,0,,{\rZH}但是，妳知道，妳不是她\N{\rEN}but, you know, you're not her.
+Dialogue: 0,2:29:15.78,2:29:18.78,ZH,,0,0,0,,{\rZH}但是，你知道，妳不是她\N{\rEN}but, you know, you're not her.
 Dialogue: 0,2:29:18.78,2:29:19.82,ZH,,0,0,0,,{\rZH}不，我知道\N{\rEN}No, I know.
 Dialogue: 0,2:29:19.82,2:29:21.49,ZH,,0,0,0,,{\rZH}所以…\N{\rEN}And so--
 Dialogue: 0,2:29:22.12,2:29:24.66,ZH,,0,0,0,,{\rZH}但你猜我演她的時候，有多少人\N{\rEN}But guess how many people believed that
@@ -3090,8 +3090,8 @@ Dialogue: 0,2:31:38.75,2:31:41.25,ZH,,0,0,0,,{\rZH}我跟比利聊過，所以�
 Dialogue: 0,2:31:41.25,2:31:43.59,ZH,,0,0,0,,{\rZH}在會客時間一開始\N{\rEN}right at the start of the visitor time,
 Dialogue: 0,2:31:43.59,2:31:44.80,ZH,,0,0,0,,{\rZH}就到，也就是早上8點\N{\rEN}which is 8:00 a.m.
 Dialogue: 0,2:31:45.13,2:31:48.93,ZH,,0,0,0,,{\rZH}所以我想，如果我8點準時到\N{\rEN}So, my thinking is, if I get there right at 8:00,
-Dialogue: 0,2:31:48.93,2:31:50.76,ZH,,0,0,0,,{\rZH}我就會有，就是，整整一個小時\N{\rEN}that I'll have, like, a full hour
-Dialogue: 0,2:31:50.76,2:31:53.02,ZH,,0,0,0,,{\rZH}至少在他出現前，可以跟她相處\N{\rEN}with her, at least, before he shows up.
+Dialogue: 0,2:31:48.93,2:31:50.76,ZH,,0,0,0,,{\rZH}我就能，就是，趁他還沒來\N{\rEN}that I'll have, like, a full hour
+Dialogue: 0,2:31:50.76,2:31:53.02,ZH,,0,0,0,,{\rZH}跟她相處至少一整個小時\N{\rEN}with her, at least, before he shows up.
 Dialogue: 0,2:31:55.60,2:31:57.02,ZH,,0,0,0,,{\rZH}然後門打開了\N{\rEN}Then the door opens
 Dialogue: 0,2:31:57.48,2:31:59.73,ZH,,0,0,0,,{\rZH}從監獄內部通往會客室的門\N{\rEN}from the inside of the prison to the visitor room,
 Dialogue: 0,2:31:59.73,2:32:02.23,ZH,,0,0,0,,{\rZH}另外兩個受刑人走出來\N{\rEN}and two other inmates come out,
@@ -3103,7 +3103,7 @@ Dialogue: 0,2:32:10.49,2:32:11.70,ZH,,0,0,0,,{\rZH}而他們應該要叫她\N{\r
 Dialogue: 0,2:32:11.70,2:32:13.58,ZH,,0,0,0,,{\rZH}她應該要在五分鐘內出來\N{\rEN}and she's supposed to be there within five minutes.
 Dialogue: 0,2:32:14.25,2:32:18.33,ZH,,0,0,0,,{\rZH}所以我開始找時鐘，但我找不到\N{\rEN}So I start looking for a clock and I can't find one.
 Dialogue: 0,2:32:19.54,2:32:20.59,ZH,,0,0,0,,{\rZH}對\N{\rEN}Yeah.
-Dialogue: 0,2:32:20.84,2:32:23.88,ZH,,0,0,0,,{\rZH}然後我就有點晃到販賣機那邊\N{\rEN}And then I sort of wander over to the vending machines,
+Dialogue: 0,2:32:20.84,2:32:23.88,ZH,,0,0,0,,{\rZH}然後我就晃到販賣機那邊\N{\rEN}And then I sort of wander over to the vending machines,
 Dialogue: 0,2:32:23.88,2:32:25.42,ZH,,0,0,0,,{\rZH}我在看那些販賣機\N{\rEN}and I'm looking at those,
 Dialogue: 0,2:32:25.92,2:32:28.05,ZH,,0,0,0,,{\rZH}然後我看到有一個時鐘\N{\rEN}and I see there is a clock
 Dialogue: 0,2:32:28.34,2:32:31.51,ZH,,0,0,0,,{\rZH}在販賣機的刷卡機上\N{\rEN}on the credit card reader on the vending machine.
@@ -3114,7 +3114,7 @@ Dialogue: 0,2:32:40.44,2:32:43.48,ZH,,0,0,0,,{\rZH}我回到我的座位，繼�
 Dialogue: 0,2:32:44.73,2:32:47.99,ZH,,0,0,0,,{\rZH}然後我開始懷疑她到底會不會出現\N{\rEN}And I start to wonder if she's gonna show up at all.
 Dialogue: 0,2:33:00.08,2:33:01.84,ZH,,0,0,0,,{\rZH}然後門又打開了\N{\rEN}So the door opens again,
 Dialogue: 0,2:33:02.13,2:33:03.59,ZH,,0,0,0,,{\rZH}是她\N{\rEN}and it's her.
-Dialogue: 0,2:33:03.59,2:33:07.63,ZH,,0,0,0,,{\rZH}她直直看著我走過來，我站起來\N{\rEN}She looked right at me, came towards me, I stood up,
+Dialogue: 0,2:33:03.59,2:33:07.63,ZH,,0,0,0,,{\rZH}她直視著我，朝我走來，我站起來\N{\rEN}She looked right at me, came towards me, I stood up,
 Dialogue: 0,2:33:07.88,2:33:09.38,ZH,,0,0,0,,{\rZH}然後她抱了我\N{\rEN}and she hugged me.
 Dialogue: 0,2:33:10.22,2:33:14.10,ZH,,0,0,0,,{\rZH}她抱得非常用力\N{\rEN}And it was a very strong hug.
 Dialogue: 0,2:33:15.56,2:33:18.48,ZH,,0,0,0,,{\rZH}我感覺到她的身體，就是，在顫抖\N{\rEN}And I felt her body, like, vibrating,
@@ -3214,8 +3214,8 @@ Dialogue: 0,2:37:17.67,2:37:18.84,ZH,,0,0,0,,{\rZH}好，所以，嗯\N{\rEN}Oka
 Dialogue: 0,2:37:19.97,2:37:22.47,ZH,,0,0,0,,{\rZH}幾年前我們跟妳在一起的時候\N{\rEN}when we were with you a few years ago,
 Dialogue: 0,2:37:22.47,2:37:25.56,ZH,,0,0,0,,{\rZH}在聖地牙哥，德爾馬那時候\N{\rEN}back in San Diego, Del Mar,
 Dialogue: 0,2:37:25.97,2:37:27.98,ZH,,0,0,0,,{\rZH}比利有沒有告訴過妳\N{\rEN}did Billy ever tell you the details
-Dialogue: 0,2:37:27.98,2:37:29.31,ZH,,0,0,0,,{\rZH}他談成的那筆交易的細節\N{\rEN}of the deal he made
-Dialogue: 0,2:37:29.31,2:37:31.77,ZH,,0,0,0,,{\rZH}關於妳參與這個計畫的？\N{\rEN}for your involvement in this project?
+Dialogue: 0,2:37:27.98,2:37:29.31,ZH,,0,0,0,,{\rZH}他為了讓妳參與這部片\N{\rEN}of the deal he made
+Dialogue: 0,2:37:29.31,2:37:31.77,ZH,,0,0,0,,{\rZH}談成的交易細節？\N{\rEN}for your involvement in this project?
 Dialogue: 0,2:37:33.23,2:37:34.23,ZH,,0,0,0,,{\rZH}我…\N{\rEN}I...
 Dialogue: 0,2:37:36.44,2:37:38.95,ZH,,0,0,0,,{\rZH}我不太確定你的意思\N{\rEN}I'm not really sure what you mean by that.
 Dialogue: 0,2:37:40.91,2:37:43.78,ZH,,0,0,0,,{\rZH}嗯，他談了一份合約\N{\rEN}Well he negotiated a contract
@@ -3238,7 +3238,7 @@ Dialogue: 0,2:38:44.01,2:38:47.72,ZH,,0,0,0,,{\rZH}而這就證實了\N{\rEN}And
 Dialogue: 0,2:38:47.72,2:38:51.02,ZH,,0,0,0,,{\rZH}她知道那筆交易，這非常奇怪\N{\rEN}she had knowledge of the deal, which is very strange.
 Dialogue: 0,2:38:51.31,2:38:52.77,ZH,,0,0,0,,{\rZH}嗯，而且這確實開始…\N{\rEN}Um, and it does start--
 Dialogue: 0,2:38:52.77,2:38:54.98,ZH,,0,0,0,,{\rZH}開始讓人覺得她…\N{\rEN}It's starting to feel like she...
-Dialogue: 0,2:38:56.15,2:38:58.82,ZH,,0,0,0,,{\rZH}就是想要讓自己的雙手保持乾淨\N{\rEN}is just trying to keep her hands clean.
+Dialogue: 0,2:38:56.15,2:38:58.82,ZH,,0,0,0,,{\rZH}就是不想弄髒自己的手\N{\rEN}is just trying to keep her hands clean.
 Dialogue: 0,2:39:00.49,2:39:01.65,ZH,,0,0,0,,{\rZH}因為這很有意思\N{\rEN}'Cause it's interesting,
 Dialogue: 0,2:39:01.65,2:39:03.40,ZH,,0,0,0,,{\rZH}因為當她跟我說那句話的時候…\N{\rEN}'cause when she said that to me--
 Dialogue: 0,2:39:03.74,2:39:05.28,ZH,,0,0,0,,{\rZH}你有什麼感覺？\N{\rEN}How'd you feel?
@@ -3268,7 +3268,7 @@ Dialogue: 0,2:40:22.78,2:40:25.11,ZH,,0,0,0,,{\rZH}而且那跟我沒什麼關�
 Dialogue: 0,2:40:25.11,2:40:26.82,ZH,,0,0,0,,{\rZH}那時候那不是我關注的重點\N{\rEN}It was not my focus at the time.
 Dialogue: 0,2:40:27.41,2:40:29.49,ZH,,0,0,0,,{\rZH}怎麼會跟妳沒關係？\N{\rEN}How does it not pertain to you?
 Dialogue: 0,2:40:29.74,2:40:30.99,ZH,,0,0,0,,{\rZH}他談了一筆交易\N{\rEN}He negotiated a deal
-Dialogue: 0,2:40:30.99,2:40:32.74,ZH,,0,0,0,,{\rZH}要從妳參與這部電影\N{\rEN}to profit off your participation
+Dialogue: 0,2:40:30.99,2:40:32.74,ZH,,0,0,0,,{\rZH}要藉著妳參與這部電影\N{\rEN}to profit off your participation
 Dialogue: 0,2:40:32.74,2:40:34.08,ZH,,0,0,0,,{\rZH}來獲利\N{\rEN}in this movie,
 Dialogue: 0,2:40:34.08,2:40:36.54,ZH,,0,0,0,,{\rZH}一筆你們兩個都會受惠的交易\N{\rEN}a deal that you're both gonna benefit from.
 Dialogue: 0,2:40:36.75,2:40:37.87,ZH,,0,0,0,,{\rZH}而妳一直在強調\N{\rEN}And you keep ringing this bell
@@ -3291,7 +3291,7 @@ Dialogue: 0,2:41:21.13,2:41:22.42,ZH,,0,0,0,,{\rZH}讓我跟比利談談\N{\rEN}
 Dialogue: 0,2:41:22.67,2:41:24.50,ZH,,0,0,0,,{\rZH}而且我確定不管走哪條路\N{\rEN}And I'm sure whatever the path is,
 Dialogue: 0,2:41:24.50,2:41:25.76,ZH,,0,0,0,,{\rZH}都會是對的\N{\rEN}it'll be the right one.
 Dialogue: 0,2:41:26.05,2:41:28.17,ZH,,0,0,0,,{\rZH}這真的很讓人抓狂\N{\rEN}This is so frustrating.
-Dialogue: 0,2:41:28.17,2:41:29.80,ZH,,0,0,0,,{\rZH}她到底在…她要怎麼得到任何幫助\N{\rEN}What does she-- How is she gonna get any help
+Dialogue: 0,2:41:28.17,2:41:29.80,ZH,,0,0,0,,{\rZH}她到底在…這樣誰幫得了她\N{\rEN}What does she-- How is she gonna get any help
 Dialogue: 0,2:41:29.80,2:41:31.47,ZH,,0,0,0,,{\rZH}如果她就這樣\N{\rEN}if she's just like,
 Dialogue: 0,2:41:33.39,2:41:36.18,ZH,,0,0,0,,{\rZH}躲在這個混蛋後面？\N{\rEN}hiding behind this jackass?
 Dialogue: 0,2:41:39.69,2:41:41.98,ZH,,0,0,0,,{\rZH}我覺得很有意思的是，妳可以是\N{\rEN}I find it interesting that you can be
@@ -3307,7 +3307,7 @@ Dialogue: 0,2:42:07.59,2:42:09.72,ZH,,0,0,0,,{\rZH}我賺的每一塊錢，他�
 Dialogue: 0,2:42:11.09,2:42:13.18,ZH,,0,0,0,,{\rZH}我保證我會跟他談\N{\rEN}I promise I'll talk to him.
 Dialogue: 0,2:42:13.18,2:42:15.72,ZH,,0,0,0,,{\rZH}妳到底知不知道\N{\rEN}Are you even aware of the decisions
 Dialogue: 0,2:42:15.72,2:42:17.93,ZH,,0,0,0,,{\rZH}他代表妳做了哪些決定？\N{\rEN}he's making on your behalf?
-Dialogue: 0,2:42:18.64,2:42:20.60,ZH,,0,0,0,,{\rZH}妳討厭的那張自己的照片\N{\rEN}That photo of yourself that you hate
+Dialogue: 0,2:42:18.64,2:42:20.60,ZH,,0,0,0,,{\rZH}那張妳很討厭的個人照\N{\rEN}That photo of yourself that you hate
 Dialogue: 0,2:42:20.60,2:42:22.85,ZH,,0,0,0,,{\rZH}現在被放大在看板上\N{\rEN}is currently blown up on billboards
 Dialogue: 0,2:42:22.85,2:42:24.06,ZH,,0,0,0,,{\rZH}全美國到處都是\N{\rEN}all across America.
 Dialogue: 0,2:42:24.06,2:42:25.36,ZH,,0,0,0,,{\rZH}對，我有聽說\N{\rEN}Yeah. I heard about that.
@@ -3366,8 +3366,8 @@ Dialogue: 0,2:45:50.44,2:45:52.81,ZH,,0,0,0,,{\rZH}喔，你們…喔\N{\rEN}Oh,
 Dialogue: 0,2:45:53.52,2:45:55.36,ZH,,0,0,0,,{\rZH}我沒有感覺到…\N{\rEN}I did not sense...
 Dialogue: 0,2:45:57.19,2:45:58.40,ZH,,0,0,0,,{\rZH}脅迫\N{\rEN}duress.
 Dialogue: 0,2:45:59.28,2:46:01.49,ZH,,0,0,0,,{\rZH}我沒有感覺到恐懼\N{\rEN}I did not sense fear.
-Dialogue: 0,2:46:03.07,2:46:07.58,ZH,,0,0,0,,{\rZH}我只感覺到全然、毫無保留\N{\rEN}I sensed just complete, unbridled,
-Dialogue: 0,2:46:07.58,2:46:10.50,ZH,,0,0,0,,{\rZH}對這個男人真摯的愛\N{\rEN}genuine love for this man.
+Dialogue: 0,2:46:03.07,2:46:07.58,ZH,,0,0,0,,{\rZH}我只感覺到她全心全意\N{\rEN}I sensed just complete, unbridled,
+Dialogue: 0,2:46:07.58,2:46:10.50,ZH,,0,0,0,,{\rZH}毫無保留地真心愛著這個男人\N{\rEN}genuine love for this man.
 Dialogue: 0,2:46:14.63,2:46:16.29,ZH,,0,0,0,,{\rZH}我接得越來越快了，過來\N{\rEN}I caught fast. Come here.
 Dialogue: 0,2:46:16.30,2:46:17.67,ZH,,0,0,0,,{\rZH}她看起來很棒，對吧？\N{\rEN}She looks great, doesn't she?
 Dialogue: 0,2:46:18.17,2:46:19.63,ZH,,0,0,0,,{\rZH}好，我想我要先走了\N{\rEN}Okay, I think I'm gonna head out.
@@ -3381,7 +3381,7 @@ Dialogue: 0,2:47:10.52,2:47:13.44,ZH,,0,0,0,,{\rZH}或是有一個時刻，你�
 Dialogue: 0,2:47:14.73,2:47:16.61,ZH,,0,0,0,,{\rZH}在監獄裡的時候\N{\rEN}in the prison,
 Dialogue: 0,2:47:17.48,2:47:21.40,ZH,,0,0,0,,{\rZH}而我只是在想，也許有一個時刻\N{\rEN}and I'm just wondering if there was maybe a moment
 Dialogue: 0,2:47:21.40,2:47:24.49,ZH,,0,0,0,,{\rZH}她是…\N{\rEN}where she was...
-Dialogue: 0,2:47:27.62,2:47:30.37,ZH,,0,0,0,,{\rZH}在欺騙或操弄的…\N{\rEN}being deceitful or manipulative...
+Dialogue: 0,2:47:27.62,2:47:30.37,ZH,,0,0,0,,{\rZH}在欺騙、在操弄人…\N{\rEN}being deceitful or manipulative...
 Dialogue: 0,2:47:33.54,2:47:36.17,ZH,,0,0,0,,{\rZH}而你沒有把它放進來，因為你…\N{\rEN}and you're not including it, because you're...
 Dialogue: 0,2:47:38.88,2:47:40.92,ZH,,0,0,0,,{\rZH}在保護她\N{\rEN}being protective of her.
 Dialogue: 0,2:47:42.84,2:47:45.38,ZH,,0,0,0,,{\rZH}妳為什麼會覺得我在那樣做？\N{\rEN}Why would you think I was doing that?
@@ -3391,11 +3391,11 @@ Dialogue: 0,2:47:54.06,2:47:55.27,ZH,,0,0,0,,{\rZH}不是，我只是覺得\N{\r
 Dialogue: 0,2:47:55.27,2:47:59.27,ZH,,0,0,0,,{\rZH}也許你就是…\N{\rEN}maybe you're just...
 Dialogue: 0,2:48:01.36,2:48:04.24,ZH,,0,0,0,,{\rZH}不想要呈現某些東西\N{\rEN}don't want to portray something
 Dialogue: 0,2:48:04.24,2:48:05.78,ZH,,0,0,0,,{\rZH}那些可能會傷害她的東西\N{\rEN}that might hurt her.
-Dialogue: 0,2:48:06.20,2:48:09.28,ZH,,0,0,0,,{\rZH}我為什麼會不想呈現傷害她的事？\N{\rEN}Why would I not wanna portray\Nsomething that might hurt her?
+Dialogue: 0,2:48:06.20,2:48:09.28,ZH,,0,0,0,,{\rZH}我為什麼不想拍可能傷害她的事？\N{\rEN}Why would I not wanna portray\Nsomething that might hurt her?
 Dialogue: 0,2:48:10.83,2:48:13.41,ZH,,0,0,0,,{\rZH}因為你在乎她\N{\rEN}Because you care about her.
 Dialogue: 0,2:48:21.55,2:48:22.67,ZH,,0,0,0,,{\rZH}我沒有放…\N{\rEN}I'm not putting--
 Dialogue: 0,2:48:22.67,2:48:26.80,ZH,,0,0,0,,{\rZH}我其實沒有把我的感受放進來\N{\rEN}I'm not really putting my feelings into this.
 Dialogue: 0,2:48:27.05,2:48:29.55,ZH,,0,0,0,,{\rZH}或者說我試著不要，我只是…\N{\rEN}Or I'm trying not to. I'm just...
-Dialogue: 0,2:48:31.97,2:48:35.94,ZH,,0,0,0,,{\rZH}試著要準確，你知道嗎？\N{\rEN}trying to be accurate. You know?
+Dialogue: 0,2:48:31.97,2:48:35.94,ZH,,0,0,0,,{\rZH}盡量照實還原，你知道嗎？\N{\rEN}trying to be accurate. You know?
 Dialogue: 0,2:49:08.38,2:49:10.64,ZH,,0,0,0,,{\rZH}為什麼？你為什麼在笑？\N{\rEN}Why? Why're you smiling?
 Dialogue: 0,2:49:16.48,2:49:18.69,ZH,,0,0,0,,{\rZH}這很複雜\N{\rEN}It's very complicated.
