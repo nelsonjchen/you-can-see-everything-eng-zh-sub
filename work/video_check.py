@@ -10,7 +10,7 @@ from subs import parse, load_zh, EN
 from google import genai
 from google.genai import types
 
-FILM = os.path.expanduser("~/Torrents/You.Can.See.Everything.2026.REPACK2.720p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-CHORTLE.mkv")
+FILM = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "You.Can.See.Everything.2026.REPACK2.720p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-CHORTLE.mkv")
 OUT = "work/audio/vid"
 first, last = int(sys.argv[1]), int(sys.argv[2])
 model = sys.argv[3] if len(sys.argv) > 3 else "gemini-4-carbon"

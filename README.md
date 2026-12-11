@@ -57,7 +57,7 @@ Experimental: `experimental/` holds a mixed track where the Chinese has its own 
 ## Source
 
 Subtitle tracks extracted from
-`~/Torrents/You.Can.See.Everything.2026.REPACK2.720p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-CHORTLE.mkv`
+`You.Can.See.Everything.2026.REPACK2.720p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-CHORTLE.mkv`
 (no Chinese track in this release):
 
 ```bash
@@ -98,3 +98,10 @@ A second-opinion review of every Chinese cue by OpenAI Codex (`gpt-6.3-astra`, h
 sandbox), 13 chunks of about 250 cues, about a minute each. `work/codex/run.sh FIRST LAST` runs one chunk.
 It raised 152 flags; 131 were applied after checking against the English, mostly fixing English word
 order carried across cue pairs. See the bible's "Codex review" section.
+
+## Muxed MKV
+
+The source MKV now lives in the project folder (gitignored). `./mux_mkv.sh` (after `uv run subs.py mux`)
+writes `You.Can.See.Everything.2026.720p.zh-Hant.en.mkv` with the original video, audio and subtitles plus
+three of ours: 繁體中文（台灣） (default), 中英雙語 styled ASS, and 中英雙語 SRT. No video re-encode, a few seconds.
+The ASS uses PingFang TC and Helvetica Neue (macOS system fonts, not attached).
