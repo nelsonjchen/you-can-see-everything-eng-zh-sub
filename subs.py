@@ -6,6 +6,10 @@
 
 Chinese translations live in zh/*.tsv as `index<TAB>text`; a literal `\\n`
 in the text is a line break. English timing is the source of truth.
+
+On-screen text (title card, captions, texts, posts) lives in zh/onscreen.tsv as
+`start<TAB>end<TAB>zh text<TAB>English original`, times as HH:MM:SS,mmm. It goes on
+top of the frame ({\\an8} in SRT, the SIGN style in ASS) in the Chinese and mixed tracks.
 """
 
 import glob
@@ -43,7 +47,7 @@ def parse(path):
 
 def load_zh():
     zh = {}
-    for f in sorted(glob.glob(str(ROOT / "zh" / "*.tsv"))):
+    for f in sorted(glob.glob(str(ROOT / "zh" / "[0-9]*.tsv"))):
         for n, line in enumerate(Path(f).read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
                 continue
@@ -130,6 +134,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: ZH,PingFang TC,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,3,1.5,2,60,60,48,1
 Style: EN,Helvetica Neue,44,&H00D8D8D8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.4,1.2,2,60,60,48,1
+Style: SIGN,PingFang TC,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,3,1.5,8,60,60,40,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -153,6 +158,32 @@ def ass_event(ts, zh_lines, en_lines):
     return f"Dialogue: 0,{start},{end},ZH,,0,0,0,,{text}"
 
 
+ONSCREEN = ROOT / "zh" / "onscreen.tsv"
+
+
+def load_onscreen():
+    """On-screen text events: [{ts, start, zh}] (start in ms, for sorting)."""
+    if not ONSCREEN.exists():
+        return []
+    out = []
+    for n, line in enumerate(ONSCREEN.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        a, b, z = line.split("\t")[:3]
+        m = TS.match(f"{a} --> {b}")
+        if not m:
+            raise SystemExit(f"{ONSCREEN.name}:{n}: bad times {a!r} {b!r}")
+        g = [int(x) for x in m.groups()]
+        out.append({"ts": f"{a} --> {b}", "start": ((g[0] * 60 + g[1]) * 60 + g[2]) * 1000 + g[3],
+                    "zh": z.replace("\\n", "\n").strip()})
+    return out
+
+
+def numbered(items):
+    """items: (start_ms, ts, text) -> SRT blocks sorted by time and renumbered."""
+    return [f"{i}\n{ts}\n{text}\n" for i, (_, ts, text) in enumerate(sorted(items, key=lambda x: x[0]), 1)]
+
+
 def mux():
     if not check():
         raise SystemExit("not muxing: fix the problems above")
@@ -160,7 +191,7 @@ def mux():
     zh_blocks, mix_blocks, ass_events = [], [], []
     for c in en:
         z = zh[c["index"]]
-        zh_blocks.append(f"{c['index']}\n{c['ts']}\n{z}\n")
+        zh_blocks.append((c["start"], c["ts"], z))
         # Mixed track: keep it to as few lines as possible (ideally one Chinese + one English).
         zl = compact(z.split("\n"), ZH_MAX, width, " ")
         el = c["text"].split("\n")
@@ -168,10 +199,16 @@ def mux():
         el = compact(el, EN_MAX, len, " ")
         z, e = "\n".join(zl), "\n".join(el)
         both = f"{z}\n{e}" if ZH_FIRST else f"{e}\n{z}"
-        mix_blocks.append(f"{c['index']}\n{c['ts']}\n{both}\n")
+        mix_blocks.append((c["start"], c["ts"], both))
         ass_events.append(ass_event(c["ts"], zl, el_ass))
-    ZH_OUT.write_text("\n".join(zh_blocks), encoding="utf-8")
-    MIX_OUT.write_text("\n".join(mix_blocks), encoding="utf-8")
+    for o in load_onscreen():
+        top = r"{\an8}" + o["zh"]
+        zh_blocks.append((o["start"], o["ts"], top))
+        mix_blocks.append((o["start"], o["ts"], top))
+        start, end = (ass_time(x) for x in o["ts"].split("-->"))
+        ass_events.append(f"Dialogue: 0,{start},{end},SIGN,,0,0,0,,{ass_text(o['zh'].split(chr(10)))}")
+    ZH_OUT.write_text("\n".join(numbered(zh_blocks)), encoding="utf-8")
+    MIX_OUT.write_text("\n".join(numbered(mix_blocks)), encoding="utf-8")
     ASS_OUT.write_text(ASS_HEADER + "\n".join(ass_events) + "\n", encoding="utf-8-sig")
     print(f"wrote {ZH_OUT.name}, {MIX_OUT.name} and {ASS_OUT.name}")
 

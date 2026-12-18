@@ -9,6 +9,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: ZH,PingFang TC,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,3,1.5,2,60,60,48,1
 Style: EN,Helvetica Neue,44,&H00D8D8D8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.4,1.2,2,60,60,48,1
+Style: SIGN,PingFang TC,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,3,1.5,8,60,60,40,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -3399,3 +3400,24 @@ Dialogue: 0,2:48:27.05,2:48:29.55,ZH,,0,0,0,,{\rZH}或者說我試著不要，�
 Dialogue: 0,2:48:31.97,2:48:35.94,ZH,,0,0,0,,{\rZH}盡量照實還原，你知道嗎？\N{\rEN}trying to be accurate. You know?
 Dialogue: 0,2:49:08.38,2:49:10.64,ZH,,0,0,0,,{\rZH}為什麼？你為什麼在笑？\N{\rEN}Why? Why're you smiling?
 Dialogue: 0,2:49:16.48,2:49:18.69,ZH,,0,0,0,,{\rZH}這很複雜\N{\rEN}It's very complicated.
+Dialogue: 0,0:02:04.00,0:02:11.00,SIGN,,0,0,0,,《袒裎相見》
+Dialogue: 0,0:04:58.00,0:05:01.00,SIGN,,0,0,0,,伊莉莎白霍姆斯\N上訴期間交保請求遭駁回
+Dialogue: 0,0:05:10.00,0:05:14.00,SIGN,,0,0,0,,Theranos高層桑尼巴爾瓦尼判刑
+Dialogue: 0,0:05:20.00,0:05:22.00,SIGN,,0,0,0,,霍姆斯Theranos詐欺案\N判刑逾11年
+Dialogue: 0,0:05:40.00,0:05:45.00,SIGN,,0,0,0,,《紐約時報》\N莉茲霍姆斯希望你忘了伊莉莎白
+Dialogue: 0,0:06:55.00,0:07:02.00,SIGN,,0,0,0,,2022年，伊莉莎白霍姆斯\N與前男友桑尼巴爾瓦尼\N被判詐騙投資人近5億美元
+Dialogue: 0,0:07:02.00,0:07:12.00,SIGN,,0,0,0,,詐欺案的核心是一台醫療裝置\N他們聲稱只要一滴血\N就能做數百項檢測
+Dialogue: 0,0:07:12.00,0:07:20.00,SIGN,,0,0,0,,沉默七年後，伊莉莎白\N首度讓攝影團隊進入她家
+Dialogue: 0,0:07:20.00,0:07:32.00,SIGN,,0,0,0,,她的11年刑期\N將於2023年5月30日開始
+Dialogue: 0,0:07:32.00,0:07:35.00,SIGN,,0,0,0,,還有34天
+Dialogue: 0,0:27:49.00,0:27:53.00,SIGN,,0,0,0,,倒數25天
+Dialogue: 0,0:35:02.00,0:35:16.00,SIGN,,0,0,0,,莉茲：「跟你說，\N你完全看得到全部…」
+Dialogue: 0,0:35:27.00,0:35:34.00,SIGN,,0,0,0,,倒數14天
+Dialogue: 0,0:47:47.00,0:47:53.00,SIGN,,0,0,0,,倒數8天
+Dialogue: 0,1:07:03.00,1:07:09.00,SIGN,,0,0,0,,倒數3天
+Dialogue: 0,1:15:45.00,1:15:50.00,SIGN,,0,0,0,,倒數1天
+Dialogue: 0,1:24:21.00,1:24:32.00,SIGN,,0,0,0,,布萊恩聯邦監獄營
+Dialogue: 0,1:25:32.00,1:25:35.00,SIGN,,0,0,0,,兩年後
+Dialogue: 0,2:50:46.00,2:50:57.00,SIGN,,0,0,0,,拍攝結束後不久\N比利決定放棄從本片獲利的權利
+Dialogue: 0,2:50:59.00,2:51:10.00,SIGN,,0,0,0,,納森後來聯絡上《紐約時報》記者\N她堅持報導屬實，卻始終沒有拿出\N伊莉莎白說過這句話的證據：\N「她們演的不是我\N她們演的是我創造的角色」
+Dialogue: 0,2:51:10.00,2:51:14.00,SIGN,,0,0,0,,「她們演的不是我\N她們演的是我創造的角色」

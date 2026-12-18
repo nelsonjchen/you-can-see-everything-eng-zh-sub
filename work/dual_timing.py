@@ -7,7 +7,7 @@ when the gap to the next one allows. Positions are fixed (Chinese just above Eng
 """
 import re, sys
 sys.path.insert(0, ".")
-from subs import parse, load_zh, EN, TS, width, compact, ass_time, ass_text, ASS_EN_MAX, ASS_HEADER
+from subs import parse, load_zh, EN, TS, width, compact, ass_time, ass_text, ASS_EN_MAX, ASS_HEADER, load_onscreen
 
 OUT = "experimental/You.Can.See.Everything.2026.mixed.zh-en.dual-timing.ass"
 GAP, SPAN, MIN_DUR, ZH_MAX = 0.6, 6.0, 1.2, 16
@@ -61,6 +61,9 @@ for g in groups:
 for c in cues:
     el = compact(c["en"].split("\n"), ASS_EN_MAX, len, " ")
     ev.append(f"Dialogue: 0,{fmt(c['a'])},{fmt(c['b'])},EN,,0,0,0,,{{\\an8\\pos(720,962)}}{ass_text(el)}")
+for o in load_onscreen():
+    a, b = (secs(x) for x in o["ts"].split("-->"))
+    ev.append(f"Dialogue: 0,{fmt(a)},{fmt(b)},SIGN,,0,0,0,,{ass_text(o['zh'].split(chr(10)))}")
 open(OUT, "w", encoding="utf-8-sig").write(head + "\n".join(ev) + "\n")
 
 

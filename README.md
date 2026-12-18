@@ -105,3 +105,10 @@ The source MKV now lives in the project folder (gitignored). `./mux_mkv.sh` (aft
 writes `You.Can.See.Everything.2026.720p.zh-Hant.en.mkv` with the original video, audio and subtitles plus
 three of ours: 繁體中文（台灣） (default), 中英雙語 styled ASS, and 中英雙語 SRT. No video re-encode, a few seconds.
 The ASS uses PingFang TC and Helvetica Neue (macOS system fonts, not attached).
+
+## On-screen text
+
+`zh/onscreen.tsv` holds translated on-screen text (title card, headlines, opening and closing cards, countdown
+cards, a text message, the prison sign) as `start<TAB>end<TAB>zh<TAB>English`. `subs.py mux` puts these at the
+top of the frame in every Chinese track. Times come from Apple Vision OCR: compile `work/ocr/ocr.swift`, extract
+1 fps frames with ffmpeg into `work/audio/frames/`, and run `ocr DIR OUT.jsonl`; it can resume.
