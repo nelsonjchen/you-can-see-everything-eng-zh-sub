@@ -1,6 +1,6 @@
 # On-screen text, shown at the top. start<TAB>end<TAB>zh<TAB>English original. Times from Vision OCR at 1 fps.
 # Skipped: studio and end credits, background signs, posts and messages that are read aloud in the dialogue.
-00:02:04,000	00:02:11,000	《袒裎相見》	YOU CAN SEE EVERYTHING
+00:02:04,000	00:02:11,000	《袒裎相見》\n~你完全看得到一切	YOU CAN SEE EVERYTHING
 00:04:58,000	00:05:01,000	伊莉莎白霍姆斯\n上訴期間交保請求遭駁回	ELIZABETH HOLMES' REQUEST FOR FREEDOM DURING APPEAL DENIED
 00:05:10,000	00:05:14,000	Theranos高層桑尼巴爾瓦尼判刑	THERANOS' EXEC 'SUNNY' BALWANI SENTENCED
 00:05:20,000	00:05:22,000	霍姆斯Theranos詐欺案\n判刑逾11年	HOLMES SENTENCED TO 11+ YEARS IN THERANOS FRAUD TRIAL
@@ -11,7 +11,7 @@
 00:07:20,000	00:07:32,000	她的11年刑期\n將於2023年5月30日開始	Her 11-year prison sentence is set to begin on May 30, 2023.
 00:07:32,000	00:07:35,000	還有34天	In 34 days.
 00:27:49,000	00:27:53,000	倒數25天	25 DAYS REMAINING
-00:35:02,000	00:35:16,000	莉茲：「跟你說，\n你完全看得到全部…」	(text from Liz) Fyi you can totally see everything ...
+00:35:02,000	00:35:16,000	莉茲：「跟你說，\n你完全看得到一切…」	(text from Liz) Fyi you can totally see everything ...
 00:35:27,000	00:35:34,000	倒數14天	14 DAYS REMAINING
 00:47:47,000	00:47:53,000	倒數8天	8 DAYS REMAINING
 01:07:03,000	01:07:09,000	倒數3天	3 DAYS REMAINING

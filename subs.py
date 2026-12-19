@@ -8,7 +8,8 @@ Chinese translations live in zh/*.tsv as `index<TAB>text`; a literal `\\n`
 in the text is a line break. English timing is the source of truth.
 
 On-screen text (title card, captions, texts, posts) lives in zh/onscreen.tsv as
-`start<TAB>end<TAB>zh text<TAB>English original`, times as HH:MM:SS,mmm. It goes on
+`start<TAB>end<TAB>zh text<TAB>English original`, times as HH:MM:SS,mmm; a line
+starting with ~ is a small gloss line. It goes on
 top of the frame ({\\an8} in SRT, the SIGN style in ASS) in the Chinese and mixed tracks.
 """
 
@@ -179,6 +180,17 @@ def load_onscreen():
     return out
 
 
+def sign_srt(zh):
+    """On-screen text for SRT: a line starting with ~ is a small gloss line; SRT cannot size it."""
+    return r"{\an8}" + "\n".join(l.lstrip("~") for l in zh.split("\n"))
+
+
+def sign_ass(zh):
+    """On-screen text for ASS: ~ lines are drawn smaller."""
+    return r"\N".join((r"{\fs40}" + ass_text([l[1:]]) + r"{\fs}") if l.startswith("~") else ass_text([l])
+                      for l in zh.split("\n"))
+
+
 def numbered(items):
     """items: (start_ms, ts, text) -> SRT blocks sorted by time and renumbered."""
     return [f"{i}\n{ts}\n{text}\n" for i, (_, ts, text) in enumerate(sorted(items, key=lambda x: x[0]), 1)]
@@ -202,11 +214,11 @@ def mux():
         mix_blocks.append((c["start"], c["ts"], both))
         ass_events.append(ass_event(c["ts"], zl, el_ass))
     for o in load_onscreen():
-        top = r"{\an8}" + o["zh"]
+        top = sign_srt(o["zh"])
         zh_blocks.append((o["start"], o["ts"], top))
         mix_blocks.append((o["start"], o["ts"], top))
         start, end = (ass_time(x) for x in o["ts"].split("-->"))
-        ass_events.append(f"Dialogue: 0,{start},{end},SIGN,,0,0,0,,{ass_text(o['zh'].split(chr(10)))}")
+        ass_events.append(f"Dialogue: 0,{start},{end},SIGN,,0,0,0,,{sign_ass(o['zh'])}")
     ZH_OUT.write_text("\n".join(numbered(zh_blocks)), encoding="utf-8")
     MIX_OUT.write_text("\n".join(numbered(mix_blocks)), encoding="utf-8")
     ASS_OUT.write_text(ASS_HEADER + "\n".join(ass_events) + "\n", encoding="utf-8-sig")

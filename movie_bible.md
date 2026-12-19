@@ -197,3 +197,7 @@ prison sign (布萊恩聯邦監獄營), 兩年後, and the closing cards. The la
 paragraph, so its Chinese includes the quote too.
 Skipped: credits, background signs (gym, U-Haul, Tim Flach book, posters), and posts or messages that the
 dialogue reads aloud (Billy's text at 2:20:35, the X replies at 2:12).
+- Title drop: the Taiwan title 《袒裎相見》 does not translate "You can see everything", so the title card
+  carries a small gloss line 你完全看得到一切 (`~` line in onscreen.tsv), and Liz's text at 35:02 (sent to
+  Nathan, who is watching the family on the beach) uses the same words: 「跟你說，你完全看得到一切…」.
+  Official Taiwan subtitles almost certainly drop this echo; we keep it on purpose.
