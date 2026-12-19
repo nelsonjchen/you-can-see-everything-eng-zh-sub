@@ -7,7 +7,7 @@ when the gap to the next one allows. Positions are fixed (Chinese just above Eng
 """
 import re, sys
 sys.path.insert(0, ".")
-from subs import parse, load_zh, EN, TS, width, compact, ass_time, ass_text, ASS_EN_MAX, ASS_HEADER, load_onscreen, sign_ass
+from subs import parse, load_zh, EN, TS, width, compact, ass_time, ass_text, ASS_EN_MAX, ASS_HEADER, load_onscreen, sign_ass, raised_spans, is_raised, RAISED_MARGIN
 
 OUT = "experimental/You.Can.See.Everything.2026.mixed.zh-en.dual-timing.ass"
 GAP, SPAN, MIN_DUR, ZH_MAX = 0.6, 6.0, 1.2, 16
@@ -52,15 +52,17 @@ for g, nxt in zip(groups, groups[1:] + [None]):
         limit = nxt["a"] - 0.08 if nxt else g["a"] + MIN_DUR
         g["b"] = max(g["b"], min(g["a"] + MIN_DUR, limit))
 
+spans = raised_spans()
+lift = lambda a, b: RAISED_MARGIN - 48 if is_raised(a * 1000, b * 1000, spans) else 0
 # Fixed positions on a 1440x1080 canvas: English hangs down from y=962, Chinese sits on y=956.
 head = ASS_HEADER.replace("[Script Info]", "[Script Info]\nTitle: EXPERIMENT dual timing")
 ev = []
 for g in groups:
     zl = compact(g["zh"].split("\n"), ZH_MAX, width, " ")
-    ev.append(f"Dialogue: 1,{fmt(g['a'])},{fmt(g['b'])},ZH,,0,0,0,,{{\\an2\\pos(720,956)}}{ass_text(zl)}")
+    ev.append(f"Dialogue: 1,{fmt(g['a'])},{fmt(g['b'])},ZH,,0,0,0,,{{\\an2\\pos(720,{956 - lift(g['a'], g['b'])})}}{ass_text(zl)}")
 for c in cues:
     el = compact(c["en"].split("\n"), ASS_EN_MAX, len, " ")
-    ev.append(f"Dialogue: 0,{fmt(c['a'])},{fmt(c['b'])},EN,,0,0,0,,{{\\an8\\pos(720,962)}}{ass_text(el)}")
+    ev.append(f"Dialogue: 0,{fmt(c['a'])},{fmt(c['b'])},EN,,0,0,0,,{{\\an8\\pos(720,{962 - lift(c['a'], c['b'])})}}{ass_text(el)}")
 for o in load_onscreen():
     a, b = (secs(x) for x in o["ts"].split("-->"))
     ev.append(f"Dialogue: 0,{fmt(a)},{fmt(b)},SIGN,,0,0,0,,{sign_ass(o['zh'])}")

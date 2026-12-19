@@ -152,11 +152,11 @@ def ass_text(lines):
     return r"\N".join(l.replace("{", "(").replace("}", ")").replace("\\", "/") for l in lines)
 
 
-def ass_event(ts, zh_lines, en_lines):
+def ass_event(ts, zh_lines, en_lines, margin=0):
     start, end = (ass_time(x) for x in ts.split("-->"))
     zh, en = r"{\rZH}" + ass_text(zh_lines), r"{\rEN}" + ass_text(en_lines)
     text = rf"{zh}\N{en}" if ZH_FIRST else rf"{en}\N{zh}"
-    return f"Dialogue: 0,{start},{end},ZH,,0,0,0,,{text}"
+    return f"Dialogue: 0,{start},{end},ZH,,0,0,{margin},,{text}"
 
 
 ONSCREEN = ROOT / "zh" / "onscreen.tsv"
@@ -175,8 +175,10 @@ def load_onscreen():
         if not m:
             raise SystemExit(f"{ONSCREEN.name}:{n}: bad times {a!r} {b!r}")
         g = [int(x) for x in m.groups()]
+        f = line.split("\t")
         out.append({"ts": f"{a} --> {b}", "start": ((g[0] * 60 + g[1]) * 60 + g[2]) * 1000 + g[3],
-                    "zh": z.replace("\\n", "\n").strip()})
+                    "end": ((g[4] * 60 + g[5]) * 60 + g[6]) * 1000 + g[7],
+                    "zh": z.replace("\\n", "\n").strip(), "raise": len(f) > 4 and f[4].strip() == "raise"})
     return out
 
 
@@ -191,6 +193,23 @@ def sign_ass(zh):
                       for l in zh.split("\n"))
 
 
+RAISED_MARGIN = 300  # ASS MarginV for dialogue lifted above burned-in text at the bottom (1080 canvas)
+
+
+def raised_spans():
+    """(start_ms, end_ms) spans where dialogue should sit higher in the styled tracks."""
+    return [(o["start"], o["end"]) for o in load_onscreen() if o["raise"]]
+
+
+def is_raised(start_ms, end_ms, spans):
+    return any(start_ms < b and end_ms > a for a, b in spans)
+
+
+def ms(t):
+    h, m, rest = t.strip().split(":"); s, x = rest.split(",")
+    return ((int(h) * 60 + int(m)) * 60 + int(s)) * 1000 + int(x)
+
+
 def numbered(items):
     """items: (start_ms, ts, text) -> SRT blocks sorted by time and renumbered."""
     return [f"{i}\n{ts}\n{text}\n" for i, (_, ts, text) in enumerate(sorted(items, key=lambda x: x[0]), 1)]
@@ -201,6 +220,7 @@ def mux():
         raise SystemExit("not muxing: fix the problems above")
     en, zh = parse(EN), load_zh()
     zh_blocks, mix_blocks, ass_events = [], [], []
+    spans = raised_spans()
     for c in en:
         z = zh[c["index"]]
         zh_blocks.append((c["start"], c["ts"], z))
@@ -212,7 +232,8 @@ def mux():
         z, e = "\n".join(zl), "\n".join(el)
         both = f"{z}\n{e}" if ZH_FIRST else f"{e}\n{z}"
         mix_blocks.append((c["start"], c["ts"], both))
-        ass_events.append(ass_event(c["ts"], zl, el_ass))
+        a, b = (ms(x) for x in c["ts"].split("-->"))
+        ass_events.append(ass_event(c["ts"], zl, el_ass, RAISED_MARGIN if is_raised(a, b, spans) else 0))
     for o in load_onscreen():
         top = sign_srt(o["zh"])
         zh_blocks.append((o["start"], o["ts"], top))

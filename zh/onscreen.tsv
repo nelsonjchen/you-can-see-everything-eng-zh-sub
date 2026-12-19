@@ -1,23 +1,38 @@
 # On-screen text, shown at the top. start<TAB>end<TAB>zh<TAB>English original. Times from Vision OCR at 1 fps.
+# Optional 5th column "raise": the film has text at the bottom then, so dialogue in the styled tracks is lifted above it.
 # Skipped: studio and end credits, background signs, posts and messages that are read aloud in the dialogue.
-00:02:04,000	00:02:11,000	《袒裎相見》\n~你完全看得到一切	YOU CAN SEE EVERYTHING
-00:04:58,000	00:05:01,000	伊莉莎白霍姆斯\n上訴期間交保請求遭駁回	ELIZABETH HOLMES' REQUEST FOR FREEDOM DURING APPEAL DENIED
-00:05:10,000	00:05:14,000	Theranos高層桑尼巴爾瓦尼判刑	THERANOS' EXEC 'SUNNY' BALWANI SENTENCED
-00:05:20,000	00:05:22,000	霍姆斯Theranos詐欺案\n判刑逾11年	HOLMES SENTENCED TO 11+ YEARS IN THERANOS FRAUD TRIAL
-00:05:40,000	00:05:45,000	《紐約時報》\n莉茲霍姆斯希望你忘了伊莉莎白	The New York Times: Liz Holmes Wants You to Forget About Elizabeth
-00:06:55,000	00:07:02,000	2022年，伊莉莎白霍姆斯與前男友\n桑尼巴爾瓦尼被判詐騙投資人近5億美元	In 2022, Elizabeth Holmes and her ex-boyfriend Ramesh "Sunny" Balwani were found guilty of defrauding investors of nearly half a billion dollars.
-00:07:02,000	00:07:12,000	2022年，伊莉莎白霍姆斯與前男友\n桑尼巴爾瓦尼被判詐騙投資人近5億美元\n詐欺案的核心是一台醫療裝置\n他們聲稱只要一滴血就能做數百項檢測	The fraud centered on a medical device they claimed could run hundreds of tests using a single drop of blood.
-00:07:12,000	00:07:20,000	沉默七年後，伊莉莎白\n首度讓攝影團隊進入她家	After not speaking publicly for seven years, Elizabeth has decided to allow a film crew inside her home for the first time.
-00:07:20,000	00:07:32,000	沉默七年後，伊莉莎白\n首度讓攝影團隊進入她家\n她的11年刑期\n將於2023年5月30日開始	Her 11-year prison sentence is set to begin on May 30, 2023.
-00:07:32,000	00:07:35,000	還有34天	In 34 days.
-00:27:49,000	00:27:53,000	倒數25天	25 DAYS REMAINING
-00:35:02,000	00:35:16,000	莉茲：「跟你說，\n你完全看得到一切…」	(text from Liz) Fyi you can totally see everything ...
-00:35:27,000	00:35:34,000	倒數14天	14 DAYS REMAINING
-00:47:47,000	00:47:53,000	倒數8天	8 DAYS REMAINING
-01:07:03,000	01:07:09,000	倒數3天	3 DAYS REMAINING
-01:15:45,000	01:15:50,000	倒數1天	1 DAY REMAINING
-01:24:21,000	01:24:32,000	布萊恩聯邦監獄營	Federal Prison Camp BRYAN
-01:25:32,000	01:25:35,000	兩年後	TWO YEARS LATER
-02:50:46,000	02:50:57,000	拍攝結束後不久\n比利決定放棄從本片獲利的權利	Shortly after filming concluded, Billy decided to give up his right to profit on this movie.
-02:50:59,000	02:51:10,000	納森後來聯絡上《紐約時報》記者\n她堅持報導屬實，卻始終沒有拿出\n伊莉莎白說過這句話的證據：\n「她們演的不是我\n她們演的是我創造的角色」	Nathan eventually got in touch with the reporter from The New York Times. She stood by her story, but never provided evidence of Elizabeth having said
-02:51:10,000	02:51:14,000	「她們演的不是我\n她們演的是我創造的角色」	"They're not playing me. They're playing a character I created."
+00:02:04,000	00:02:10,800	《袒裎相見》\n~你完全看得到一切	YOU CAN SEE EVERYTHING
+00:04:07,300	00:04:12,900	「下一個賈伯斯」\n「如何打造百年企業」	Magazine covers: THE NEXT STEVE JOBS / HOW TO BUILD A COMPANY TO LAST 100 YEARS
+00:04:57,700	00:05:00,500	伊莉莎白霍姆斯\n上訴期間交保請求遭駁回	ELIZABETH HOLMES' REQUEST FOR FREEDOM DURING APPEAL DENIED	raise
+00:05:00,500	00:05:04,600	巴爾瓦尼案開庭第二天	Day Two: Balwani Trial	raise
+00:05:04,600	00:05:06,900	《惡血》\n矽谷新創的祕密與謊言	BAD BLOOD: Secrets and Lies in a Silicon Valley Startup
+00:05:09,900	00:05:14,100	Theranos高層桑尼巴爾瓦尼判刑	THERANOS' EXEC 'SUNNY' BALWANI SENTENCED	raise
+00:05:19,800	00:05:21,500	霍姆斯Theranos詐欺案\n判刑逾11年	HOLMES SENTENCED TO 11+ YEARS IN THERANOS FRAUD TRIAL	raise
+00:05:40,400	00:05:44,900	《紐約時報》\n莉茲霍姆斯希望你忘了伊莉莎白	The New York Times: Liz Holmes Wants You to Forget About Elizabeth	raise
+00:06:55,100	00:07:01,600	2022年，伊莉莎白霍姆斯與前男友\n桑尼巴爾瓦尼被判詐騙投資人近5億美元	In 2022, Elizabeth Holmes and her ex-boyfriend Ramesh "Sunny" Balwani were found guilty of defrauding investors of nearly half a billion dollars.
+00:07:01,600	00:07:11,100	2022年，伊莉莎白霍姆斯與前男友\n桑尼巴爾瓦尼被判詐騙投資人近5億美元\n詐欺案的核心是一台醫療裝置\n他們聲稱只要一滴血就能做數百項檢測	The fraud centered on a medical device they claimed could run hundreds of tests using a single drop of blood.
+00:07:12,500	00:07:19,900	沉默七年後，伊莉莎白\n首度讓攝影團隊進入她家	After not speaking publicly for seven years, Elizabeth has decided to allow a film crew inside her home for the first time.
+00:07:19,900	00:07:27,000	沉默七年後，伊莉莎白\n首度讓攝影團隊進入她家\n她的11年刑期\n將於2023年5月30日開始	Her 11-year prison sentence is set to begin on May 30, 2023.
+00:07:27,000	00:07:32,400	沉默七年後，伊莉莎白\n首度讓攝影團隊進入她家\n她的11年刑期\n將於2023年5月30日開始\n還有34天	(card builds) ... In 34 days.
+00:07:32,400	00:07:35,000	還有34天	In 34 days.
+00:27:49,600	00:27:52,800	倒數25天	25 DAYS REMAINING	raise
+00:35:02,100	00:35:16,400	莉茲：「跟你說，\n你完全看得到一切…」	(text from Liz) Fyi you can totally see everything ...
+00:35:27,500	00:35:33,800	倒數14天	14 DAYS REMAINING	raise
+00:47:46,600	00:47:53,400	倒數8天	8 DAYS REMAINING	raise
+01:07:02,900	01:07:08,800	倒數3天	3 DAYS REMAINING	raise
+01:15:45,000	01:15:49,500	倒數1天	1 DAY REMAINING	raise
+01:24:21,300	01:24:31,700	布萊恩聯邦監獄營	Federal Prison Camp BRYAN
+01:25:32,100	01:25:35,100	兩年後	TWO YEARS LATER
+01:26:13,100	01:26:21,400	「信心就是即使看不見整座樓梯\n也踏出第一步」\n～馬丁路德金恩	"Faith is taking the first step even when you don't see the whole staircase." - Martin Luther King, Jr.
+01:26:21,400	01:26:25,300	「永不、永不、永不放棄」\n～邱吉爾	"Never, never, never give up." - Winston Churchill
+01:34:39,500	01:34:55,100	TheInventors.com\n做到不可能的事　現正上映	THEINVENTORS.COM DOING THE IMPOSSIBLE NOW PLAYING
+01:34:55,100	01:35:07,300	JUST BLOOD：無罪	JUST BLOOD INNOCENT (justblood.com)
+01:35:30,800	01:35:46,000	TheInventors.com\n做到不可能的事　現正上映	THEINVENTORS.COM DOING THE IMPOSSIBLE NOW PLAYING
+02:07:28,200	02:07:31,000	「為我的兩個孩子打造更美好的世界」\n「大多是我的話，由他人代為發文」	X bio: Building a better world for my two children. Inventor. Founder... Mostly my words, posted by others
+02:08:14,200	02:08:17,100	「他們可以把我打得頭破血流\n但我依然會站起來」	X post: They can bruise and bloody me but Still I Rise.
+02:12:17,000	02:12:19,300	「問我任何問題吧…說不定我會回答\n除非你很壞，那我就不回」	X post: Ask me any question.... I might just answer it. Unless you are mean then I won't.
+02:14:08,000	02:14:13,000	霍姆斯走在帕羅奧圖的街上\n自拍視角…「我的名字是莉茲」	AI video prompt: ...holmes walking down the street in Palo Alto, selfie view. Stops at the... my name is Liz	raise
+02:17:32,700	02:17:36,600	JUST BLOOD：無罪	Times Square billboards: JUST BLOOD INNOCENT
+02:50:46,400	02:50:56,800	拍攝結束後不久\n比利決定放棄從本片獲利的權利	Shortly after filming concluded, Billy decided to give up his right to profit on this movie.
+02:50:59,100	02:51:09,600	納森後來聯絡上《紐約時報》記者\n她堅持報導屬實，卻始終沒有拿出\n伊莉莎白說過這句話的證據：\n「她們演的不是我\n她們演的是我創造的角色」	Nathan eventually got in touch with the reporter from The New York Times. She stood by her story, but never provided evidence of Elizabeth having said
+02:51:09,600	02:51:14,200	「她們演的不是我\n她們演的是我創造的角色」	"They're not playing me. They're playing a character I created."

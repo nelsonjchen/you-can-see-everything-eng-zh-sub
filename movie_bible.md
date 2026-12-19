@@ -190,10 +190,15 @@ Decisions recorded from it:
 ## On-screen text (zh/onscreen.tsv)
 
 Found with Apple Vision OCR over 1 fps frames (`work/ocr/ocr.swift`), shown at the top ({\an8} / SIGN
-style) in the Chinese, mixed and experimental tracks. 21 events: title card 《袒裎相見》, the news headlines
-and NYT headline (4:58-5:45), the opening cards (6:55-7:35), the countdown cards 倒數N天, Liz's text
-「跟你說，你完全看得到全部…」 (35:02, grey bubble = received from Liz, read by a man → 你), the Bryan
-prison sign (布萊恩聯邦監獄營), 兩年後, and the closing cards. The last card shows the quote under the
+style) in the Chinese, mixed and experimental tracks. 35 events: title card 《袒裎相見》, the magazine covers
+(4:07), the news chyrons, 《惡血》 and the NYT headline (4:57-5:45), the opening cards (6:55-7:35, built up
+line by line like the English; 還有34天 stands alone once the paragraphs fade), the countdown cards 倒數N天,
+Liz's text 「跟你說，你完全看得到一切…」 (35:02, grey bubble = received from Liz, read by a man → 你), the
+Bryan prison sign (布萊恩聯邦監獄營), 兩年後, the office posters (MLK, Churchill), the TheInventors.com and
+JUST BLOOD billboards, Elizabeth's X bio and posts, the AI video prompt, and the closing cards.
+Times refined with 10 fps OCR (`work/ocr/refine.py`) and checked on contact sheets
+(`work/ocr/check_sheets.py`) until a pass found nothing. Events marked `raise` lift the dialogue in the
+ASS tracks above burned-in chyrons and countdown cards. The last card shows the quote under the
 paragraph, so its Chinese includes the quote too.
 Skipped: credits, background signs (gym, U-Haul, Tim Flach book, posters), and posts or messages that the
 dialogue reads aloud (Billy's text at 2:20:35, the X replies at 2:12).

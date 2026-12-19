@@ -112,3 +112,9 @@ The ASS uses PingFang TC and Helvetica Neue (macOS system fonts, not attached).
 cards, a text message, the prison sign) as `start<TAB>end<TAB>zh<TAB>English`. `subs.py mux` puts these at the
 top of the frame in every Chinese track. Times come from Apple Vision OCR: compile `work/ocr/ocr.swift`, extract
 1 fps frames with ffmpeg into `work/audio/frames/`, and run `ocr DIR OUT.jsonl`; it can resume.
+`work/ocr/refine.py` re-OCRs 10 fps windows around each event's start and end to tighten its times (`--apply`
+writes them back; check chained boundaries by hand). `work/ocr/check_sheets.py [index...]` renders contact
+sheets (5 frames per event, mixed ASS burned in) into `work/audio/check/` for a visual pass.
+A fifth column `raise` marks events with film text at the bottom (news chyrons, the NYT headline, countdown
+cards): during them the styled ASS tracks lift dialogue (MarginV 300) so it doesn't sit on that text.
+The SRT tracks can't do this per cue and stay at the bottom.
