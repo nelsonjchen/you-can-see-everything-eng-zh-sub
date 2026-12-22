@@ -1,5 +1,13 @@
 # You Can See Everything (2026): English + Chinese subtitles
 
+**Status: finished and mothballed (December 2026).** The subtitle files in this folder are final.
+The film itself isn't in the repo and the local MKVs were deleted. To pick this up again, put the source MKV
+(named under "Source") back in this folder; `./mux_mkv.sh`, the OCR scripts and the dub pilot all need it.
+Editing lines in `zh/` and running `uv run subs.py mux` works without it.
+
+`work/dub/` holds the script and tools for a three-scene Mandarin dub experiment (CosyVoice 3 on MLX). Its audio,
+voice samples and Python environments were local only and are gone; `work/dub/dub.py` shows how they were used.
+
 Goal: a mixed English + Chinese subtitle track for *You Can See Everything* (2026).
 
 ## Output
